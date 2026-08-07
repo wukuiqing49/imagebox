@@ -9,12 +9,12 @@ Create a fact-grounded product record from an Android project. Treat source file
 
 ## Inputs
 
-Require an Android project path. Accept an optional output directory, target locales, known Google Play URL, and developer details. Default the output to `<project>/launch-output/app-info.yaml` and never modify Android source files.
+Require an absolute Android project path. Accept an optional output directory, target locales, known Google Play URL, and developer details. Default the output to `<app-launch-system>/launch-output/app-info.yaml` and never modify Android source files.
 
 ## Workflow
 
 1. Resolve the project path and confirm it is inside the user-authorized scope.
-2. Run `python scripts/scan_android_project.py <project-path> --output <output-dir>/analysis-evidence.json`.
+2. From the `app-launch-system` root, run `python scripts/launch.py scan <project-path> --output <output-dir>/analysis-evidence.json`.
 3. Read `analysis-evidence.json`, then inspect the highest-value files directly in this order:
    - README and product documentation
    - app/module Gradle files and version catalogs
@@ -26,7 +26,8 @@ Require an Android project path. Accept an optional output directory, target loc
 4. Read [references/evidence-policy.md](references/evidence-policy.md) before resolving conflicts or assigning confidence.
 5. Copy `../../config/app-info.yaml` to the output location and replace every sample value. Remove empty example list items; preserve empty scalars or arrays for unknown optional values.
 6. Validate every feature and marketing claim against at least one evidence path. Put unresolved facts in `unknowns`; put unsafe or contradicted statements in `claimsToAvoid`.
-7. Report the created path, verified facts, inferred items, and blockers. Do not silently guess missing business details.
+7. From the `app-launch-system` root, run `python scripts/launch.py validate-app-info <output-dir>/app-info.yaml`. Fix all errors before handing off. Treat warnings and unresolved `unknowns` as explicit handoff items.
+8. Report the created path, verified facts, inferred items, validation result, and blockers. Do not silently guess missing business details.
 
 ## Extraction Rules
 
@@ -40,6 +41,7 @@ Require an Android project path. Accept an optional output directory, target loc
 - Record screenshot paths relative to the project when possible. Never invent captions that assert unverified results.
 - Use BCP 47 locale tags such as `en-US`, `zh-CN`, `ja-JP`, and `de-DE`.
 - Never claim security, privacy, offline behavior, AI accuracy, performance, adoption, awards, or pricing without explicit evidence.
+- Do not mark `app-info.yaml` as verified when required fields, evidence paths, or selected module/variant are unresolved.
 
 ## Multi-Module Projects
 
@@ -47,11 +49,11 @@ Find all modules that apply an Android application plugin. If exactly one exists
 
 ## Full Launch Handoff
 
-When the user requests the complete launch package, finish `app-info.yaml` first, then use these skills in order with that exact file:
+When the user requests the complete launch package, keep all generated files under `<app-launch-system>/launch-output/`, finish `app-info.yaml` first, then use these skills in order with that exact file:
 
 1. `$website-generator-skill`
 2. `$seo-geo-generator-skill`
 3. `$aso-generator-skill`
 4. `$blog-generator-skill`
 
-Keep all generated artifacts under `<project>/launch-output/` unless the user specifies another destination. Do not deploy, publish, upload to Google Play, or alter external services without an explicit request.
+Keep all generated artifacts under `<app-launch-system>/launch-output/` unless the user specifies another destination. Do not deploy, publish, upload to Google Play, or alter external services without an explicit request.

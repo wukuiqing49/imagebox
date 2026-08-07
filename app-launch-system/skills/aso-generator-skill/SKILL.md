@@ -14,13 +14,15 @@ Require `app-info.yaml`. Accept target markets, target locales, current listing 
 ## Workflow
 
 1. Read all of `app-info.yaml`, especially evidence, unknowns, claims to avoid, supported languages, and screenshots.
-2. Read [references/google-play-listing.md](references/google-play-listing.md).
-3. Audit any current listing for accuracy, duplication, localization quality, claim risk, and conversion gaps.
-4. Build a locale-specific term map by user problem, category, feature, and use case. Label qualitative terms when search data is unavailable.
-5. Draft title, short description, and full description. Count characters with Unicode code points and report counts beside every field.
-6. Map verified screenshots to a logical story and write captions that describe the visible screen and benefit.
-7. Produce experiment hypotheses with one variable per test and a measurable Play Console outcome.
-8. Validate field limits, claims, URLs, formatting, locale naturalness, and unresolved placeholders.
+2. From the `app-launch-system` root, run `python scripts/launch.py validate-app-info <app-info.yaml>` and stop on errors.
+3. Read [references/google-play-listing.md](references/google-play-listing.md).
+4. Audit any current listing for accuracy, duplication, localization quality, claim risk, and conversion gaps.
+5. Build a locale-specific term map by user problem, category, feature, and use case. Label qualitative terms when search data is unavailable.
+6. Draft title, short description, and full description. Count characters with Unicode code points and report counts beside every field.
+7. Map verified screenshots to a logical story and write captions that describe the visible screen and benefit.
+8. Produce experiment hypotheses with one variable per test and a measurable Play Console outcome.
+9. From the `app-launch-system` root, run `python scripts/launch.py validate-output <output>/aso` after writing files.
+10. Validate field limits, claims, URLs, formatting, locale naturalness, and unresolved placeholders.
 
 ## Deliverables
 

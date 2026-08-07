@@ -14,13 +14,15 @@ Require `app-info.yaml`. Accept a content goal, audience stage, target locales, 
 ## Workflow
 
 1. Read `app-info.yaml` and separate verified facts from inferred positioning.
-2. Read [references/editorial-policy.md](references/editorial-policy.md).
-3. Build topic clusters from target-user problems, supported features, and use cases. Assign one primary intent and one funnel stage to each topic.
-4. Create `<output>/blog/content-plan.yaml` from `../../templates/blog-template/content-plan.yaml`.
-5. Draft source-locale articles from `../../templates/blog-template/article.md`. Replace all placeholders and omit unsupported sections.
-6. Add natural internal links to product, feature, support, and related article pages. Do not invent destination URLs.
-7. Transcreate approved topics for each target locale. Adapt examples and query language while preserving product facts.
-8. Run the quality gates and return delivered paths, word counts, locales, source evidence, and items needing subject-matter or legal review.
+2. From the `app-launch-system` root, run `python scripts/launch.py validate-app-info <app-info.yaml>` and stop on errors.
+3. Read [references/editorial-policy.md](references/editorial-policy.md).
+4. Build topic clusters from target-user problems, supported features, and use cases. Assign one primary intent and one funnel stage to each topic.
+5. Create `<output>/blog/content-plan.yaml` from `../../templates/blog-template/content-plan.yaml`.
+6. Draft source-locale articles from `../../templates/blog-template/article.md`. Replace all placeholders and omit unsupported sections.
+7. Add natural internal links to product, feature, support, and related article pages. Do not invent destination URLs.
+8. Transcreate approved topics for each target locale. Adapt examples and query language while preserving product facts.
+9. From the `app-launch-system` root, run `python scripts/launch.py validate-output <output>/blog` before reporting success.
+10. Run the quality gates and return delivered paths, word counts, locales, source evidence, and items needing subject-matter or legal review.
 
 ## Article Requirements
 

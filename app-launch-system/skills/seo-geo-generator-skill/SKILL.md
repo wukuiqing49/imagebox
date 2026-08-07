@@ -14,13 +14,15 @@ Require `app-info.yaml`. Accept target locales, confirmed domain, existing URL i
 ## Workflow
 
 1. Read all product facts, evidence, target users, use cases, languages, and excluded claims.
-2. Read [references/seo-geo-policy.md](references/seo-geo-policy.md).
-3. Inventory existing URLs when a website is supplied. Preserve useful pages and avoid duplicate intent.
-4. Build locale-specific intent clusters: branded, category, problem, feature, use case, and support.
-5. Map one primary intent to each proposed page using `../../templates/seo-template/page-brief.yaml`.
-6. Produce concise answer blocks and FAQs from verified facts using `../../templates/seo-template/geo-answer.md`.
-7. Generate only applicable JSON-LD from `../../templates/seo-template/structured-data.json.tmpl`; ensure structured data matches visible page content.
-8. Deliver the output contract below and audit every claim, URL, locale alternate, and template token.
+2. From the `app-launch-system` root, run `python scripts/launch.py validate-app-info <app-info.yaml>` and stop on errors.
+3. Read [references/seo-geo-policy.md](references/seo-geo-policy.md).
+4. Inventory existing URLs when a website is supplied. Preserve useful pages and avoid duplicate intent.
+5. Build locale-specific intent clusters: branded, category, problem, feature, use case, and support.
+6. Map one primary intent to each proposed page using `../../templates/seo-template/page-brief.yaml`.
+7. Produce concise answer blocks and FAQs from verified facts using `../../templates/seo-template/geo-answer.md`.
+8. Generate only applicable JSON-LD from `../../templates/seo-template/structured-data.json.tmpl`; ensure structured data matches visible page content.
+9. From the `app-launch-system` root, run `python scripts/launch.py validate-output <output>/seo-geo` before reporting success.
+10. Deliver the output contract below and audit every claim, URL, locale alternate, and template token.
 
 ## Deliverables
 

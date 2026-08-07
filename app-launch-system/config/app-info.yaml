@@ -1,6 +1,14 @@
 schemaVersion: "1.0"
 sourceProject: ""
 analyzedAt: ""
+analysis:
+  status: "draft"
+  analyzerVersion: "1.0"
+  selectedModule: ""
+  selectedVariant: ""
+  validatedAt: ""
+  errors: []
+  warnings: []
 
 name: ""
 packageName: ""
@@ -41,6 +49,13 @@ brand:
   voice: []
   colors: []
   logo: ""
+
+assets:
+  root: "config/assets"
+  icon: ""
+  coverImage: ""
+  socialImage: ""
+  screenshots: []
 
 languages:
   source: "en-US"

@@ -1,0 +1,25 @@
+{
+  "name": "app-launch-system",
+  "version": "0.2.0",
+  "description": "Evidence-grounded launch content workflows for Android applications.",
+  "author": {
+    "name": "Local Workspace"
+  },
+  "license": "MIT",
+  "keywords": ["android", "launch", "aso", "seo", "website", "content"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Android App Launch System",
+    "shortDescription": "Analyze Android apps and generate launch assets",
+    "longDescription": "Create evidence-grounded websites, Google Play listings, SEO/GEO assets, and localized blog content from Android projects.",
+    "developerName": "Local Workspace",
+    "category": "Productivity",
+    "capabilities": ["Analyze", "Generate", "Localize", "Validate"],
+    "defaultPrompt": [
+      "Analyze this Android app and prepare launch metadata.",
+      "Generate a complete launch package from app-info.yaml.",
+      "Audit my Android launch assets for unsupported claims."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
