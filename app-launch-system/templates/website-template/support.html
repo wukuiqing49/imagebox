@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{LANG}}" dir="{{TEXT_DIRECTION}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{SUPPORT_PAGE_TITLE}}</title>
+  <meta name="description" content="{{SUPPORT_META_DESCRIPTION}}">
+  <link rel="canonical" href="{{SUPPORT_CANONICAL_URL}}">
+  {{HREFLANG_LINKS}}
+  <link rel="stylesheet" href="{{BASE_PATH}}assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">{{SKIP_TO_CONTENT}}</a>
+  <header class="site-header">
+    <a class="brand" href="{{HOME_URL}}"><img src="{{LOGO_PATH}}" alt="" width="40" height="40"><span>{{APP_NAME}}</span></a>
+  </header>
+  <main id="main" class="prose">
+    <p class="category">{{APP_NAME}} {{VERSION_NAME}}</p>
+    <h1>{{SUPPORT_HEADING}}</h1>
+    <p>{{SUPPORT_INTRO}}</p>
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">{{FAQ_HEADING}}</h2>
+      {{FAQ_ITEMS}}
+    </section>
+    <section aria-labelledby="contact-title">
+      <h2 id="contact-title">{{CONTACT_HEADING}}</h2>
+      <p>{{CONTACT_COPY}}</p>
+      <a class="primary-action" href="mailto:{{SUPPORT_EMAIL}}">{{CONTACT_CTA}}</a>
+    </section>
+  </main>
+  <footer><a href="{{HOME_URL}}">{{BACK_TO_APP}}</a> <a href="{{PRIVACY_URL}}">{{NAV_PRIVACY}}</a></footer>
+</body>
+</html>

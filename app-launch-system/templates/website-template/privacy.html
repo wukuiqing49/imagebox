@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{LANG}}" dir="{{TEXT_DIRECTION}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{PRIVACY_PAGE_TITLE}}</title>
+  <meta name="description" content="{{PRIVACY_META_DESCRIPTION}}">
+  <link rel="canonical" href="{{PRIVACY_CANONICAL_URL}}">
+  {{HREFLANG_LINKS}}
+  <link rel="stylesheet" href="{{BASE_PATH}}assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">{{SKIP_TO_CONTENT}}</a>
+  <header class="site-header">
+    <a class="brand" href="{{HOME_URL}}"><img src="{{LOGO_PATH}}" alt="" width="40" height="40"><span>{{APP_NAME}}</span></a>
+  </header>
+  <main id="main" class="prose">
+    <p class="category">{{LAST_UPDATED_LABEL}}: {{LAST_UPDATED_DATE}}</p>
+    <h1>{{PRIVACY_HEADING}}</h1>
+    {{PRIVACY_CONTENT}}
+  </main>
+  <footer><a href="{{HOME_URL}}">{{BACK_TO_APP}}</a> <a href="{{SUPPORT_URL}}">{{NAV_SUPPORT}}</a></footer>
+</body>
+</html>
