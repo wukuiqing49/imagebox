@@ -1,0 +1,47 @@
+schemaVersion: '1.0'
+locale: zh-CN
+pages:
+  /zh-CN/:
+    title: Batch Photo - Android 批量图片处理工作台
+    description: 在 Android 上完成批量压缩、尺寸调整、格式转换、隐私清理、证件照、人像背景和二维码处理。
+    primaryQuery: 集中处理重复的图片任务
+  /zh-CN/features/批处理工作流/:
+    title: 批处理工作流 - Batch Photo
+    description: 为多张图片组织处理操作，并持续查看任务进度。
+    primaryQuery: Android 批量处理图片
+  /zh-CN/features/压缩-尺寸与格式转换/:
+    title: 压缩、尺寸与格式转换 - Batch Photo
+    description: 配置文件体积、尺寸、比例以及 JPG、PNG 或 WebP 输出。
+    primaryQuery: Android 压缩照片
+  /zh-CN/features/图片水印/:
+    title: 图片水印 - Batch Photo
+    description: 添加文字或 Logo 水印，调整位置与样式，并在导出前预览。
+    primaryQuery: Android 图片加水印
+  /zh-CN/features/图片隐私清理/:
+    title: 图片隐私清理 - Batch Photo
+    description: 导出前检查并移除位置、设备、时间、作者和 EXIF 元数据。
+    primaryQuery: 删除照片位置信息
+  /zh-CN/features/敏感信息遮盖/:
+    title: 敏感信息遮盖 - Batch Photo
+    description: 检测图片中的人脸、车牌、身份证、银行卡和二维码，并遮盖选定区域。
+    primaryQuery: 图片敏感信息打码
+  /zh-CN/features/证件照工具/:
+    title: 证件照工具 - Batch Photo
+    description: 为人像选择背景、设置自定义尺寸并生成打印排版。
+    primaryQuery: Android 制作证件照
+  /zh-CN/features/人像换背景/:
+    title: 人像换背景 - Batch Photo
+    description: 在设备上识别人像主体并替换周围背景。
+    primaryQuery: Android 人像换背景
+  /zh-CN/features/二维码工具/:
+    title: 二维码工具 - Batch Photo
+    description: 创建、扫描、定制并导出二维码和海报布局。
+    primaryQuery: Android 二维码生成器
+  /zh-CN/features/批量重命名-zip-与-pdf/:
+    title: 批量重命名、ZIP 与 PDF - Batch Photo
+    description: 批量整理文件名，把图片打包为 ZIP，或按选择顺序合成为 PDF。
+    primaryQuery: Android 批量重命名照片
+  /zh-CN/features/附近二维码文件传输/:
+    title: 附近二维码文件传输 - Batch Photo
+    description: 用短时二维码配对两台附近 Android 手机，并直接传输选定文件。
+    primaryQuery: 二维码传输安卓文件

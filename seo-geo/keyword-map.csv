@@ -1,0 +1,23 @@
+locale,page,primary_query,supporting_queries,intent,status
+en-US,/,One workspace for repeated photo tasks,Batch Photo,product discovery,draft
+en-US,/features/batch-workflows/,batch photo processing Android,process multiple photos at once,feature evaluation,draft
+en-US,/features/compress-resize-convert/,compress photos on Android,resize multiple images | convert HEIC to JPG Android,feature evaluation,draft
+en-US,/features/watermark/,add watermark to photos Android,batch watermark images,feature evaluation,draft
+en-US,/features/privacy-cleanup/,remove EXIF metadata Android,remove photo location before sharing,feature evaluation,draft
+en-US,/features/privacy-redaction/,blur private information in photo,hide faces and text Android,feature evaluation,draft
+en-US,/features/id-photo/,ID photo maker Android,passport photo size app | 4x6 ID photo print sheet,feature evaluation,draft
+en-US,/features/portrait-background/,change portrait background Android,replace photo background color,feature evaluation,draft
+en-US,/features/qr-tools/,QR code maker Android,scan QR from gallery | QR poster creator,feature evaluation,draft
+en-US,/features/file-utilities/,batch rename photos Android,images to PDF Android | zip photos Android,feature evaluation,draft
+en-US,/features/qr-transfer/,transfer photos between Android phones QR,nearby file transfer without cloud,feature evaluation,draft
+zh-CN,/zh-CN/,集中处理重复的图片任务,Batch Photo,product discovery,draft
+zh-CN,/zh-CN/features/批处理工作流/,Android 批量处理图片,一次处理多张照片,feature evaluation,draft
+zh-CN,/zh-CN/features/压缩-尺寸与格式转换/,Android 压缩照片,批量调整图片尺寸 | HEIC 转 JPG,feature evaluation,draft
+zh-CN,/zh-CN/features/图片水印/,Android 图片加水印,批量添加图片水印,feature evaluation,draft
+zh-CN,/zh-CN/features/图片隐私清理/,删除照片位置信息,Android 清除图片 EXIF,feature evaluation,draft
+zh-CN,/zh-CN/features/敏感信息遮盖/,图片敏感信息打码,照片人脸车牌遮盖,feature evaluation,draft
+zh-CN,/zh-CN/features/证件照工具/,Android 制作证件照,自定义尺寸证件照,feature evaluation,draft
+zh-CN,/zh-CN/features/人像换背景/,Android 人像换背景,照片背景换颜色,feature evaluation,draft
+zh-CN,/zh-CN/features/二维码工具/,Android 二维码生成器,识别相册二维码 | 二维码海报制作,feature evaluation,draft
+zh-CN,/zh-CN/features/批量重命名-zip-与-pdf/,Android 批量重命名照片,图片合成 PDF | 照片打包 ZIP,feature evaluation,draft
+zh-CN,/zh-CN/features/附近二维码文件传输/,二维码传输安卓文件,两台安卓手机互传照片,feature evaluation,draft

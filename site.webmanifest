@@ -1,0 +1,17 @@
+{
+  "name": "Batch Photo",
+  "short_name": "Batch Photo",
+  "description": "Process groups of photos with compression, resizing, conversion, privacy cleanup, portrait, ID photo, and QR tools on Android.",
+  "lang": "en-US",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#1268D3",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}

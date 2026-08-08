@@ -1,0 +1,1450 @@
+{
+  "schemaVersion": "1.0",
+  "projectPath": "C:\\work\\AI\\PhotoKit",
+  "scannedAt": "2026-08-08T03:00:55.405691+00:00",
+  "applicationModules": [
+    "build.gradle",
+    "app/build.gradle",
+    "gradle/libs.versions.toml"
+  ],
+  "gradle": [
+    {
+      "path": "build.gradle",
+      "applicationModule": true,
+      "plugins": [
+        "aboutlibraries.plugin.android",
+        "android.application",
+        "android.asset.pack",
+        "android.dynamic.feature",
+        "android.library",
+        "kotlin.android",
+        "ksp"
+      ],
+      "namespace": null,
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": null,
+      "targetSdk": null
+    },
+    {
+      "path": "app/build.gradle",
+      "applicationModule": true,
+      "plugins": [
+        "aboutlibraries.plugin.android",
+        "android.application",
+        "kotlin.android"
+      ],
+      "namespace": null,
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": "="
+    },
+    {
+      "path": "core/core_archive/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.archive",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_base/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.core.base",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_exif/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android",
+        "ksp"
+      ],
+      "namespace": "com.wkq.exif",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_feature_config/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.feature.config",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_google/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.google",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_image_render/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.imagerender",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_location/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android",
+        "ksp"
+      ],
+      "namespace": "com.wkq.location",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_media_store/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.mediastore",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_pdf/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.pdf",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_qr_poster/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.qrposter",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_qr_transfer/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.qrtransfer",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_qrcode/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.qrcode",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_share/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.share",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_task/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.task",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_template/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.template",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/core_utils/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.core.utils",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/id-photo-library/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android",
+        "ksp"
+      ],
+      "namespace": "com.wkq.photo.idlibrary",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "core/phototoolkit-engine/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.phototoolkit.engine",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": "="
+    },
+    {
+      "path": "core/phototoolkit-raw/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.phototoolkit.raw",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": "="
+    },
+    {
+      "path": "core/portrait-model-assets/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.asset.pack"
+      ],
+      "namespace": null,
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": null,
+      "targetSdk": null
+    },
+    {
+      "path": "feature/feature_app/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.feature.app",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "feature/feature_res/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.library"
+      ],
+      "namespace": "com.wkq.photo.feature.res",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "feature/feature_runtime/build.gradle",
+      "applicationModule": false,
+      "plugins": [
+        "android.dynamic.feature",
+        "kotlin.android"
+      ],
+      "namespace": "com.wkq.photo.feature.runtime",
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": null
+    },
+    {
+      "path": "gradle/libs.versions.toml",
+      "applicationModule": true,
+      "plugins": [],
+      "namespace": null,
+      "applicationId": null,
+      "versionName": null,
+      "versionCode": null,
+      "minSdk": "=",
+      "targetSdk": "="
+    }
+  ],
+  "manifests": [
+    {
+      "path": "app/src/debug/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": [
+        ".SplashActivity"
+      ]
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.INTERNET",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "features": [],
+      "application": {
+        "label": "@string/configured_app_name",
+        "icon": "@mipmap/ic_launcher",
+        "theme": "@style/Theme.PhotoKit"
+      },
+      "launcherActivities": [
+        ".SplashActivity"
+      ]
+    },
+    {
+      "path": "core/core_archive/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_base/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_exif/src/main/AndroidManifest.xml",
+      "package": "com.wkq.exif",
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_google/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.INTERNET",
+        "android.permission.WAKE_LOCK"
+      ],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_image_render/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_location/src/debug/AndroidManifest.xml",
+      "package": null,
+      "permissions": [
+        "android.permission.ACCESS_LOCATION_EXTRA_COMMANDS",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_WIFI_STATE"
+      ],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_location/src/main/AndroidManifest.xml",
+      "package": "com.wkq.location",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_media_store/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_pdf/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_qr_poster/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_qr_transfer/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_qrcode/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_share/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_task/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_template/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/core_utils/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/id-photo-library/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/phototoolkit-engine/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "core/phototoolkit-raw/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "feature/feature_app/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_ADVERTISE",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.CAMERA",
+        "android.permission.CHANGE_WIFI_STATE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE",
+        "android.permission.NEARBY_WIFI_DEVICES",
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "feature/feature_res/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "feature/feature_runtime/src/debug/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    },
+    {
+      "path": "feature/feature_runtime/src/main/AndroidManifest.xml",
+      "package": null,
+      "permissions": [],
+      "features": [],
+      "application": {
+        "label": null,
+        "icon": null,
+        "theme": null
+      },
+      "launcherActivities": []
+    }
+  ],
+  "stringResources": [
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "locale": "default",
+      "strings": {
+        "app_name": "ImgBox",
+        "feature_runtime_title": "Photo tools"
+      }
+    },
+    {
+      "path": "app/src/main/res/values-en/strings.xml",
+      "locale": "en",
+      "strings": {
+        "app_name": "ImgBox",
+        "splash_subtitle": "Batch process your photos"
+      }
+    },
+    {
+      "path": "app/src/main/res/values-zh-rCN/strings.xml",
+      "locale": "zh-CN",
+      "strings": {
+        "app_name": "Batch Photo",
+        "splash_subtitle": "批量处理你的照片"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values/strings.xml",
+      "locale": "default",
+      "strings": {
+        "rate_dialog_default_title": "Enjoying %1$s?",
+        "rate_dialog_btn_action_default": "Rate",
+        "rate_dialog_btn_action_good": "Rate on Store",
+        "rate_dialog_btn_action_bad": "Send Feedback",
+        "rate_feedback_email_empty": "Feedback email is not configured.",
+        "google_billing_products_title": "Available Plans",
+        "google_billing_empty": "No billing plans configured.",
+        "google_billing_redeem_page_title": "Redeem Google Play code"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-ar/strings.xml",
+      "locale": "ar",
+      "strings": {
+        "rate_dialog_default_title": "هل أعجبك %1$s؟",
+        "rate_dialog_btn_action_default": "تقييم",
+        "rate_dialog_btn_action_good": "قيّم في المتجر",
+        "rate_dialog_btn_action_bad": "إرسال ملاحظات",
+        "rate_feedback_email_empty": "لم يتم إعداد بريد الملاحظات.",
+        "google_billing_products_title": "الخطط المتاحة",
+        "google_billing_empty": "لم يتم إعداد أي خطط دفع.",
+        "google_billing_redeem_page_title": "استخدام رمز Google Play"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-de/strings.xml",
+      "locale": "de",
+      "strings": {
+        "rate_dialog_default_title": "Gefällt Ihnen %1$s?",
+        "rate_dialog_btn_action_default": "Bewerten",
+        "rate_dialog_btn_action_good": "Im Store bewerten",
+        "rate_dialog_btn_action_bad": "Feedback senden",
+        "rate_feedback_email_empty": "Feedback-E-Mail ist nicht konfiguriert.",
+        "google_billing_products_title": "Verfügbare Tarife",
+        "google_billing_empty": "Keine Abrechnungstarife konfiguriert.",
+        "google_billing_redeem_page_title": "Google Play Code einloesen"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-es/strings.xml",
+      "locale": "es",
+      "strings": {
+        "rate_dialog_default_title": "¿Te gusta %1$s?",
+        "rate_dialog_btn_action_default": "Calificar",
+        "rate_dialog_btn_action_good": "Calificar en la tienda",
+        "rate_dialog_btn_action_bad": "Enviar comentarios",
+        "rate_feedback_email_empty": "El correo de comentarios no está configurado.",
+        "google_billing_products_title": "Planes disponibles",
+        "google_billing_empty": "No hay planes de facturación configurados.",
+        "google_billing_redeem_page_title": "Canjear codigo de Google Play"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-fr/strings.xml",
+      "locale": "fr",
+      "strings": {
+        "rate_dialog_default_title": "Vous aimez %1$s ?",
+        "rate_dialog_btn_action_default": "Noter",
+        "rate_dialog_btn_action_good": "Noter sur la boutique",
+        "rate_dialog_btn_action_bad": "Envoyer un avis",
+        "rate_feedback_email_empty": "L’adresse e-mail de retour n’est pas configurée.",
+        "google_billing_products_title": "Offres disponibles",
+        "google_billing_empty": "Aucune offre de facturation configurée.",
+        "google_billing_redeem_page_title": "Utiliser un code Google Play"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-it/strings.xml",
+      "locale": "it",
+      "strings": {
+        "rate_dialog_default_title": "Ti piace %1$s?",
+        "rate_dialog_btn_action_default": "Valuta",
+        "rate_dialog_btn_action_good": "Valuta nello store",
+        "rate_dialog_btn_action_bad": "Invia feedback",
+        "rate_feedback_email_empty": "L’email per il feedback non è configurata.",
+        "google_billing_products_title": "Piani disponibili",
+        "google_billing_empty": "Nessun piano di fatturazione configurato.",
+        "google_billing_redeem_page_title": "Riscatta codice Google Play"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-ja/strings.xml",
+      "locale": "ja",
+      "strings": {
+        "rate_dialog_default_title": "%1$s を気に入っていますか？",
+        "rate_dialog_btn_action_default": "評価",
+        "rate_dialog_btn_action_good": "ストアで評価",
+        "rate_dialog_btn_action_bad": "フィードバックを送信",
+        "rate_feedback_email_empty": "フィードバック用メールアドレスが設定されていません。",
+        "google_billing_products_title": "利用可能なプラン",
+        "google_billing_empty": "課金プランが設定されていません。",
+        "google_billing_redeem_page_title": "Google Playコードを利用"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-ko/strings.xml",
+      "locale": "ko",
+      "strings": {
+        "rate_dialog_default_title": "%1$s이 마음에 드시나요?",
+        "rate_dialog_btn_action_default": "평가",
+        "rate_dialog_btn_action_good": "스토어에서 평가",
+        "rate_dialog_btn_action_bad": "피드백 보내기",
+        "rate_feedback_email_empty": "피드백 이메일이 설정되어 있지 않습니다.",
+        "google_billing_products_title": "사용 가능한 플랜",
+        "google_billing_empty": "설정된 결제 플랜이 없습니다.",
+        "google_billing_redeem_page_title": "Google Play 코드 사용"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-pt/strings.xml",
+      "locale": "pt",
+      "strings": {
+        "rate_dialog_default_title": "Está gostando de %1$s?",
+        "rate_dialog_btn_action_default": "Avaliar",
+        "rate_dialog_btn_action_good": "Avaliar na loja",
+        "rate_dialog_btn_action_bad": "Enviar feedback",
+        "rate_feedback_email_empty": "O e-mail de feedback não está configurado.",
+        "google_billing_products_title": "Planos disponíveis",
+        "google_billing_empty": "Nenhum plano de cobrança configurado.",
+        "google_billing_redeem_page_title": "Resgatar codigo do Google Play"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-ru/strings.xml",
+      "locale": "ru",
+      "strings": {
+        "rate_dialog_default_title": "Вам нравится %1$s?",
+        "rate_dialog_btn_action_default": "Оценить",
+        "rate_dialog_btn_action_good": "Оценить в магазине",
+        "rate_dialog_btn_action_bad": "Отправить отзыв",
+        "rate_feedback_email_empty": "Адрес для обратной связи не настроен.",
+        "google_billing_products_title": "Доступные планы",
+        "google_billing_empty": "Платежные планы не настроены.",
+        "google_billing_redeem_page_title": "Активировать код Google Play"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-zh/strings.xml",
+      "locale": "zh",
+      "strings": {
+        "rate_dialog_default_title": "喜欢 %1$s 吗？",
+        "rate_dialog_btn_action_default": "评分",
+        "rate_dialog_btn_action_good": "去评分",
+        "rate_dialog_btn_action_bad": "发送反馈",
+        "rate_feedback_email_empty": "未配置反馈邮箱。",
+        "google_billing_products_title": "可用方案",
+        "google_billing_empty": "未配置任何订阅方案。",
+        "google_billing_redeem_page_title": "兑换 Google Play 代码"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-zh-rCN/strings.xml",
+      "locale": "zh-CN",
+      "strings": {
+        "rate_dialog_default_title": "喜欢 %1$s 吗？",
+        "rate_dialog_btn_action_default": "评分",
+        "rate_dialog_btn_action_good": "去评分",
+        "rate_dialog_btn_action_bad": "发送反馈",
+        "rate_feedback_email_empty": "未配置反馈邮箱。",
+        "google_billing_products_title": "可用方案",
+        "google_billing_empty": "未配置任何订阅方案。",
+        "google_billing_redeem_page_title": "兑换 Google Play 代码"
+      }
+    },
+    {
+      "path": "core/core_google/src/main/res/values-zh-rTW/strings.xml",
+      "locale": "zh-TW",
+      "strings": {
+        "rate_dialog_default_title": "喜歡 %1$s 嗎？",
+        "rate_dialog_btn_action_default": "評分",
+        "rate_dialog_btn_action_good": "去評分",
+        "rate_dialog_btn_action_bad": "傳送回饋",
+        "rate_feedback_email_empty": "未設定回饋信箱。",
+        "google_billing_products_title": "可用方案",
+        "google_billing_empty": "未設定任何訂閱方案。",
+        "google_billing_redeem_page_title": "兌換 Google Play 代碼"
+      }
+    },
+    {
+      "path": "feature/feature_res/src/main/res/values/strings.xml",
+      "locale": "default",
+      "strings": {
+        "feature_res_module_name": "PhotoKit resources"
+      }
+    },
+    {
+      "path": "feature/feature_res/src/main/res/values-en/strings.xml",
+      "locale": "en",
+      "strings": {
+        "feature_res_module_name": "PhotoKit resources"
+      }
+    },
+    {
+      "path": "feature/feature_res/src/main/res/values-zh-rCN/strings.xml",
+      "locale": "zh-CN",
+      "strings": {
+        "feature_res_module_name": "PhotoKit resources"
+      }
+    }
+  ],
+  "documents": [
+    {
+      "path": "README.md",
+      "headings": [
+        "AndroidSkill",
+        "目录",
+        "项目技术栈",
+        "使用 Prompt",
+        "常用 Workflow",
+        "Figma",
+        "Google Play 素材",
+        "验证",
+        "维护原则"
+      ]
+    },
+    {
+      "path": "core/core_google/README.md",
+      "headings": [
+        "core_google 接入说明",
+        "一、模块能力",
+        "二、依赖方式",
+        "三、初始化",
+        "四、配置归属表",
+        "五、AdMob App ID",
+        "六、Google 登录",
+        "七、广告",
+        "Banner",
+        "插屏广告",
+        "激励广告",
+        "八、Google Play Billing",
+        "九、Firebase Analytics",
+        "十、评分反馈",
+        "十一、注意事项"
+      ]
+    },
+    {
+      "path": "core/id-photo-library/README.md",
+      "headings": [
+        "证件照规则数据库",
+        "模块边界",
+        "Schema 分层",
+        "数据生产边界",
+        "国际化",
+        "发布和回滚"
+      ]
+    },
+    {
+      "path": "core/phototoolkit-engine/README.md",
+      "headings": [
+        "PhotoToolkit Engine",
+        "Supported Formats",
+        "ID Photo Processing",
+        "Native Runtime",
+        "Build",
+        "Use"
+      ]
+    },
+    {
+      "path": "core/portrait-model-assets/README.md",
+      "headings": [
+        "portrait-model-assets",
+        "包内文件"
+      ]
+    },
+    {
+      "path": "doc/AGENT_USAGE.md",
+      "headings": [
+        "Android Agent 工作流使用说明",
+        "1. 加载关系",
+        "客户端入口",
+        "2. 推荐使用方式",
+        "2.1 直接描述任务",
+        "2.2 使用 Prompt",
+        "2.3 明确指定 Workflow",
+        "2.4 直接调用 Skill",
+        "3. Prompt 与 Workflow 对照",
+        "4. Skill 能力表",
+        "5. 全部 Workflow 使用方法",
+        "5.1 `create-project.md`：创建或调整工程",
+        "5.2 `change-architecture.md`：调整架构和共享能力",
+        "5.3 `implement-page.md`：实现或修改页面",
+        "5.4 `localize-content.md`：修改文案与多语言",
+        "5.5 `change-build.md`：修改构建与发布",
+        "5.6 `fix-bug.md`：诊断并修复 Bug",
+        "5.7 `figma-process.md`：Figma 分析阶段",
+        "5.8 `figma-code.md`：Figma 实现阶段",
+        "5.9 `prepare-play-assets.md`：准备 Google Play 素材",
+        "6. 项目配置",
+        "当前技术栈",
+        "脚手架参数",
+        "最终事实源",
+        "7. 验证命令",
+        "8. 使用原则"
+      ]
+    },
+    {
+      "path": "doc/AI_DESIGN_BRIEF.md",
+      "headings": [
+        "Batch Photo 设计生成说明",
+        "1. 项目定位",
+        "2. 设计可使用的功能范围",
+        "已具备的核心能力",
+        "已规划但待页面接入的工作流能力",
+        "不要设计成“已可用”的能力",
+        "3. 视觉方向",
+        "气质",
+        "色彩与样式",
+        "响应式与 RTL",
+        "4. 必需页面",
+        "A. 首页 / 任务",
+        "B. 图片导入",
+        "C. 工作流编辑器",
+        "D. 批处理进度",
+        "E. 结果与导出",
+        "F. AI 证件照",
+        "G. 证件照相纸排版",
+        "5. 关键状态",
+        "6. 页面应展示的真实数据",
+        "7. 文案原则",
+        "8. 可直接交给设计生成 AI 的提示词"
+      ]
+    },
+    {
+      "path": "doc/FIGMA.md",
+      "headings": [
+        "Figma 到 Android 使用说明",
+        "入口",
+        "分析阶段",
+        "实现阶段",
+        "主要产物",
+        "验证"
+      ]
+    },
+    {
+      "path": "doc/PROJECT_OVERVIEW.md",
+      "headings": [
+        "Batch Photo 项目整体说明",
+        "项目简介",
+        "目标用户",
+        "核心使用流程",
+        "核心功能",
+        "基础图片处理",
+        "专业格式和隐私",
+        "AI 人像与证件照",
+        "技术基础",
+        "当前功能边界",
+        "产品方向",
+        "设计原则"
+      ]
+    },
+    {
+      "path": "doc/Privacy Workflow（产品规划）.md",
+      "headings": [
+        "Privacy Workflow（产品规划）",
+        "产品定位",
+        "目标用户",
+        "核心模块",
+        "1. Photo Privacy（照片隐私）",
+        "基础功能",
+        "Metadata",
+        "AI 隐私检测",
+        "2. Document Privacy（文档脱敏）",
+        "3. Metadata Manager（元数据）",
+        "4. Secure Export（安全导出）",
+        "工作流（核心价值）",
+        "工作流一：分享照片",
+        "工作流二：发送文档",
+        "工作流三：记者模式",
+        "工作流四：工程模式",
+        "工作流五：HR 模式",
+        "工作流六：批量处理",
+        "AI 能力",
+        "图片",
+        "文档",
+        "免费版",
+        "Pro",
+        "产品页面",
+        "Home",
+        "Workflow",
+        "History",
+        "后续扩展",
+        "产品价值"
+      ]
+    },
+    {
+      "path": "doc/README.md",
+      "headings": [
+        "Google Play 素材提示词方案",
+        "目录结构",
+        "文件说明",
+        "1. 图标提示词",
+        "2. 手机截图提示词",
+        "3. 横幅图提示词",
+        "4. 视频预览提示词",
+        "输入素材目录",
+        "通用原则",
+        "推荐工作流",
+        "通用变量模板"
+      ]
+    },
+    {
+      "path": "doc/custom-store-listing-keywords.md",
+      "headings": [
+        "Google Play 自定义商品详情与搜索关键词配置",
+        "核心结论",
+        "多语言 Google Play ASO 生成提示词",
+        "完整提示词",
+        "[LOCALE] - [COUNTRY_OR_REGION]",
+        "输入资料模板",
+        "多语言配置使用方式",
+        "搜索关键词注入脚本",
+        "使用方法"
+      ]
+    },
+    {
+      "path": "doc/figma-icon-generation-prompt.md",
+      "headings": [
+        "Batch Photo 图标与插图生成提示词",
+        "产品定位",
+        "资产分类原则",
+        "A. 单色可 Tint 图标",
+        "B. 彩色识别资产",
+        "颜色参考",
+        "通用导出要求",
+        "A. 单色可 Tint 图标清单",
+        "1. 底部 Tab 图标",
+        "2. 顶部栏与导航图标",
+        "3. 首页 Home 图标",
+        "4. 任务状态与任务操作图标",
+        "5. 批处理 Batch 图标",
+        "6. 工具 Tools 图标",
+        "7. 我的 Mine 图标",
+        "8. 设置 Settings 图标",
+        "9. 文件与导出单色图标",
+        "10. 通用操作单色图标",
+        "11. 权限单色图标",
+        "B. 彩色识别资产清单",
+        "1. 品牌资产",
+        "2. 第三方品牌",
+        "3. Pro / 权益彩色徽章",
+        "4. 文件类型彩色图标",
+        "5. 任务状态彩色图标",
+        "6. 首页主卡彩色插图",
+        "7. 批处理流程彩色徽章",
+        "8. 空态和权限彩色插图",
+        "Icon Sheet 预览要求",
+        "1. 首页常用工具",
+        "2. 工具页列表",
+        "3. 底部 Tab",
+        "4. 任务状态",
+        "5. 彩色资产",
+        "首版最小清单",
+        "A. 单色可 Tint SVG",
+        "B. 彩色资产"
+      ]
+    },
+    {
+      "path": "doc/google-play-feature-graphic-prompt.md",
+      "headings": [
+        "Google Play 置顶大图提示词",
+        "完整提示词",
+        "输入模板",
+        "精简版"
+      ]
+    },
+    {
+      "path": "doc/google-play-icon-prompt.md",
+      "headings": [
+        "应用图标提示词",
+        "完整提示词",
+        "输入模板",
+        "精简版"
+      ]
+    },
+    {
+      "path": "doc/google-play-screenshot-prompt.md",
+      "headings": [
+        "Google Play 商店截图提示词",
+        "完整提示词",
+        "输入模板",
+        "精简版"
+      ]
+    },
+    {
+      "path": "doc/google-play-video-prompt.md",
+      "headings": [
+        "通用 Google Play 视频脚本提示词",
+        "使用方式",
+        "精简版"
+      ]
+    },
+    {
+      "path": "doc/隐私功能.md",
+      "headings": [
+        "项目环境",
+        "需要新增的依赖",
+        "功能目标",
+        "需要检测的内容",
+        "人脸",
+        "二维码和条形码",
+        "OCR 敏感文字",
+        "隐私识别规则",
+        "邮箱",
+        "手机号",
+        "银行卡号",
+        "身份证号和证件号码",
+        "地址",
+        "统一结果结构",
+        "检测器接口",
+        "区域合并规则",
+        "图片方向",
+        "检测框编辑 View",
+        "输出给 libvips",
+        "性能要求",
+        "实现范围限制",
+        "最终要求"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "path": "app/src/main/res/playstore-icon.png",
+      "bytes": 80095,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "bytes": 3810,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "app/src/main/res/mipmap-ldpi/ic_launcher.png",
+      "bytes": 1278,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "bytes": 2145,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "bytes": 5639,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "bytes": 10223,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "bytes": 15308,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "core/core_exif/src/test/resources/test.jpg",
+      "bytes": 22,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_ai_office.jpg",
+      "bytes": 4580,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_ai_outdoor.jpg",
+      "bytes": 8473,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_ai_portrait_sample.jpg",
+      "bytes": 54318,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_ai_studio.jpg",
+      "bytes": 4141,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_batch_rename_sample_1.jpg",
+      "bytes": 7170,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_batch_rename_sample_2.jpg",
+      "bytes": 13762,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_batch_rename_sample_3.jpg",
+      "bytes": 21735,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_batch_rename_sample_4.jpg",
+      "bytes": 13762,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_batch_sample_1.jpg",
+      "bytes": 10518,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_batch_sample_2.jpg",
+      "bytes": 15845,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_batch_sample_3.jpg",
+      "bytes": 6301,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_batch_sample_4.jpg",
+      "bytes": 7408,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_compression_sample.jpg",
+      "bytes": 45966,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_format_convert_preview.jpg",
+      "bytes": 50603,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_format_convert_sample.jpg",
+      "bytes": 50603,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_home_recent_id_photo.jpg",
+      "bytes": 15197,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_home_recent_photo_compress.jpg",
+      "bytes": 7279,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_home_recent_privacy_clean.jpg",
+      "bytes": 5651,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_id_photo_sample.jpg",
+      "bytes": 14901,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_privacy_banner.jpg",
+      "bytes": 27302,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_profile_avatar.jpg",
+      "bytes": 2799,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_qr_sample.jpg",
+      "bytes": 4555,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_resize_editor_preview.jpg",
+      "bytes": 29232,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_template_helper.jpg",
+      "bytes": 4274,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_zip_export_sample_1.jpg",
+      "bytes": 16135,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_zip_export_sample_2.jpg",
+      "bytes": 12182,
+      "likelyScreenshot": false
+    },
+    {
+      "path": "feature/feature_app/src/main/res/drawable-nodpi/img_zip_export_sample_3.jpg",
+      "bytes": 18991,
+      "likelyScreenshot": false
+    }
+  ],
+  "sourceInventory": {
+    "kotlinFiles": 311,
+    "javaFiles": 0,
+    "composeMentions": 0,
+    "totalFiles": 1282
+  },
+  "warnings": []
+}

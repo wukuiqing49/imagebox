@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>图片隐私清理 - Batch Photo</title>
+  <meta name="description" content="导出前检查并移除位置、设备、时间、作者和 EXIF 元数据。">
+  <meta name="theme-color" content="#1268D3">
+  
+  
+  <link rel="manifest" href="../../../site.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"图片隐私清理","description":"导出前检查并移除位置、设备、时间、作者和 EXIF 元数据。","mainEntity":{"@id":"#privacy-cleanup-app"}},{"@type":"SoftwareApplication","@id":"#privacy-cleanup-app","name":"Batch Photo","operatingSystem":"Android","featureList":["检查选中照片的元数据隐私风险。","移除 GPS 坐标、城市、街道和地理围栏标签。","移除相机型号、光圈、快门、焦距和详细 EXIF 参数。","移除拍摄时间、修改时间、作者、摄影师、版权和 IPTC 版权数据。"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"会删除原图吗？","acceptedAnswer":{"@type":"Answer","text":"该流程生成处理后的输出；在删除原文件前应先检查导出结果。"}},{"@type":"Question","name":"可以只删除位置信息吗？","acceptedAnswer":{"@type":"Answer","text":"可以，位置、设备、时间以及作者版权数据按独立类别提供。"}}]},{"@type":"Organization","@id":"https://heyehoi.cn/#organization","name":"上海促动科技有限公司","alternateName":"AndroidManTou","url":"https://heyehoi.cn/","email":"wukuiqing@gmail.com","address":{"@type":"PostalAddress","streetAddress":"金山区枫泾镇环东一路65弄11号（枫泾经济小区）","addressLocality":"金山区","addressRegion":"上海市","postalCode":"201501","addressCountry":"CN"}}]}</script>
+  <script id="locale-routes" type="application/json">{"sourceLocale":"en-US","currentLocale":"zh-CN","autoRedirect":false,"rememberSelection":true,"storageKey":"com.wkq.photo:locale","aliases":{"zh":"zh-CN"},"locales":[{"code":"en-US","url":"../../../features/privacy-cleanup/"},{"code":"zh-CN","url":"./"}]}</script>
+  <script src="../../../assets/locale-router.js" defer></script>
+</head>
+<body class="feature-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="Batch Photo"><img src="../../../assets/icon.png" alt="" width="40" height="40"><span>Batch Photo</span></a>
+    <nav aria-label="主导航">
+      <a href="../../">首页</a>
+      <a href="../../../blog/zh-CN/">博客</a>
+      <a href="../../about.html">公司</a>
+      <a href="../../support.html">支持</a>
+      <label class="language-picker"><span class="visually-hidden">语言</span><select data-locale-switcher aria-label="语言"><option value="en-US">English</option><option value="zh-CN">简体中文</option></select></label>
+    </nav>
+  </header>
+  <main id="main">
+    <article class="feature-detail">
+      <header class="feature-hero">
+        <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../">首页</a><span aria-hidden="true">/</span><a href="../../#features">功能</a></nav>
+        <p class="category">已验证功能</p>
+        <h1>图片隐私清理</h1>
+        <p class="tagline">导出前检查并移除位置、设备、时间、作者和 EXIF 元数据。</p>
+        <p class="feature-problem"><strong>解决什么问题:</strong> 分享的照片可能包含发送者并不想公开的位置、设备、时间、作者和版权元数据。</p>
+      </header>
+      <figure class="feature-media"><img src="../../../assets/screenshots/05-id-photo.png" alt="导出前检查并移除位置、设备、时间、作者和 EXIF 元数据。" loading="eager"><figcaption>导出前检查并移除位置、设备、时间、作者和 EXIF 元数据。</figcaption></figure>
+      <div class="feature-content-grid">
+        <section><h2>可以完成什么</h2><ul><li>检查选中照片的元数据隐私风险。</li><li>移除 GPS 坐标、城市、街道和地理围栏标签。</li><li>移除相机型号、光圈、快门、焦距和详细 EXIF 参数。</li><li>移除拍摄时间、修改时间、作者、摄影师、版权和 IPTC 版权数据。</li></ul></section>
+        <section><h2>可配置选项</h2><ul><li>位置字段</li><li>设备与拍摄参数</li><li>时间字段</li><li>作者与版权字段</li></ul></section>
+        <section><h2>支持的输入</h2><ul><li>包含可读取元数据的图片</li></ul></section>
+        <section><h2>生成的结果</h2><ul><li>清除所选元数据字段后的图片副本</li></ul></section>
+      </div>
+      <section class="feature-workflow"><h2>操作流程</h2><ol><li>选择准备分享或导出的照片。</li><li>运行隐私检查。</li><li>查看检测到的元数据类别。</li><li>选择需要删除的信息。</li><li>导出副本并重新检查元数据。</li></ol></section>
+      <section class="feature-limitations"><h2>使用限制</h2><ul><li>只能清理应用当前可识别和处理的元数据字段。</li><li>请检查导出副本，不要默认所有第三方自定义字段都已移除。</li></ul></section>
+      <section class="feature-faq"><h2>常见问题</h2><details><summary>会删除原图吗？</summary><p>该流程生成处理后的输出；在删除原文件前应先检查导出结果。</p></details><details><summary>可以只删除位置信息吗？</summary><p>可以，位置、设备、时间以及作者版权数据按独立类别提供。</p></details></section>
+      <section class="feature-evidence"><h2>项目证据</h2><ul class="evidence-list"><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt</code></li><li><code>feature/feature_app/src/main/res/values/batch_privacy_strings.xml</code></li></ul></section>
+      <a class="primary-action" href="../../../blog/zh-CN/图片隐私清理/">阅读相关指南</a>
+    </article>
+  </main>
+  <footer>
+    <p>&copy; 2026 上海促动科技有限公司. 保留所有权利。</p>
+    <nav aria-label="页脚导航">
+      <a href="../../privacy.html">隐私</a>
+      <a href="../../about.html">公司</a>
+      <a href="../../support.html">支持</a>
+    </nav>
+  </footer>
+</body>
+</html>

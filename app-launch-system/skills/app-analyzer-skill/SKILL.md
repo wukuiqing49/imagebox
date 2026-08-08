@@ -9,7 +9,7 @@ Create a fact-grounded product record from an Android project. Treat source file
 
 ## Inputs
 
-Require an absolute Android project path. Accept an optional output directory, target locales, known Google Play URL, and developer details. Default the output to `<app-launch-system>/launch-output/app-info.yaml` and never modify Android source files.
+Require an absolute Android project path. Accept an optional output directory, target locales, known Google Play URL, and developer details. Default the output to `<project-root>/app-info.yaml`, where `<project-root>` is the directory containing `app-launch-system`, and never modify Android source files.
 
 ## Workflow
 
@@ -25,9 +25,10 @@ Require an absolute Android project path. Accept an optional output directory, t
    - privacy, support, release, and store-listing documents
 4. Read [references/evidence-policy.md](references/evidence-policy.md) before resolving conflicts or assigning confidence.
 5. Copy `../../config/app-info.yaml` to the output location and replace every sample value. Remove empty example list items; preserve empty scalars or arrays for unknown optional values.
-6. Validate every feature and marketing claim against at least one evidence path. Put unresolved facts in `unknowns`; put unsafe or contradicted statements in `claimsToAvoid`.
-7. From the `app-launch-system` root, run `python scripts/launch.py validate-app-info <output-dir>/app-info.yaml`. Fix all errors before handing off. Treat warnings and unresolved `unknowns` as explicit handoff items.
-8. Report the created path, verified facts, inferred items, validation result, and blockers. Do not silently guess missing business details.
+6. For every user-visible feature, build `details` from direct evidence: the user problem, at least two capabilities, supported inputs and outputs, configurable options, at least three real steps, known limitations, search intents, and at least one factual FAQ. Do not expand a one-line feature description into these fields. If the source does not prove a field, leave the feature content-incomplete so later stages skip its feature page and blog.
+7. Validate every feature and marketing claim against at least one evidence path. Put unresolved facts in `unknowns`; put unsafe or contradicted statements in `claimsToAvoid`.
+8. From the `app-launch-system` root, run `python scripts/launch.py validate-app-info <output-dir>/app-info.yaml`. Fix all errors before handing off. Treat warnings and unresolved `unknowns` as explicit handoff items.
+9. Report the created path, verified facts, content-ready feature count, inferred items, validation result, and blockers. Do not silently guess missing business details.
 
 ## Extraction Rules
 
@@ -49,11 +50,11 @@ Find all modules that apply an Android application plugin. If exactly one exists
 
 ## Full Launch Handoff
 
-When the user requests the complete launch package, keep all generated files under `<app-launch-system>/launch-output/`, finish `app-info.yaml` first, then use these skills in order with that exact file:
+When the user requests the complete launch package, keep all generated files under `<project-root>/`, finish `app-info.yaml` first, then use these skills in order with that exact file:
 
 1. `$website-generator-skill`
 2. `$seo-geo-generator-skill`
 3. `$aso-generator-skill`
 4. `$blog-generator-skill`
 
-Keep all generated artifacts under `<app-launch-system>/launch-output/` unless the user specifies another destination. Do not deploy, publish, upload to Google Play, or alter external services without an explicit request.
+Keep all generated artifacts under `<project-root>/` unless the user specifies another destination. Do not create an extra output wrapper directory. Do not deploy, publish, upload to Google Play, or alter external services without an explicit request.

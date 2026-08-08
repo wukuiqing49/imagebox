@@ -35,6 +35,13 @@ def main() -> int:
     scan.add_argument("project", type=Path)
     scan.add_argument("--output", type=Path)
 
+    website = subparsers.add_parser("generate-website")
+    website.add_argument("--app-info", type=Path)
+    website.add_argument("--output", type=Path)
+    website.add_argument("--locales", type=Path)
+    website.add_argument("--organization", type=Path)
+    website.add_argument("--force", action="store_true")
+
     args = parser.parse_args()
     if args.command == "validate-app-info":
         return run_script("validate_app_info.py", [absolute(args.app_info)])
@@ -48,6 +55,19 @@ def main() -> int:
             str(Path("..") / "skills" / "app-analyzer-skill" / "scripts" / "scan_android_project.py"),
             command_args,
         )
+    if args.command == "generate-website":
+        command_args = []
+        if args.app_info:
+            command_args.extend(["--app-info", absolute(args.app_info)])
+        if args.output:
+            command_args.extend(["--output", absolute(args.output)])
+        if args.locales:
+            command_args.extend(["--locales", absolute(args.locales)])
+        if args.organization:
+            command_args.extend(["--organization", absolute(args.organization)])
+        if args.force:
+            command_args.append("--force")
+        return run_script("generate_website.py", command_args)
     parser.error(f"unsupported command: {args.command}")
     return 2
 

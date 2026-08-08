@@ -1,0 +1,574 @@
+schemaVersion: "1.0"
+sourceProject: "C:/work/AI/PhotoKit"
+analyzedAt: "2026-08-08"
+analysis:
+  status: "verified"
+  analyzerVersion: "1.0"
+  selectedModule: "app"
+  selectedVariant: "release"
+  validatedAt: "2026-08-08"
+  errors: []
+  warnings:
+    - "Website screenshots are selected Figma captures aligned with current layouts, not device screenshots from a release build."
+
+name: "Batch Photo"
+packageName: "com.wkq.photo"
+version:
+  name: "1.0.2"
+  code: "1000002"
+  minSdk: 24
+  targetSdk: 36
+developer:
+  name: "AndroidManTou"
+  email: "wukuiqing@gmail.com"
+
+category: "Photography"
+description:
+  short: "Batch-process, resize, convert, and clean photo metadata on Android."
+  full: "Batch Photo is an Android image workflow app for processing multiple photos, reviewing results, and exporting them from the device. It includes compression, resizing, format conversion, privacy cleanup, ID photo tools, portrait backgrounds, and QR utilities."
+  valueProposition: "Turn repeated photo edits into clear, reusable workflows that run on the device."
+targetUsers:
+  - "Content creators processing groups of images"
+  - "Small ecommerce teams standardizing image dimensions and formats"
+  - "Photographers working with HEIC, RAW, and image metadata"
+  - "People preparing portrait photos with fixed sizes and backgrounds"
+useCases:
+  - "Select photos from the system picker or files"
+  - "Choose and configure a processing tool"
+  - "Run the task on the Android device"
+  - "Review the processed results"
+  - "Save, share, or reuse the workflow"
+
+features:
+  - id: "batch-workflows"
+    name: "Batch workflows"
+    description: "Build repeatable processing sequences for multiple selected images and review each result before export."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchFragment.kt"
+      - "feature/feature_app/src/main/res/values/feature_page_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "Applying the same edits one photo at a time is slow and makes output settings inconsistent."
+      capabilities:
+        - "Select multiple images for one processing task."
+        - "Combine compression, resizing, watermarking, color enhancement, and format conversion steps."
+        - "Review successful and failed results before saving."
+        - "Reuse processing templates and inspect recent task history."
+      supportedInputs: ["Images selected through Android system pickers"]
+      supportedOutputs: ["Processed images saved to Pictures/Batch Photo"]
+      options:
+        - "Processing step order"
+        - "Output format and quality"
+        - "Filename prefix"
+        - "EXIF retention when the selected operations permit it"
+      steps:
+        - "Select the images for the batch."
+        - "Add and configure the required processing steps."
+        - "Choose export format and filename settings."
+        - "Run the task and monitor progress."
+        - "Review results, then save the completed images."
+      limitations:
+        - "Operations that re-encode an image can prevent EXIF preservation."
+        - "Processing time and storage use depend on the number, size, and format of the selected images."
+      searchIntents: ["batch photo processing Android", "process multiple photos at once"]
+      faq:
+        - question: "Can several operations run in one batch?"
+          answer: "Yes. The batch workflow can combine supported steps such as compression, resizing, watermarking, color enhancement, and format conversion."
+        - question: "Can I check results before saving?"
+          answer: "Yes. Completed results and failures are shown for review before the successful images are saved."
+    blog:
+      template: "standard-article"
+  - id: "compress-resize-convert"
+    name: "Compress, resize, and convert"
+    description: "Control target size, pixel dimensions, aspect ratio, quality, metadata, and JPG, PNG, or WebP output."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/compression/CompressionFragment.kt"
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/formatconvert/FormatConvertFragment.kt"
+      - "feature/feature_app/src/main/res/values/batch_resize_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "Large or inconsistently sized images are harder to share, upload, print, and store."
+      capabilities:
+        - "Compress multiple images with use-case presets or a target file size."
+        - "Resize by percentage, exact width and height, or long edge."
+        - "Convert selected images to JPG, PNG, or WebP."
+        - "Choose whether compatible conversions retain EXIF data or remove location information."
+      supportedInputs: ["Images readable by the Android image workflow", "HEIC input when supported by the device decoder"]
+      supportedOutputs: ["JPG", "PNG", "WebP"]
+      options:
+        - "Compression presets for messaging, social sharing, email, or high quality"
+        - "Target size from 100 KB to 2 MB in the current compression interface"
+        - "Resize values from 1 to 16384 pixels"
+        - "Keep original dimensions and choose image quality"
+        - "Keep color profile where supported"
+      steps:
+        - "Select one or more source images."
+        - "Choose compression, resize, or format conversion."
+        - "Configure size, dimensions, output format, quality, and metadata settings."
+        - "Run processing and review the output."
+        - "Save the verified result."
+      limitations:
+        - "JPG does not preserve transparent pixels; transparent input is flattened during JPG conversion."
+        - "Available decoding support can vary by Android device and source format."
+      searchIntents: ["compress photos on Android", "resize multiple images", "convert HEIC to JPG Android"]
+      faq:
+        - question: "Which output formats are available?"
+          answer: "The verified conversion workflow exports JPG, PNG, and WebP."
+        - question: "Can resizing use exact pixel dimensions?"
+          answer: "Yes. Batch resize supports exact width and height, percentage scaling, and a long-edge value."
+    blog:
+      template: "tutorial"
+  - id: "watermark"
+    name: "Photo watermarking"
+    description: "Add text or logo watermarks, control placement and appearance, and preview the result before export."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/tools/WatermarkEditorActivity.kt"
+      - "feature/feature_app/src/main/res/values/feature_page_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "Adding the same ownership or brand mark manually to many images is repetitive and inconsistent."
+      capabilities:
+        - "Apply text or image-logo watermarks."
+        - "Use a single watermark or a tiled pattern."
+        - "Preview the watermark against the selected image before processing."
+        - "Include watermarking as a batch processing step."
+      supportedInputs: ["A base image", "Text or a selected logo image"]
+      supportedOutputs: ["A newly rendered image with the configured watermark"]
+      options:
+        - "Text or logo content"
+        - "Manual position"
+        - "Size, opacity, rotation, and tile density"
+      steps:
+        - "Select the base image or batch."
+        - "Choose a text or logo watermark."
+        - "Adjust position, size, opacity, rotation, and tiling."
+        - "Generate and inspect the preview."
+        - "Process and save the result."
+      limitations:
+        - "Watermarking re-encodes the output, so EXIF preservation may be unavailable in a combined batch."
+      searchIntents: ["add watermark to photos Android", "batch watermark images"]
+      faq:
+        - question: "Can I use a logo instead of text?"
+          answer: "Yes. The watermark editor supports either text content or a selected logo image."
+        - question: "Can the watermark repeat across the image?"
+          answer: "Yes. A tiled mode is available with adjustable density, opacity, size, and rotation."
+    blog:
+      template: "tutorial"
+  - id: "privacy-cleanup"
+    name: "Photo privacy cleanup"
+    description: "Inspect and remove location, device, time, author, and EXIF metadata before export."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt"
+      - "feature/feature_app/src/main/res/values/batch_privacy_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "Shared photos can contain location, device, time, author, and copyright metadata that the sender did not intend to disclose."
+      capabilities:
+        - "Inspect selected photos for metadata privacy risks."
+        - "Remove GPS coordinates, city, street, and geofence tags."
+        - "Remove camera model, aperture, shutter, focal length, and detailed EXIF parameters."
+        - "Remove capture time, modified time, author, photographer, copyright, and IPTC copyright data."
+      supportedInputs: ["Selected photos with readable metadata"]
+      supportedOutputs: ["Cleaned image copies with the selected metadata categories removed"]
+      options:
+        - "Location data"
+        - "Device data"
+        - "Time data"
+        - "Author and copyright data"
+      steps:
+        - "Select the photos to inspect."
+        - "Review detected location, device, time, and author risks."
+        - "Enable the metadata categories that should be removed."
+        - "Keep an original copy when the metadata may be needed later."
+        - "Run cleanup and review the exported copies."
+      limitations:
+        - "Metadata cleanup cannot be undone on the generated copy."
+        - "A field can only be removed when it is present and readable in the source file."
+      searchIntents: ["remove EXIF metadata Android", "remove photo location before sharing"]
+      faq:
+        - question: "Can it remove GPS coordinates?"
+          answer: "Yes. The location cleanup category covers GPS coordinates and related city, street, and geofence tags when present."
+        - question: "Does cleanup change the original file?"
+          answer: "The workflow produces cleaned output. Keep the original until you have confirmed that no metadata needs to be retained."
+    blog:
+      template: "tutorial"
+  - id: "privacy-redaction"
+    name: "Sensitive content redaction"
+    description: "Detect or manually mark sensitive regions and hide them with blur, pixelation, or a solid cover."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/PrivacyFragment.kt"
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyDetectionManager.kt"
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyVipsRedactionExporter.kt"
+    confidence: "verified"
+    details:
+      problem: "A photo may expose faces, text, QR codes, barcodes, or other regions that should be hidden before sharing."
+      capabilities:
+        - "Detect supported sensitive regions including faces, text, QR codes, and barcodes."
+        - "Add or adjust redaction regions manually."
+        - "Render blur, pixelation, or solid-color covers."
+        - "Strip metadata from the redacted JPEG output."
+      supportedInputs: ["A selected photo"]
+      supportedOutputs: ["JPEG copy with the selected regions hidden and metadata stripped"]
+      options:
+        - "Automatic detection and manual region editing"
+        - "Blur"
+        - "Pixelation"
+        - "Solid cover"
+      steps:
+        - "Choose a photo."
+        - "Run detection or add regions manually."
+        - "Review every marked region and adjust its bounds."
+        - "Choose the redaction effect."
+        - "Export and inspect the final copy before sharing."
+      limitations:
+        - "Automatic detection can miss or incorrectly mark content, so every region requires visual review."
+        - "The exported redacted copy uses JPEG output."
+      searchIntents: ["blur private information in photo", "hide faces and text Android"]
+      faq:
+        - question: "What types of content can be detected?"
+          answer: "The verified detection layer includes faces, sensitive text, QR codes, and barcodes."
+        - question: "Is automatic detection enough on its own?"
+          answer: "No. Detection results should be reviewed and corrected manually before export."
+    blog:
+      template: "standard-article"
+  - id: "id-photo"
+    name: "ID photo tools"
+    description: "Prepare portrait photos with selectable backgrounds, dimensions, and print layouts."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/idphoto/IdPhotoFragment.kt"
+      - "feature/feature_app/src/main/res/values/home_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "Preparing a portrait for a document or print requires exact dimensions, composition, background, format, and file-size checks."
+      capabilities:
+        - "Capture a guided portrait or choose an existing photo."
+        - "Select country and document presets or enter custom pixel dimensions."
+        - "Check face height, top margin, eye line, centering, shoulders, background, dimensions, format, and file size."
+        - "Generate a single image or a 4 × 6 inch, 300 DPI print sheet when the selected specification permits it."
+      supportedInputs: ["Camera capture", "Existing portrait image"]
+      supportedOutputs: ["Digital ID photo", "Single print file", "4 × 6 inch print sheet when eligible"]
+      options:
+        - "Country and document specification"
+        - "Custom width and height from 1 to 3200 pixels"
+        - "Background color and composition"
+        - "Digital or print purpose"
+      steps:
+        - "Capture or choose a clear front-facing portrait."
+        - "Select a verified document specification or use a custom size."
+        - "Choose the permitted background and output purpose."
+        - "Generate the preview and review every automatic check."
+        - "Export only after confirming the issuing authority requirements."
+      limitations:
+        - "A preview is not a guarantee of acceptance by an issuing authority."
+        - "Some specifications restrict or prohibit software editing."
+        - "The portrait model may require a first-use download."
+      searchIntents: ["ID photo maker Android", "passport photo size app", "4x6 ID photo print sheet"]
+      faq:
+        - question: "Does the app guarantee official acceptance?"
+          answer: "No. Automatic checks assist preparation, but the user must confirm the current issuing-authority requirements before submission."
+        - question: "Can I enter a custom size?"
+          answer: "Yes. Custom output dimensions from 1 to 3200 pixels are available when an official preset is not selected."
+    blog:
+      template: "tutorial"
+  - id: "portrait-background"
+    name: "Portrait backgrounds"
+    description: "Detect a portrait subject on the device and replace the surrounding background."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/aibackground/AiBackgroundFragment.kt"
+      - "feature/feature_app/src/main/res/values/home_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "A portrait may need a cleaner or differently colored background while keeping the person visible."
+      capabilities:
+        - "Run on-device portrait subject detection."
+        - "Refine the detected portrait mask."
+        - "Replace the surrounding area with a selected background color."
+        - "Preview the composition before saving."
+      supportedInputs: ["A portrait image with a detectable person"]
+      supportedOutputs: ["Portrait image with a replaced background"]
+      options:
+        - "Background color"
+        - "Portrait composition and preview"
+      steps:
+        - "Choose a portrait with a clearly visible subject."
+        - "Let the on-device model detect the person."
+        - "Inspect the subject edge and composition."
+        - "Choose the replacement background."
+        - "Generate and review the output."
+      limitations:
+        - "Edge quality depends on the source image, lighting, pose, and model result."
+        - "The first use can require downloading the portrait model."
+      searchIntents: ["change portrait background Android", "replace photo background color"]
+      faq:
+        - question: "Is portrait detection performed on the device?"
+          answer: "The verified workflow uses an on-device portrait model after its required model asset is available."
+        - question: "Will every edge be detected perfectly?"
+          answer: "No. Hair, low contrast, complex backgrounds, and image quality can affect the generated mask, so preview review is required."
+    blog:
+      template: "standard-article"
+  - id: "qr-tools"
+    name: "QR tools"
+    description: "Create, scan, and customize QR codes and QR poster layouts."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcode/QrCodeFragment.kt"
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcodeposter/QrPosterFragment.kt"
+      - "feature/feature_app/src/main/res/values/home_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "Users need one place to create, style, scan, recognize, and export QR codes without switching between unrelated tools."
+      capabilities:
+        - "Create QR codes and customize their visual style."
+        - "Build QR poster layouts and export them."
+        - "Recognize QR, Code 128, EAN-13, and UPC-A from a camera capture or gallery image."
+        - "Copy, open, or share recognized content."
+      supportedInputs: ["Text or link content", "Camera capture", "Gallery image"]
+      supportedOutputs: ["QR image", "QR poster", "Recognized code content"]
+      options:
+        - "QR colors and visual elements"
+        - "Poster layout"
+        - "Camera or gallery recognition"
+      steps:
+        - "Choose whether to create, design, or recognize a code."
+        - "Enter content or capture/select an image."
+        - "Customize and preview generated codes, or inspect the recognized format and value."
+        - "Export, copy, open, or share the result."
+      limitations:
+        - "Recognition depends on image clarity, code size, focus, and supported barcode formats."
+        - "A recognized link can only open when another installed app can handle it."
+      searchIntents: ["QR code maker Android", "scan QR from gallery", "QR poster creator"]
+      faq:
+        - question: "Can it scan a QR code from an existing image?"
+          answer: "Yes. Code recognition can use a gallery image as well as a camera capture."
+        - question: "Which barcodes are explicitly supported by the recognition screen?"
+          answer: "The verified screen names QR, Code 128, EAN-13, and UPC-A."
+    blog:
+      template: "standard-article"
+  - id: "file-utilities"
+    name: "Batch rename, ZIP, and PDF tools"
+    description: "Rename groups of files, package selected photos into ZIP archives, or combine images into a PDF."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchRenameFragment.kt"
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/zip/ZipExportFragment.kt"
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/pdf/PdfExportFragment.kt"
+      - "feature/feature_app/src/main/res/values/batch_file_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "Organizing and delivering many image files often requires consistent names or a single archive or document."
+      capabilities:
+        - "Rename files with sequence, capture date, original name, or custom text tokens."
+        - "Preview replacement and case-conversion rules before batch rename."
+        - "Create ZIP archives with selectable compression and optional password protection."
+        - "Combine selected images into one PDF in selection order."
+      supportedInputs: ["Selected image files"]
+      supportedOutputs: ["Renamed files", "ZIP archive in Downloads", "PDF built from selected images"]
+      options:
+        - "Rename pattern, start index, case conversion, and character replacement"
+        - "ZIP archive name, compression level, and password"
+        - "PDF image order"
+      steps:
+        - "Select the files."
+        - "Choose rename, ZIP, or PDF output."
+        - "Configure the operation and preview ordering or names where available."
+        - "Run the task."
+        - "Open or share the generated file."
+      limitations:
+        - "ZIP passwords must meet the configured length rules."
+        - "PDF pages follow the selected image order."
+      searchIntents: ["batch rename photos Android", "images to PDF Android", "zip photos Android"]
+      faq:
+        - question: "Can filenames include sequence numbers?"
+          answer: "Yes. Rename patterns can include a sequence, capture date, original name, and custom text."
+        - question: "Where is a ZIP archive saved?"
+          answer: "The verified workflow reports that completed ZIP archives are saved to Downloads."
+    blog:
+      template: "standard-article"
+  - id: "qr-transfer"
+    name: "Nearby QR file transfer"
+    description: "Pair two nearby Android phones with a short-lived QR code and transfer selected files directly without a developer cloud upload."
+    evidence:
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt"
+      - "feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt"
+      - "feature/feature_app/src/main/res/values/feature_page_strings.xml"
+    confidence: "verified"
+    details:
+      problem: "Moving files between nearby phones should not require first uploading them to a developer-operated server."
+      capabilities:
+        - "Create a short-lived QR pairing code on the receiving phone."
+        - "Select images or files to send from the other phone."
+        - "Connect nearby devices through Bluetooth and Wi-Fi."
+        - "Verify the one-time session and file integrity before saving."
+      supportedInputs: ["Selected images or files on a sending Android phone"]
+      supportedOutputs: ["Files saved to a selected folder or private app storage on the receiving phone"]
+      options:
+        - "Image or file selection"
+        - "Custom receive folder"
+        - "Manual matching-digit confirmation when required"
+      steps:
+        - "Create a receive code on the destination phone."
+        - "Select files on the sending phone and scan the code."
+        - "Confirm matching digits when automatic verification asks for confirmation."
+        - "Keep the phones nearby while transfer and integrity verification complete."
+        - "Open the selected destination and review the received files."
+      limitations:
+        - "The feature requires compatible Google Play services and nearby-device permissions."
+        - "Bluetooth and Wi-Fi must be available, and the QR code expires after 60 seconds."
+      searchIntents: ["transfer photos between Android phones QR", "nearby file transfer without cloud"]
+      faq:
+        - question: "Are files uploaded to a developer server?"
+          answer: "No. The verified QR Transfer flow connects nearby phones directly using Bluetooth and Wi-Fi."
+        - question: "Why can the pairing QR code expire?"
+          answer: "The receiving screen states that the one-time code is valid for 60 seconds to limit reuse."
+    blog:
+      template: "tutorial"
+technicalHighlights:
+  - "Kotlin, XML layouts, ViewBinding, and MVVM"
+  - "On-device image processing through libvips, LibRaw, LiteRT, and ML Kit"
+  - "Android system pickers and local export workflows"
+
+keywords:
+  primary:
+    - "batch photo processing"
+    - "image compression"
+    - "photo resize"
+  secondary:
+    - "photo metadata removal"
+    - "format conversion"
+    - "ID photo maker"
+    - "QR code tools"
+  branded:
+    - "Batch Photo"
+  excluded:
+    - "cloud photo editor"
+    - "generative image editor"
+    - "certified passport photo"
+
+brand:
+  productName: "Batch Photo"
+  tagline: "Batch photo workflows, processed on your device."
+  voice:
+    - "clear"
+    - "practical"
+    - "privacy-aware"
+  colors:
+    - "#1268D3"
+    - "#111827"
+    - "#F5F7FA"
+  logo: "app-launch-system/config/assets/icon/icon.png"
+
+assets:
+  root: "app-launch-system/config/assets"
+  icon: "icon/icon.png"
+  coverImage: ""
+  socialImage: ""
+  screenshots:
+    - "screenshots/home.png"
+    - "screenshots/batch.png"
+    - "screenshots/privacy-cleanup.png"
+    - "screenshots/format-convert.png"
+    - "screenshots/id-photo.png"
+    - "screenshots/portrait-background.png"
+    - "screenshots/qr-tools.png"
+
+languages:
+  source: "en-US"
+  targets:
+    - "zh-CN"
+  availableInApp:
+    - "en-US"
+    - "zh-CN"
+  routing:
+    autoDetect: true
+    rememberSelection: true
+    sourceAtRoot: true
+    aliases:
+      zh: "zh-CN"
+
+screenshots:
+  - path: "screenshots/home.png"
+    locale: "zh-CN"
+    screen: "home"
+    caption: "Batch Photo workspace"
+  - path: "screenshots/batch.png"
+    locale: "zh-CN"
+    screen: "batch"
+    caption: "Batch workflow tools"
+  - path: "screenshots/privacy-cleanup.png"
+    locale: "zh-CN"
+    screen: "privacy-cleanup"
+    caption: "Metadata privacy cleanup"
+  - path: "screenshots/format-convert.png"
+    locale: "zh-CN"
+    screen: "format-convert"
+    caption: "Image format conversion"
+  - path: "screenshots/id-photo.png"
+    locale: "zh-CN"
+    screen: "id-photo"
+    caption: "ID photo preparation"
+  - path: "screenshots/portrait-background.png"
+    locale: "zh-CN"
+    screen: "portrait-background"
+    caption: "Portrait background replacement"
+  - path: "screenshots/qr-tools.png"
+    locale: "zh-CN"
+    screen: "qr-tools"
+    caption: "QR poster editor"
+
+googlePlayUrl: ""
+websiteUrl: ""
+editorial:
+  publishedAt: ""
+  updatedAt: ""
+support:
+  email: "wukuiqing@gmail.com"
+  url: ""
+privacy:
+  policyUrl: ""
+  dataPractices:
+    - "Ordinary image editing is performed on the device; selected files leave the device only when the user chooses to share or transfer them."
+    - "Google sign-in, purchases, model delivery, reviews, optional analytics or ads, and nearby transfer may use the services described in the privacy policy."
+    - "Camera access is used for live QR scanning, and nearby-device permissions are used for user-confirmed file transfer."
+
+permissions:
+  - "android.permission.INTERNET"
+  - "android.permission.ACCESS_NETWORK_STATE"
+  - "android.permission.CAMERA"
+  - "android.permission.POST_NOTIFICATIONS"
+  - "android.permission.BLUETOOTH_CONNECT"
+  - "android.permission.BLUETOOTH_SCAN"
+  - "android.permission.NEARBY_WIFI_DEVICES"
+  - "android.permission.ACCESS_COARSE_LOCATION"
+  - "android.permission.ACCESS_FINE_LOCATION"
+evidence:
+  - path: "app-config.properties"
+    supports:
+      - "name"
+      - "packageName"
+      - "version"
+  - path: "doc/PROJECT_OVERVIEW.md"
+    supports:
+      - "description"
+      - "targetUsers"
+      - "useCases"
+      - "technicalHighlights"
+  - path: "feature/feature_app/src/main/res/values/home_strings.xml"
+    supports:
+      - "features"
+      - "languages"
+  - path: "feature/feature_app/src/main/res/values-zh-rCN/home_strings.xml"
+    supports:
+      - "languages"
+  - path: "docs/privacy-policy.html"
+    supports:
+      - "developer"
+      - "support"
+      - "privacy"
+unknowns:
+  - "Confirmed Google Play listing URL"
+  - "Confirmed official website domain"
+  - "Release-build device screenshots; current website visuals are selected Figma captures"
+claimsToAvoid:
+  - "Do not claim cloud sync, cloud processing, or a developer-operated image server."
+  - "Do not claim HEIC or AVIF export."
+  - "Do not claim generative editing, AI restoration, super-resolution, deblurring, or beauty filters."
+  - "Do not claim globally certified ID-photo compliance."
+  - "Do not publish prices, ratings, download counts, or customer claims without confirmed data."

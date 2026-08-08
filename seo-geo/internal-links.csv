@@ -1,0 +1,61 @@
+locale,source,target,anchor,reason
+en-US,/,/features/batch-workflows/,Batch workflows,home feature discovery
+en-US,/features/batch-workflows/,/blog/batch-workflows/,Batch workflows,task education
+en-US,/blog/batch-workflows/,/features/batch-workflows/,Batch workflows,feature verification
+en-US,/,/features/compress-resize-convert/,"Compress, resize, and convert",home feature discovery
+en-US,/features/compress-resize-convert/,/blog/compress-resize-convert/,"Compress, resize, and convert",task education
+en-US,/blog/compress-resize-convert/,/features/compress-resize-convert/,"Compress, resize, and convert",feature verification
+en-US,/,/features/watermark/,Photo watermarking,home feature discovery
+en-US,/features/watermark/,/blog/watermark/,Photo watermarking,task education
+en-US,/blog/watermark/,/features/watermark/,Photo watermarking,feature verification
+en-US,/,/features/privacy-cleanup/,Photo privacy cleanup,home feature discovery
+en-US,/features/privacy-cleanup/,/blog/privacy-cleanup/,Photo privacy cleanup,task education
+en-US,/blog/privacy-cleanup/,/features/privacy-cleanup/,Photo privacy cleanup,feature verification
+en-US,/,/features/privacy-redaction/,Sensitive content redaction,home feature discovery
+en-US,/features/privacy-redaction/,/blog/privacy-redaction/,Sensitive content redaction,task education
+en-US,/blog/privacy-redaction/,/features/privacy-redaction/,Sensitive content redaction,feature verification
+en-US,/,/features/id-photo/,ID photo tools,home feature discovery
+en-US,/features/id-photo/,/blog/id-photo/,ID photo tools,task education
+en-US,/blog/id-photo/,/features/id-photo/,ID photo tools,feature verification
+en-US,/,/features/portrait-background/,Portrait backgrounds,home feature discovery
+en-US,/features/portrait-background/,/blog/portrait-background/,Portrait backgrounds,task education
+en-US,/blog/portrait-background/,/features/portrait-background/,Portrait backgrounds,feature verification
+en-US,/,/features/qr-tools/,QR tools,home feature discovery
+en-US,/features/qr-tools/,/blog/qr-tools/,QR tools,task education
+en-US,/blog/qr-tools/,/features/qr-tools/,QR tools,feature verification
+en-US,/,/features/file-utilities/,"Batch rename, ZIP, and PDF tools",home feature discovery
+en-US,/features/file-utilities/,/blog/file-utilities/,"Batch rename, ZIP, and PDF tools",task education
+en-US,/blog/file-utilities/,/features/file-utilities/,"Batch rename, ZIP, and PDF tools",feature verification
+en-US,/,/features/qr-transfer/,Nearby QR file transfer,home feature discovery
+en-US,/features/qr-transfer/,/blog/qr-transfer/,Nearby QR file transfer,task education
+en-US,/blog/qr-transfer/,/features/qr-transfer/,Nearby QR file transfer,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/批处理工作流/,批处理工作流,home feature discovery
+zh-CN,/zh-CN/features/批处理工作流/,/blog/zh-CN/批处理工作流/,批处理工作流,task education
+zh-CN,/blog/zh-CN/批处理工作流/,/zh-CN/features/批处理工作流/,批处理工作流,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/压缩-尺寸与格式转换/,压缩、尺寸与格式转换,home feature discovery
+zh-CN,/zh-CN/features/压缩-尺寸与格式转换/,/blog/zh-CN/压缩-尺寸与格式转换/,压缩、尺寸与格式转换,task education
+zh-CN,/blog/zh-CN/压缩-尺寸与格式转换/,/zh-CN/features/压缩-尺寸与格式转换/,压缩、尺寸与格式转换,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/图片水印/,图片水印,home feature discovery
+zh-CN,/zh-CN/features/图片水印/,/blog/zh-CN/图片水印/,图片水印,task education
+zh-CN,/blog/zh-CN/图片水印/,/zh-CN/features/图片水印/,图片水印,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/图片隐私清理/,图片隐私清理,home feature discovery
+zh-CN,/zh-CN/features/图片隐私清理/,/blog/zh-CN/图片隐私清理/,图片隐私清理,task education
+zh-CN,/blog/zh-CN/图片隐私清理/,/zh-CN/features/图片隐私清理/,图片隐私清理,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/敏感信息遮盖/,敏感信息遮盖,home feature discovery
+zh-CN,/zh-CN/features/敏感信息遮盖/,/blog/zh-CN/敏感信息遮盖/,敏感信息遮盖,task education
+zh-CN,/blog/zh-CN/敏感信息遮盖/,/zh-CN/features/敏感信息遮盖/,敏感信息遮盖,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/证件照工具/,证件照工具,home feature discovery
+zh-CN,/zh-CN/features/证件照工具/,/blog/zh-CN/证件照工具/,证件照工具,task education
+zh-CN,/blog/zh-CN/证件照工具/,/zh-CN/features/证件照工具/,证件照工具,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/人像换背景/,人像换背景,home feature discovery
+zh-CN,/zh-CN/features/人像换背景/,/blog/zh-CN/人像换背景/,人像换背景,task education
+zh-CN,/blog/zh-CN/人像换背景/,/zh-CN/features/人像换背景/,人像换背景,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/二维码工具/,二维码工具,home feature discovery
+zh-CN,/zh-CN/features/二维码工具/,/blog/zh-CN/二维码工具/,二维码工具,task education
+zh-CN,/blog/zh-CN/二维码工具/,/zh-CN/features/二维码工具/,二维码工具,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/批量重命名-zip-与-pdf/,批量重命名、ZIP 与 PDF,home feature discovery
+zh-CN,/zh-CN/features/批量重命名-zip-与-pdf/,/blog/zh-CN/批量重命名-zip-与-pdf/,批量重命名、ZIP 与 PDF,task education
+zh-CN,/blog/zh-CN/批量重命名-zip-与-pdf/,/zh-CN/features/批量重命名-zip-与-pdf/,批量重命名、ZIP 与 PDF,feature verification
+zh-CN,/zh-CN/,/zh-CN/features/附近二维码文件传输/,附近二维码文件传输,home feature discovery
+zh-CN,/zh-CN/features/附近二维码文件传输/,/blog/zh-CN/附近二维码文件传输/,附近二维码文件传输,task education
+zh-CN,/blog/zh-CN/附近二维码文件传输/,/zh-CN/features/附近二维码文件传输/,附近二维码文件传输,feature verification

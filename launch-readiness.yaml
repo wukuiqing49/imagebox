@@ -1,0 +1,32 @@
+schemaVersion: '1.0'
+website:
+  status: generated
+  entry: index.html
+  output: .
+content:
+  verifiedFeatures: 10
+  readyFeatures: 10
+  skippedFeatures: []
+seoGeo:
+  status: blocked
+  websiteUrl: ''
+aso:
+  status: blocked
+  googlePlayUrl: ''
+localization:
+- locale: en-US
+  status: source
+  listingValid: true
+  screenshotReviewRequired: true
+- locale: zh-CN
+  status: machine-draft
+  listingValid: true
+  screenshotReviewRequired: true
+publishReady: false
+warnings:
+- websiteUrl is missing; canonical URLs, hreflang URLs, Open Graph URLs, and sitemap
+  locations are blocked
+- googlePlayUrl is missing; store CTA and live ASO validation are blocked
+- editorial.publishedAt is missing; blog pages remain drafts and omit Article/HowTo
+  date markup
+- zh-CN content status is machine-draft

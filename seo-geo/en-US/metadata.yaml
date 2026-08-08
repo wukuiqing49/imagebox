@@ -1,0 +1,55 @@
+schemaVersion: '1.0'
+locale: en-US
+pages:
+  /:
+    title: Batch Photo - Android batch photo workflows
+    description: Batch-process, resize, convert, and clean photo metadata on Android.
+    primaryQuery: One workspace for repeated photo tasks
+  /features/batch-workflows/:
+    title: Batch workflows - Batch Photo
+    description: Organize operations for multiple photos and keep task progress visible.
+    primaryQuery: batch photo processing Android
+  /features/compress-resize-convert/:
+    title: Compress, resize, and convert - Batch Photo
+    description: Configure file size, dimensions, aspect ratios, and JPG, PNG, or
+      WebP output.
+    primaryQuery: compress photos on Android
+  /features/watermark/:
+    title: Photo watermarking - Batch Photo
+    description: Add text or logo watermarks, control placement and appearance, and
+      preview the result before export.
+    primaryQuery: add watermark to photos Android
+  /features/privacy-cleanup/:
+    title: Photo privacy cleanup - Batch Photo
+    description: Inspect and remove location, device, time, author, and EXIF metadata
+      before export.
+    primaryQuery: remove EXIF metadata Android
+  /features/privacy-redaction/:
+    title: Sensitive content redaction - Batch Photo
+    description: Detect or manually mark sensitive regions and hide them with blur,
+      pixelation, or a solid cover.
+    primaryQuery: blur private information in photo
+  /features/id-photo/:
+    title: ID photo tools - Batch Photo
+    description: Prepare portraits with selectable backgrounds, custom dimensions,
+      and print layouts.
+    primaryQuery: ID photo maker Android
+  /features/portrait-background/:
+    title: Portrait backgrounds - Batch Photo
+    description: Detect a portrait subject on the device and replace the surrounding
+      background.
+    primaryQuery: change portrait background Android
+  /features/qr-tools/:
+    title: QR tools - Batch Photo
+    description: Create, scan, customize, and export QR codes and poster layouts.
+    primaryQuery: QR code maker Android
+  /features/file-utilities/:
+    title: Batch rename, ZIP, and PDF tools - Batch Photo
+    description: Rename groups of files, package selected photos into ZIP archives,
+      or combine images into a PDF.
+    primaryQuery: batch rename photos Android
+  /features/qr-transfer/:
+    title: Nearby QR file transfer - Batch Photo
+    description: Pair two nearby Android phones with a short-lived QR code and transfer
+      selected files directly without a developer cloud upload.
+    primaryQuery: transfer photos between Android phones QR

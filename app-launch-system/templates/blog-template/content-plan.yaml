@@ -11,12 +11,14 @@ clusters:
     topics:
       - contentId: "{{CONTENT_ID}}"
         locale: "{{LOCALE}}"
+        template: "{{TEMPLATE_ID}}"
         workingTitle: "{{WORKING_TITLE}}"
         primaryIntent: "{{PRIMARY_INTENT}}"
         funnelStage: "{{FUNNEL_STAGE}}"
         primaryKeyword: "{{PRIMARY_KEYWORD}}"
         targetUrl: "{{TARGET_URL}}"
         relatedPages: []
+        visualEvidence: []
         evidence: []
         priorityBasis: "qualitative"
         status: "planned"

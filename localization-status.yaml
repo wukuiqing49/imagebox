@@ -1,0 +1,10 @@
+sourceLocale: en-US
+locales:
+- locale: en-US
+  status: source
+  reviewer: ''
+  reviewedAt: ''
+- locale: zh-CN
+  status: machine-draft
+  reviewer: ''
+  reviewedAt: ''

@@ -1,0 +1,79 @@
+schemaVersion: '1.0'
+app: Batch Photo
+topics:
+- contentId: batch-workflows
+  title: 'Batch workflows: what it does in Batch Photo'
+  template: standard-article
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchFragment.kt
+  - feature/feature_app/src/main/res/values/feature_page_strings.xml
+- contentId: compress-resize-convert
+  title: How to use Compress, resize, and convert in Batch Photo
+  template: tutorial
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/compression/CompressionFragment.kt
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/formatconvert/FormatConvertFragment.kt
+  - feature/feature_app/src/main/res/values/batch_resize_strings.xml
+- contentId: watermark
+  title: How to use Photo watermarking in Batch Photo
+  template: tutorial
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/tools/WatermarkEditorActivity.kt
+  - feature/feature_app/src/main/res/values/feature_page_strings.xml
+- contentId: privacy-cleanup
+  title: How to use Photo privacy cleanup in Batch Photo
+  template: tutorial
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt
+  - feature/feature_app/src/main/res/values/batch_privacy_strings.xml
+- contentId: privacy-redaction
+  title: 'Sensitive content redaction: what it does in Batch Photo'
+  template: standard-article
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/PrivacyFragment.kt
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyDetectionManager.kt
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyVipsRedactionExporter.kt
+- contentId: id-photo
+  title: How to use ID photo tools in Batch Photo
+  template: tutorial
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/idphoto/IdPhotoFragment.kt
+  - feature/feature_app/src/main/res/values/home_strings.xml
+- contentId: portrait-background
+  title: 'Portrait backgrounds: what it does in Batch Photo'
+  template: standard-article
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/aibackground/AiBackgroundFragment.kt
+  - feature/feature_app/src/main/res/values/home_strings.xml
+- contentId: qr-tools
+  title: 'QR tools: what it does in Batch Photo'
+  template: standard-article
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcode/QrCodeFragment.kt
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcodeposter/QrPosterFragment.kt
+  - feature/feature_app/src/main/res/values/home_strings.xml
+- contentId: file-utilities
+  title: 'Batch rename, ZIP, and PDF tools: what it does in Batch Photo'
+  template: standard-article
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchRenameFragment.kt
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/zip/ZipExportFragment.kt
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/pdf/PdfExportFragment.kt
+  - feature/feature_app/src/main/res/values/batch_file_strings.xml
+- contentId: qr-transfer
+  title: How to use Nearby QR file transfer in Batch Photo
+  template: tutorial
+  status: draft
+  evidence:
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt
+  - feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt
+  - feature/feature_app/src/main/res/values/feature_page_strings.xml

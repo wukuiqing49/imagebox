@@ -1,0 +1,90 @@
+schemaVersion: '1.0'
+locale: en-US
+status: draft
+appName: Batch Photo
+shortDescription: Batch-process, resize, convert, and clean photo metadata on Android.
+fullDescription: 'Select photos, configure a task, review the results, and export
+  without turning every repeated edit into a separate job.
+
+
+  Batch workflows: Organize operations for multiple photos and keep task progress
+  visible. Select multiple images for one processing task. Combine compression, resizing,
+  watermarking, color enhancement, and format conversion steps. Review successful
+  and failed results before saving. Reuse processing templates and inspect recent
+  task history.
+
+
+  Compress, resize, and convert: Configure file size, dimensions, aspect ratios, and
+  JPG, PNG, or WebP output. Compress multiple images with use-case presets or a target
+  file size. Resize by percentage, exact width and height, or long edge. Convert selected
+  images to JPG, PNG, or WebP. Choose whether compatible conversions retain EXIF data
+  or remove location information.
+
+
+  Photo watermarking: Add text or logo watermarks, control placement and appearance,
+  and preview the result before export. Apply text or image-logo watermarks. Use a
+  single watermark or a tiled pattern. Preview the watermark against the selected
+  image before processing. Include watermarking as a batch processing step.
+
+
+  Photo privacy cleanup: Inspect and remove location, device, time, author, and EXIF
+  metadata before export. Inspect selected photos for metadata privacy risks. Remove
+  GPS coordinates, city, street, and geofence tags. Remove camera model, aperture,
+  shutter, focal length, and detailed EXIF parameters. Remove capture time, modified
+  time, author, photographer, copyright, and IPTC copyright data.
+
+
+  Sensitive content redaction: Detect or manually mark sensitive regions and hide
+  them with blur, pixelation, or a solid cover. Detect supported sensitive regions
+  including faces, text, QR codes, and barcodes. Add or adjust redaction regions manually.
+  Render blur, pixelation, or solid-color covers. Strip metadata from the redacted
+  JPEG output.
+
+
+  ID photo tools: Prepare portraits with selectable backgrounds, custom dimensions,
+  and print layouts. Capture a guided portrait or choose an existing photo. Select
+  country and document presets or enter custom pixel dimensions. Check face height,
+  top margin, eye line, centering, shoulders, background, dimensions, format, and
+  file size. Generate a single image or a 4 × 6 inch, 300 DPI print sheet when the
+  selected specification permits it.
+
+
+  Portrait backgrounds: Detect a portrait subject on the device and replace the surrounding
+  background. Run on-device portrait subject detection. Refine the detected portrait
+  mask. Replace the surrounding area with a selected background color. Preview the
+  composition before saving.
+
+
+  QR tools: Create, scan, customize, and export QR codes and poster layouts. Create
+  QR codes and customize their visual style. Build QR poster layouts and export them.
+  Recognize QR, Code 128, EAN-13, and UPC-A from a camera capture or gallery image.
+  Copy, open, or share recognized content.
+
+
+  Batch rename, ZIP, and PDF tools: Rename groups of files, package selected photos
+  into ZIP archives, or combine images into a PDF. Rename files with sequence, capture
+  date, original name, or custom text tokens. Preview replacement and case-conversion
+  rules before batch rename. Create ZIP archives with selectable compression and optional
+  password protection. Combine selected images into one PDF in selection order.
+
+
+  Nearby QR file transfer: Pair two nearby Android phones with a short-lived QR code
+  and transfer selected files directly without a developer cloud upload. Create a
+  short-lived QR pairing code on the receiving phone. Select images or files to send
+  from the other phone. Connect nearby devices through Bluetooth and Wi-Fi. Verify
+  the one-time session and file integrity before saving.
+
+
+  Batch Photo brings common image operations into a focused Android workflow.'
+characterCounts:
+  appName: 11
+  shortDescription: 68
+  fullDescription: 3787
+limits:
+  appName: 30
+  shortDescription: 80
+  fullDescription: 4000
+googlePlayUrl: ''
+validation:
+  valid: true
+  violations: []

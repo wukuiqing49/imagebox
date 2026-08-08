@@ -1,6 +1,6 @@
 schemaVersion: "1.0"
 projectPath: ""
-outputRoot: ""
+outputRoot: "."
 createdAt: ""
 updatedAt: ""
 status: "draft"
@@ -12,7 +12,7 @@ stages:
     error: ""
   website:
     status: "pending"
-    output: "website/"
+    output: "index.html"
     validatedAt: ""
     error: ""
   seoGeo:

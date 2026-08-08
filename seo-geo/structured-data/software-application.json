@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Batch Photo",
+  "operatingSystem": "Android",
+  "applicationCategory": "Photography",
+  "description": "Process groups of photos with compression, resizing, conversion, privacy cleanup, portrait, ID photo, and QR tools on Android.",
+  "featureList": [
+    "Batch workflows",
+    "Compress, resize, and convert",
+    "Photo watermarking",
+    "Photo privacy cleanup",
+    "Sensitive content redaction",
+    "ID photo tools",
+    "Portrait backgrounds",
+    "QR tools",
+    "Batch rename, ZIP, and PDF tools",
+    "Nearby QR file transfer"
+  ],
+  "publisher": {
+    "@id": "https://heyehoi.cn/#organization"
+  }
+}

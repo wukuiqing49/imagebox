@@ -1,0 +1,106 @@
+locale: "en-US"
+languageName: "English"
+direction: "ltr"
+reviewStatus: "source"
+
+navigation:
+  primaryLabel: "Primary navigation"
+  footerLabel: "Footer navigation"
+  home: "Home"
+  features: "Features"
+  screenshots: "Screenshots"
+  support: "Support"
+  privacy: "Privacy"
+  about: "Company"
+  blog: "Blog"
+  language: "Language"
+  backToApp: "Back to Batch Photo"
+
+common:
+  skipToContent: "Skip to content"
+  googlePlayCta: "Get it on Google Play"
+  availability: "Google Play link coming soon"
+  rights: "All rights reserved."
+  notFoundTitle: "Page not found"
+  notFoundCopy: "The requested page does not exist."
+  returnHome: "Return home"
+
+home:
+  pageTitle: "Batch Photo - Android batch photo workflows"
+  metaDescription: "Process groups of photos with compression, resizing, conversion, privacy cleanup, portrait, ID photo, and QR tools on Android."
+  category: "Android photography tools"
+  tagline: "Batch photo workflows, processed on your device."
+  shortDescription: "Select photos, configure a task, review the results, and export without turning every repeated edit into a separate job."
+  heroScreenshotAlt: "Batch Photo Android app interface"
+  heroScreenshotCaption: "The Batch Photo workspace"
+  featuresHeading: "One workspace for repeated photo tasks"
+  featuresIntro: "Each capability below is present in the current Android project and backed by user-visible screens."
+  features:
+    batch-workflows:
+      name: "Batch workflows"
+      description: "Organize operations for multiple photos and keep task progress visible."
+    compress-resize-convert:
+      name: "Compress, resize, and convert"
+      description: "Configure file size, dimensions, aspect ratios, and JPG, PNG, or WebP output."
+    privacy-cleanup:
+      name: "Photo privacy cleanup"
+      description: "Inspect and remove location, device, time, author, and EXIF metadata before export."
+    id-photo:
+      name: "ID photo tools"
+      description: "Prepare portraits with selectable backgrounds, custom dimensions, and print layouts."
+    portrait-background:
+      name: "Portrait backgrounds"
+      description: "Detect a portrait subject on the device and replace the surrounding background."
+    qr-tools:
+      name: "QR tools"
+      description: "Create, scan, customize, and export QR codes and poster layouts."
+  screenshotsHeading: "Real product screens"
+  screenshotsIntro: "Selected screens from the current Batch Photo interface design."
+  workflowHeading: "From selection to export"
+  workflowIntro: "A consistent path keeps repeated work understandable."
+  workflowSteps:
+    - "Select photos from the system picker or files."
+    - "Choose and configure a processing tool."
+    - "Run the task on the Android device."
+    - "Review the processed results."
+    - "Save, share, or reuse the workflow."
+  closingHeading: "Keep the next photo batch manageable"
+  closingCopy: "Batch Photo brings common image operations into a focused Android workflow."
+
+privacy:
+  pageTitle: "Privacy - Batch Photo"
+  metaDescription: "How Batch Photo handles selected images, metadata, permissions, Google services, and nearby transfer."
+  heading: "Privacy policy"
+  lastUpdatedLabel: "Effective and last updated"
+  content:
+    - heading: "Local image processing"
+      paragraphs:
+        - "Ordinary image editing is performed on the device. Selected images and files leave the device only when you choose to share or transfer them."
+        - "The current app does not provide a developer-operated cloud gallery, cloud image processing service, or cloud account database."
+    - heading: "Services and permissions"
+      paragraphs:
+        - "Google sign-in, Google Play purchases, model delivery, in-app review, optional analytics or ads, and nearby transfer may process the information required for those services."
+        - "Camera access supports live QR scanning. Nearby-device, Bluetooth, Wi-Fi, notification, and compatibility location permissions support user-confirmed file transfer where required by Android."
+    - heading: "Your control"
+      paragraphs:
+        - "You control file access through Android system pickers and may revoke runtime permissions in system settings. Revocation affects only features that require the permission."
+    - heading: "Contact"
+      paragraphs:
+        - "Privacy questions can be sent to wukuiqing@gmail.com. This policy is based on the reviewed project document effective July 31, 2026."
+
+support:
+  pageTitle: "Support - Batch Photo"
+  metaDescription: "Version information, common questions, and support contact for Batch Photo."
+  heading: "Batch Photo support"
+  intro: "Find answers about processing, exports, permissions, and the current Android version."
+  faqHeading: "Common questions"
+  faq:
+    - question: "Where are processed images saved?"
+      answer: "Results can be saved to the gallery, Downloads, or another destination selected by the user, depending on the tool."
+    - question: "Does ordinary editing upload my photos?"
+      answer: "No. Ordinary image processing runs on the device. Files leave the device only when you choose a sharing or transfer action."
+    - question: "Why does QR scanning request camera access?"
+      answer: "The camera is used to read QR or barcode frames while live scanning is active."
+  contactHeading: "Contact support"
+  contactCopy: "Include the app version and a concise description of the problem. Do not email passwords, tokens, identity documents, or private photos unless they are necessary for your request."
+  contactCta: "Email support"

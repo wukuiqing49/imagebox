@@ -1,0 +1,368 @@
+locale: "zh-CN"
+languageName: "简体中文"
+direction: "ltr"
+reviewStatus: "machine-draft"
+
+navigation:
+  primaryLabel: "主导航"
+  footerLabel: "页脚导航"
+  home: "首页"
+  features: "功能"
+  screenshots: "应用截图"
+  support: "支持"
+  privacy: "隐私"
+  about: "公司"
+  blog: "博客"
+  language: "语言"
+  backToApp: "返回 Batch Photo"
+
+common:
+  skipToContent: "跳到主要内容"
+  googlePlayCta: "前往 Google Play"
+  availability: "Google Play 地址即将提供"
+  rights: "保留所有权利。"
+  notFoundTitle: "页面未找到"
+  notFoundCopy: "请求的页面不存在。"
+  returnHome: "返回首页"
+
+home:
+  pageTitle: "Batch Photo - Android 批量图片处理工作台"
+  metaDescription: "在 Android 上完成批量压缩、尺寸调整、格式转换、隐私清理、证件照、人像背景和二维码处理。"
+  category: "Android 图片工具"
+  tagline: "把重复的图片操作，变成设备上的批处理工作流。"
+  shortDescription: "选择图片、配置任务、检查结果并导出，不再逐张重复操作。"
+  heroScreenshotAlt: "Batch Photo Android 应用界面"
+  heroScreenshotCaption: "Batch Photo 工作台"
+  featuresHeading: "集中处理重复的图片任务"
+  featuresIntro: "以下能力均来自当前 Android 项目的用户可见页面和资源。"
+  features:
+    batch-workflows:
+      name: "批处理工作流"
+      description: "为多张图片组织处理操作，并持续查看任务进度。"
+    compress-resize-convert:
+      name: "压缩、尺寸与格式转换"
+      description: "配置文件体积、尺寸、比例以及 JPG、PNG 或 WebP 输出。"
+    watermark:
+      name: "图片水印"
+      description: "添加文字或 Logo 水印，调整位置与样式，并在导出前预览。"
+    privacy-cleanup:
+      name: "图片隐私清理"
+      description: "导出前检查并移除位置、设备、时间、作者和 EXIF 元数据。"
+    privacy-redaction:
+      name: "敏感信息遮盖"
+      description: "检测图片中的人脸、车牌、身份证、银行卡和二维码，并遮盖选定区域。"
+    id-photo:
+      name: "证件照工具"
+      description: "为人像选择背景、设置自定义尺寸并生成打印排版。"
+    portrait-background:
+      name: "人像换背景"
+      description: "在设备上识别人像主体并替换周围背景。"
+    qr-tools:
+      name: "二维码工具"
+      description: "创建、扫描、定制并导出二维码和海报布局。"
+    file-utilities:
+      name: "批量重命名、ZIP 与 PDF"
+      description: "批量整理文件名，把图片打包为 ZIP，或按选择顺序合成为 PDF。"
+    qr-transfer:
+      name: "附近二维码文件传输"
+      description: "用短时二维码配对两台附近 Android 手机，并直接传输选定文件。"
+  screenshotsHeading: "真实产品界面"
+  screenshotsIntro: "来自当前 Batch Photo 界面设计的已选页面。"
+  workflowHeading: "从选择图片到导出结果"
+  workflowIntro: "统一流程让重复任务保持清晰。"
+  workflowSteps:
+    - "从系统选择器或文件中选择图片。"
+    - "选择并配置需要的处理工具。"
+    - "在 Android 设备上执行任务。"
+    - "检查处理结果。"
+    - "保存、分享或复用工作流。"
+  closingHeading: "让下一批图片更容易处理"
+  closingCopy: "Batch Photo 把常用图片操作集中到清晰的 Android 工作流中。"
+
+featureDetails:
+  batch-workflows:
+    problem: "逐张重复相同编辑既耗时，也容易让输出设置不一致。"
+    capabilities:
+      - "一次选择多张图片并创建处理任务。"
+      - "组合压缩、尺寸调整、水印、色彩增强和格式转换步骤。"
+      - "保存前分别检查成功与失败的结果。"
+      - "复用处理模板并查看近期任务记录。"
+    supportedInputs: ["通过 Android 系统选择器选取的图片"]
+    supportedOutputs: ["保存到 Pictures/Batch Photo 的处理后图片"]
+    options: ["处理步骤顺序", "输出格式与质量", "文件名前缀", "操作允许时保留 EXIF"]
+    steps:
+      - "选择需要批处理的图片。"
+      - "添加并配置所需处理步骤。"
+      - "选择输出格式和文件名设置。"
+      - "运行任务并查看进度。"
+      - "检查结果后保存成功处理的图片。"
+    limitations:
+      - "会重新编码图片的操作可能无法保留 EXIF。"
+      - "耗时和存储占用取决于图片数量、大小与格式。"
+    searchIntents: ["Android 批量处理图片", "一次处理多张照片"]
+    faq:
+      - question: "一个批次可以运行多个操作吗？"
+        answer: "可以，可组合压缩、尺寸调整、水印、色彩增强和格式转换等已支持步骤。"
+      - question: "保存前可以检查结果吗？"
+        answer: "可以，完成结果和失败项会先显示，确认后再保存成功图片。"
+  compress-resize-convert:
+    problem: "体积过大或尺寸不统一的图片不便于分享、上传、打印和存储。"
+    capabilities:
+      - "使用场景预设或目标文件大小压缩多张图片。"
+      - "按百分比、精确宽高或长边调整尺寸。"
+      - "将选中图片转换为 JPG、PNG 或 WebP。"
+      - "兼容时选择保留 EXIF 或移除位置信息。"
+    supportedInputs: ["Android 图片流程可读取的图片", "设备解码器支持时的 HEIC 输入"]
+    supportedOutputs: ["JPG", "PNG", "WebP"]
+    options: ["消息、社交、邮件或高质量压缩预设", "当前界面的 100 KB 至 2 MB 目标大小", "1 至 16384 像素尺寸", "质量与色彩配置"]
+    steps:
+      - "选择一张或多张源图片。"
+      - "选择压缩、尺寸调整或格式转换。"
+      - "配置大小、尺寸、格式、质量和元数据选项。"
+      - "运行处理并检查输出。"
+      - "保存确认后的结果。"
+    limitations:
+      - "JPG 不保留透明像素，透明输入转 JPG 时会被铺底。"
+      - "解码能力会因 Android 设备和源格式而异。"
+    searchIntents: ["Android 压缩照片", "批量调整图片尺寸", "HEIC 转 JPG"]
+    faq:
+      - question: "可以输出哪些格式？"
+        answer: "已验证的转换流程支持 JPG、PNG 和 WebP。"
+      - question: "可以输入精确像素尺寸吗？"
+        answer: "可以，批量尺寸调整支持精确宽高、百分比和长边数值。"
+  watermark:
+    problem: "手动给多张图片重复添加品牌或版权标记，效率低且样式容易不一致。"
+    capabilities:
+      - "添加文字或图片 Logo 水印。"
+      - "使用单个水印或平铺样式。"
+      - "处理前在选定图片上预览效果。"
+      - "把水印作为批处理步骤使用。"
+    supportedInputs: ["底图", "文字或选定的 Logo 图片"]
+    supportedOutputs: ["带已配置水印的新图片"]
+    options: ["文字或 Logo", "手动位置", "大小、透明度、旋转与平铺密度"]
+    steps:
+      - "选择底图或批次。"
+      - "选择文字或 Logo 水印。"
+      - "调整位置、大小、透明度、旋转和平铺。"
+      - "生成并检查预览。"
+      - "处理并保存结果。"
+    limitations: ["水印会重新编码输出，在组合批处理中可能无法保留 EXIF。"]
+    searchIntents: ["Android 图片加水印", "批量添加图片水印"]
+    faq:
+      - question: "可以使用 Logo 而不是文字吗？"
+        answer: "可以，水印编辑器支持文字内容或选定的 Logo 图片。"
+      - question: "水印可以铺满图片吗？"
+        answer: "可以，平铺模式可调整密度、透明度、大小和旋转。"
+  privacy-cleanup:
+    problem: "分享的照片可能包含发送者并不想公开的位置、设备、时间、作者和版权元数据。"
+    capabilities:
+      - "检查选中照片的元数据隐私风险。"
+      - "移除 GPS 坐标、城市、街道和地理围栏标签。"
+      - "移除相机型号、光圈、快门、焦距和详细 EXIF 参数。"
+      - "移除拍摄时间、修改时间、作者、摄影师、版权和 IPTC 版权数据。"
+    supportedInputs: ["包含可读取元数据的图片"]
+    supportedOutputs: ["清除所选元数据字段后的图片副本"]
+    options: ["位置字段", "设备与拍摄参数", "时间字段", "作者与版权字段"]
+    steps:
+      - "选择准备分享或导出的照片。"
+      - "运行隐私检查。"
+      - "查看检测到的元数据类别。"
+      - "选择需要删除的信息。"
+      - "导出副本并重新检查元数据。"
+    limitations:
+      - "只能清理应用当前可识别和处理的元数据字段。"
+      - "请检查导出副本，不要默认所有第三方自定义字段都已移除。"
+    searchIntents: ["删除照片位置信息", "Android 清除图片 EXIF"]
+    faq:
+      - question: "会删除原图吗？"
+        answer: "该流程生成处理后的输出；在删除原文件前应先检查导出结果。"
+      - question: "可以只删除位置信息吗？"
+        answer: "可以，位置、设备、时间以及作者版权数据按独立类别提供。"
+  privacy-redaction:
+    problem: "截图和照片可能直接显示人脸、车牌、证件、银行卡或二维码等敏感内容。"
+    capabilities:
+      - "检测人脸、车牌、身份证、银行卡、二维码和自定义区域。"
+      - "逐个检查并选择检测区域。"
+      - "使用马赛克、模糊、纯色或文字进行遮盖。"
+      - "把遮盖后的图片导出为新文件。"
+    supportedInputs: ["含有可见敏感区域的图片"]
+    supportedOutputs: ["选定区域已遮盖的图片副本"]
+    options: ["检测类型", "马赛克或模糊强度", "纯色", "自定义遮盖文字"]
+    steps:
+      - "选择一张或多张图片。"
+      - "选择需要检测的敏感信息类型。"
+      - "运行设备端检测并查看每个区域。"
+      - "调整选择和遮盖样式。"
+      - "导出后检查所有敏感内容是否已覆盖。"
+    limitations:
+      - "自动检测可能漏检，导出前必须人工复核。"
+      - "检测质量受角度、清晰度、遮挡、光线和模型能力影响。"
+    searchIntents: ["图片敏感信息打码", "照片人脸车牌遮盖"]
+    faq:
+      - question: "导出前需要人工检查吗？"
+        answer: "需要，应用明确提示自动检测可能不完整，用户应检查每个区域。"
+      - question: "支持哪些遮盖方式？"
+        answer: "已验证界面提供马赛克、模糊、纯色和自定义文字。"
+  id-photo:
+    problem: "准备证件照通常需要统一背景、指定尺寸、裁切构图和打印排版。"
+    capabilities:
+      - "选择人像并生成证件照构图。"
+      - "更换常用或自定义背景颜色。"
+      - "使用预设规格或自定义毫米与像素尺寸。"
+      - "生成单张证件照或排版打印图。"
+    supportedInputs: ["主体清晰的人像照片"]
+    supportedOutputs: ["单张证件照", "排版打印图"]
+    options: ["背景颜色", "预设或自定义尺寸", "分辨率与 DPI", "打印排版"]
+    steps:
+      - "选择主体清晰的人像。"
+      - "选择背景颜色。"
+      - "选择预设规格或输入自定义尺寸。"
+      - "检查裁切、边缘和构图。"
+      - "生成单张照片或打印排版。"
+    limitations:
+      - "工具不保证符合全球所有证件标准。"
+      - "接受规则取决于具体机构、国家和材料类型。"
+      - "边缘效果受原图和人像检测结果影响。"
+    searchIntents: ["Android 制作证件照", "自定义尺寸证件照"]
+    faq:
+      - question: "可以输入自定义尺寸吗？"
+        answer: "可以，已验证流程支持自定义毫米和像素尺寸。"
+      - question: "生成结果一定会被办证机构接受吗？"
+        answer: "不能保证，提交前必须核对目标机构的最新规格。"
+  portrait-background:
+    problem: "人像可能需要更干净或不同颜色的背景，同时保留人物主体。"
+    capabilities:
+      - "在设备上运行人像主体检测。"
+      - "细化检测到的人像蒙版。"
+      - "用选定颜色替换主体周围区域。"
+      - "保存前预览合成结果。"
+    supportedInputs: ["包含可检测人物的人像图片"]
+    supportedOutputs: ["已替换背景的人像图片"]
+    options: ["背景颜色", "人像构图与预览"]
+    steps:
+      - "选择主体清晰可见的人像。"
+      - "等待设备端模型识别人像。"
+      - "检查主体边缘和构图。"
+      - "选择替换背景。"
+      - "生成并检查输出。"
+    limitations:
+      - "边缘质量受原图、光线、姿势和模型结果影响。"
+      - "首次使用可能需要下载人像模型。"
+    searchIntents: ["Android 人像换背景", "照片背景换颜色"]
+    faq:
+      - question: "人像检测是在设备上完成的吗？"
+        answer: "是，模型资源可用后，已验证流程使用设备端人像模型。"
+      - question: "所有边缘都能完美识别吗？"
+        answer: "不能，头发、低对比度、复杂背景和图片质量都会影响蒙版。"
+  qr-tools:
+    problem: "用户需要在一个位置创建、设计、扫描、识别并导出二维码，而不必切换多个工具。"
+    capabilities:
+      - "创建二维码并定制视觉样式。"
+      - "制作并导出二维码海报布局。"
+      - "从相机或相册识别 QR、Code 128、EAN-13 和 UPC-A。"
+      - "复制、打开或分享识别内容。"
+    supportedInputs: ["文字或链接", "相机画面", "相册图片"]
+    supportedOutputs: ["二维码图片", "二维码海报", "识别出的编码内容"]
+    options: ["二维码颜色与视觉元素", "海报布局", "相机或相册识别"]
+    steps:
+      - "选择创建、设计或识别编码。"
+      - "输入内容，或拍摄、选择图片。"
+      - "定制并预览生成结果，或检查识别格式和值。"
+      - "导出、复制、打开或分享结果。"
+    limitations:
+      - "识别效果取决于清晰度、编码大小、对焦和已支持格式。"
+      - "识别出的链接需要设备上有可处理它的应用才能打开。"
+    searchIntents: ["Android 二维码生成器", "识别相册二维码", "二维码海报制作"]
+    faq:
+      - question: "可以识别相册中的二维码吗？"
+        answer: "可以，编码识别既支持相册图片，也支持相机拍摄。"
+      - question: "明确支持哪些条码？"
+        answer: "已验证界面列出 QR、Code 128、EAN-13 和 UPC-A。"
+  file-utilities:
+    problem: "整理和交付大量图片时，通常需要统一文件名，或生成一个归档或文档。"
+    capabilities:
+      - "用序号、拍摄日期、原文件名或自定义文本批量重命名。"
+      - "重命名前预览替换与大小写规则。"
+      - "使用可选压缩级别和密码创建 ZIP。"
+      - "按选择顺序把图片合成为一个 PDF。"
+    supportedInputs: ["选中的图片文件"]
+    supportedOutputs: ["重命名后的文件", "下载目录中的 ZIP", "由图片生成的 PDF"]
+    options: ["命名模式、起始序号、大小写和字符替换", "ZIP 名称、压缩级别和密码", "PDF 图片顺序"]
+    steps:
+      - "选择文件。"
+      - "选择重命名、ZIP 或 PDF。"
+      - "配置操作，并在可用时预览顺序或文件名。"
+      - "运行任务。"
+      - "打开或分享生成文件。"
+    limitations:
+      - "ZIP 密码必须满足当前长度规则。"
+      - "PDF 页面按选中的图片顺序排列。"
+    searchIntents: ["Android 批量重命名照片", "图片合成 PDF", "照片打包 ZIP"]
+    faq:
+      - question: "文件名可以包含序号吗？"
+        answer: "可以，命名模式支持序号、拍摄日期、原文件名和自定义文字。"
+      - question: "ZIP 保存在哪里？"
+        answer: "已验证流程提示完成的 ZIP 保存在下载目录。"
+  qr-transfer:
+    problem: "两台附近手机之间传文件，不应先上传到开发者运营的服务器。"
+    capabilities:
+      - "在接收手机上创建短时二维码。"
+      - "从另一台手机选择图片或文件发送。"
+      - "通过蓝牙与 Wi-Fi 连接附近设备。"
+      - "保存前验证一次性会话和文件完整性。"
+    supportedInputs: ["发送端 Android 手机上的图片或文件"]
+    supportedOutputs: ["保存到接收端选定目录或应用私有存储的文件"]
+    options: ["图片或文件选择", "自定义接收目录", "需要时手动确认匹配数字"]
+    steps:
+      - "在目标手机上创建接收码。"
+      - "在发送手机上选择文件并扫描二维码。"
+      - "自动验证要求时确认两端数字一致。"
+      - "传输和完整性验证期间让手机保持靠近。"
+      - "打开目标目录并检查收到的文件。"
+    limitations:
+      - "需要兼容的 Google Play 服务和附近设备权限。"
+      - "蓝牙与 Wi-Fi 必须可用，二维码 60 秒后失效。"
+    searchIntents: ["二维码传输安卓文件", "两台安卓手机互传照片"]
+    faq:
+      - question: "文件会上传到开发者服务器吗？"
+        answer: "不会，已验证的二维码传输流程通过蓝牙和 Wi-Fi 直接连接附近手机。"
+      - question: "二维码为什么会失效？"
+        answer: "接收界面说明一次性二维码有效期为 60 秒，以限制重复使用。"
+
+privacy:
+  pageTitle: "隐私政策 - Batch Photo"
+  metaDescription: "Batch Photo 如何处理所选图片、元数据、设备权限、Google 服务和附近传输。"
+  heading: "隐私政策"
+  lastUpdatedLabel: "生效及最后更新日期"
+  content:
+    - heading: "本地图片处理"
+      paragraphs:
+        - "普通图片编辑在设备本地完成。只有当您主动选择分享或传输时，所选图片和文件才会离开设备。"
+        - "当前应用不提供开发者运营的云相册、云端图片处理服务或云端账户数据库。"
+    - heading: "服务与权限"
+      paragraphs:
+        - "Google 登录、Google Play 购买、模型资源交付、应用内评价、可选统计或广告以及附近传输，可能处理完成相应服务所需的信息。"
+        - "相机权限用于实时二维码扫描；附近设备、蓝牙、Wi-Fi、通知和兼容性位置权限用于 Android 要求下由用户确认的文件传输。"
+    - heading: "您的控制权"
+      paragraphs:
+        - "您通过 Android 系统选择器控制文件访问，也可以在系统设置中撤回运行时权限。撤回只影响依赖该权限的功能。"
+    - heading: "联系我们"
+      paragraphs:
+        - "隐私问题可发送至 wukuiqing@gmail.com。本页内容依据 2026 年 7 月 31 日生效的项目双语隐私政策整理。"
+
+support:
+  pageTitle: "支持 - Batch Photo"
+  metaDescription: "Batch Photo 的版本信息、常见问题和支持联系方式。"
+  heading: "Batch Photo 支持"
+  intro: "查看图片处理、导出、权限和当前 Android 版本的常见问题。"
+  faqHeading: "常见问题"
+  faq:
+    - question: "处理后的图片保存在哪里？"
+      answer: "根据具体工具，结果可以保存到相册、下载目录或用户选择的其他位置。"
+    - question: "普通图片编辑会上传照片吗？"
+      answer: "不会。普通图片处理在设备本地运行，只有您主动选择分享或传输时，文件才会离开设备。"
+    - question: "为什么二维码扫描需要相机权限？"
+      answer: "实时扫描启用时，相机用于读取二维码或条码画面。"
+  contactHeading: "联系支持"
+  contactCopy: "请附上应用版本和简要问题描述。除非处理请求确有必要，请勿发送密码、Token、证件或私人照片。"
+  contactCta: "发送支持邮件"

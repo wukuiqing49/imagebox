@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>人像换背景 - Batch Photo</title>
+  <meta name="description" content="在设备上识别人像主体并替换周围背景。">
+  <meta name="theme-color" content="#1268D3">
+  
+  
+  <link rel="manifest" href="../../../site.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"人像换背景","description":"在设备上识别人像主体并替换周围背景。","mainEntity":{"@id":"#portrait-background-app"}},{"@type":"SoftwareApplication","@id":"#portrait-background-app","name":"Batch Photo","operatingSystem":"Android","featureList":["在设备上运行人像主体检测。","细化检测到的人像蒙版。","用选定颜色替换主体周围区域。","保存前预览合成结果。"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"人像检测是在设备上完成的吗？","acceptedAnswer":{"@type":"Answer","text":"是，模型资源可用后，已验证流程使用设备端人像模型。"}},{"@type":"Question","name":"所有边缘都能完美识别吗？","acceptedAnswer":{"@type":"Answer","text":"不能，头发、低对比度、复杂背景和图片质量都会影响蒙版。"}}]},{"@type":"Organization","@id":"https://heyehoi.cn/#organization","name":"上海促动科技有限公司","alternateName":"AndroidManTou","url":"https://heyehoi.cn/","email":"wukuiqing@gmail.com","address":{"@type":"PostalAddress","streetAddress":"金山区枫泾镇环东一路65弄11号（枫泾经济小区）","addressLocality":"金山区","addressRegion":"上海市","postalCode":"201501","addressCountry":"CN"}}]}</script>
+  <script id="locale-routes" type="application/json">{"sourceLocale":"en-US","currentLocale":"zh-CN","autoRedirect":false,"rememberSelection":true,"storageKey":"com.wkq.photo:locale","aliases":{"zh":"zh-CN"},"locales":[{"code":"en-US","url":"../../../features/portrait-background/"},{"code":"zh-CN","url":"./"}]}</script>
+  <script src="../../../assets/locale-router.js" defer></script>
+</head>
+<body class="feature-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="Batch Photo"><img src="../../../assets/icon.png" alt="" width="40" height="40"><span>Batch Photo</span></a>
+    <nav aria-label="主导航">
+      <a href="../../">首页</a>
+      <a href="../../../blog/zh-CN/">博客</a>
+      <a href="../../about.html">公司</a>
+      <a href="../../support.html">支持</a>
+      <label class="language-picker"><span class="visually-hidden">语言</span><select data-locale-switcher aria-label="语言"><option value="en-US">English</option><option value="zh-CN">简体中文</option></select></label>
+    </nav>
+  </header>
+  <main id="main">
+    <article class="feature-detail">
+      <header class="feature-hero">
+        <nav class="breadcrumbs" aria-label="面包屑导航"><a href="../../">首页</a><span aria-hidden="true">/</span><a href="../../#features">功能</a></nav>
+        <p class="category">已验证功能</p>
+        <h1>人像换背景</h1>
+        <p class="tagline">在设备上识别人像主体并替换周围背景。</p>
+        <p class="feature-problem"><strong>解决什么问题:</strong> 人像可能需要更干净或不同颜色的背景，同时保留人物主体。</p>
+      </header>
+      <figure class="feature-media"><img src="../../../assets/screenshots/07-qr-tools.png" alt="在设备上识别人像主体并替换周围背景。" loading="eager"><figcaption>在设备上识别人像主体并替换周围背景。</figcaption></figure>
+      <div class="feature-content-grid">
+        <section><h2>可以完成什么</h2><ul><li>在设备上运行人像主体检测。</li><li>细化检测到的人像蒙版。</li><li>用选定颜色替换主体周围区域。</li><li>保存前预览合成结果。</li></ul></section>
+        <section><h2>可配置选项</h2><ul><li>背景颜色</li><li>人像构图与预览</li></ul></section>
+        <section><h2>支持的输入</h2><ul><li>包含可检测人物的人像图片</li></ul></section>
+        <section><h2>生成的结果</h2><ul><li>已替换背景的人像图片</li></ul></section>
+      </div>
+      <section class="feature-workflow"><h2>操作流程</h2><ol><li>选择主体清晰可见的人像。</li><li>等待设备端模型识别人像。</li><li>检查主体边缘和构图。</li><li>选择替换背景。</li><li>生成并检查输出。</li></ol></section>
+      <section class="feature-limitations"><h2>使用限制</h2><ul><li>边缘质量受原图、光线、姿势和模型结果影响。</li><li>首次使用可能需要下载人像模型。</li></ul></section>
+      <section class="feature-faq"><h2>常见问题</h2><details><summary>人像检测是在设备上完成的吗？</summary><p>是，模型资源可用后，已验证流程使用设备端人像模型。</p></details><details><summary>所有边缘都能完美识别吗？</summary><p>不能，头发、低对比度、复杂背景和图片质量都会影响蒙版。</p></details></section>
+      <section class="feature-evidence"><h2>项目证据</h2><ul class="evidence-list"><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/aibackground/AiBackgroundFragment.kt</code></li><li><code>feature/feature_app/src/main/res/values/home_strings.xml</code></li></ul></section>
+      <a class="primary-action" href="../../../blog/zh-CN/人像换背景/">阅读相关指南</a>
+    </article>
+  </main>
+  <footer>
+    <p>&copy; 2026 上海促动科技有限公司. 保留所有权利。</p>
+    <nav aria-label="页脚导航">
+      <a href="../../privacy.html">隐私</a>
+      <a href="../../about.html">公司</a>
+      <a href="../../support.html">支持</a>
+    </nav>
+  </footer>
+</body>
+</html>

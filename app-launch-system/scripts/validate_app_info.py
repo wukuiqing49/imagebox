@@ -28,8 +28,33 @@ def section(text: str, key: str) -> str:
     if not match:
         return ""
     remainder = text[match.end():]
-    next_section = re.search(r"(?m)^\S[^:]*:\s*", remainder)
+    # A top-level YAML sequence may start at column zero ("- id: ...").
+    # Only an identifier-like mapping key ends the current top-level section.
+    next_section = re.search(r"(?m)^[A-Za-z_][^:]*:\s*", remainder)
     return remainder[: next_section.start()] if next_section else remainder
+
+
+def list_scalars(text: str, key: str) -> list[str]:
+    match = re.search(rf"(?m)^([ \t]*){re.escape(key)}:[ \t]*(.*?)[ \t]*$", text)
+    if not match:
+        return []
+    inline = match.group(2).strip()
+    if inline:
+        if inline == "[]":
+            return []
+        if inline.startswith("[") and inline.endswith("]"):
+            return [item.strip().strip("\"'") for item in inline[1:-1].split(",") if item.strip()]
+        return []
+
+    indent = match.group(1)
+    remainder = text[match.end():]
+    next_key = re.search(rf"(?m)^{re.escape(indent)}\S[^:]*:\s*", remainder)
+    block = remainder[: next_key.start()] if next_key else remainder
+    return [
+        value.strip().strip("\"'")
+        for value in re.findall(r"(?m)^\s*-\s+(.+?)\s*$", block)
+        if value.strip().strip("\"'")
+    ]
 
 
 def errors_for(path: Path) -> list[str]:
@@ -85,10 +110,21 @@ def errors_for(path: Path) -> list[str]:
         if not project.exists():
             errors.append(f"sourceProject does not exist: {source_project}")
 
+    language_block = section(text, "languages")
     for key in ("source",):
-        value = scalar(section(text, "languages"), key)
+        value = scalar(language_block, key)
         if value and not LOCALE.fullmatch(value):
             errors.append(f"invalid languages.{key}: {value}")
+    source_locale = scalar(language_block, "source")
+    for key in ("targets", "availableInApp"):
+        locales = list_scalars(language_block, key)
+        for locale in locales:
+            if not LOCALE.fullmatch(locale):
+                errors.append(f"invalid languages.{key} locale: {locale}")
+        if len(locales) != len(set(locales)):
+            errors.append(f"languages.{key} contains duplicate locales")
+        if key == "targets" and source_locale in locales:
+            errors.append("languages.targets must not repeat languages.source")
 
     for key in ("googlePlayUrl", "websiteUrl"):
         value = scalar(text, key)

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-US" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sensitive content redaction - Batch Photo</title>
+  <meta name="description" content="Detect or manually mark sensitive regions and hide them with blur, pixelation, or a solid cover.">
+  <meta name="theme-color" content="#1268D3">
+  
+  
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="stylesheet" href="../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Sensitive content redaction","description":"Detect or manually mark sensitive regions and hide them with blur, pixelation, or a solid cover.","mainEntity":{"@id":"#privacy-redaction-app"}},{"@type":"SoftwareApplication","@id":"#privacy-redaction-app","name":"Batch Photo","operatingSystem":"Android","featureList":["Detect supported sensitive regions including faces, text, QR codes, and barcodes.","Add or adjust redaction regions manually.","Render blur, pixelation, or solid-color covers.","Strip metadata from the redacted JPEG output."]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What types of content can be detected?","acceptedAnswer":{"@type":"Answer","text":"The verified detection layer includes faces, sensitive text, QR codes, and barcodes."}},{"@type":"Question","name":"Is automatic detection enough on its own?","acceptedAnswer":{"@type":"Answer","text":"No. Detection results should be reviewed and corrected manually before export."}}]},{"@type":"Organization","@id":"https://heyehoi.cn/#organization","name":"上海促动科技有限公司","alternateName":"AndroidManTou","url":"https://heyehoi.cn/","email":"wukuiqing@gmail.com","address":{"@type":"PostalAddress","streetAddress":"金山区枫泾镇环东一路65弄11号（枫泾经济小区）","addressLocality":"金山区","addressRegion":"上海市","postalCode":"201501","addressCountry":"CN"}}]}</script>
+  <script id="locale-routes" type="application/json">{"sourceLocale":"en-US","currentLocale":"en-US","autoRedirect":true,"rememberSelection":true,"storageKey":"com.wkq.photo:locale","aliases":{"zh":"zh-CN"},"locales":[{"code":"en-US","url":"./"},{"code":"zh-CN","url":"../../zh-CN/features/敏感信息遮盖/"}]}</script>
+  <script src="../../assets/locale-router.js" defer></script>
+</head>
+<body class="feature-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="Batch Photo"><img src="../../assets/icon.png" alt="" width="40" height="40"><span>Batch Photo</span></a>
+    <nav aria-label="Primary navigation">
+      <a href="../../">Home</a>
+      <a href="../../blog/">Blog</a>
+      <a href="../../about.html">Company</a>
+      <a href="../../support.html">Support</a>
+      <label class="language-picker"><span class="visually-hidden">Language</span><select data-locale-switcher aria-label="Language"><option value="en-US">English</option><option value="zh-CN">简体中文</option></select></label>
+    </nav>
+  </header>
+  <main id="main">
+    <article class="feature-detail">
+      <header class="feature-hero">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Home</a><span aria-hidden="true">/</span><a href="../../#features">Features</a></nav>
+        <p class="category">Verified feature</p>
+        <h1>Sensitive content redaction</h1>
+        <p class="tagline">Detect or manually mark sensitive regions and hide them with blur, pixelation, or a solid cover.</p>
+        <p class="feature-problem"><strong>The problem it solves:</strong> A photo may expose faces, text, QR codes, barcodes, or other regions that should be hidden before sharing.</p>
+      </header>
+      <figure class="feature-media"><img src="../../assets/screenshots/06-portrait-background.png" alt="Detect or manually mark sensitive regions and hide them with blur, pixelation, or a solid cover." loading="eager"><figcaption>Detect or manually mark sensitive regions and hide them with blur, pixelation, or a solid cover.</figcaption></figure>
+      <div class="feature-content-grid">
+        <section><h2>What you can do</h2><ul><li>Detect supported sensitive regions including faces, text, QR codes, and barcodes.</li><li>Add or adjust redaction regions manually.</li><li>Render blur, pixelation, or solid-color covers.</li><li>Strip metadata from the redacted JPEG output.</li></ul></section>
+        <section><h2>Available options</h2><ul><li>Automatic detection and manual region editing</li><li>Blur</li><li>Pixelation</li><li>Solid cover</li></ul></section>
+        <section><h2>Supported inputs</h2><ul><li>A selected photo</li></ul></section>
+        <section><h2>Outputs</h2><ul><li>JPEG copy with the selected regions hidden and metadata stripped</li></ul></section>
+      </div>
+      <section class="feature-workflow"><h2>Workflow</h2><ol><li>Choose a photo.</li><li>Run detection or add regions manually.</li><li>Review every marked region and adjust its bounds.</li><li>Choose the redaction effect.</li><li>Export and inspect the final copy before sharing.</li></ol></section>
+      <section class="feature-limitations"><h2>Limitations</h2><ul><li>Automatic detection can miss or incorrectly mark content, so every region requires visual review.</li><li>The exported redacted copy uses JPEG output.</li></ul></section>
+      <section class="feature-faq"><h2>Common questions</h2><details><summary>What types of content can be detected?</summary><p>The verified detection layer includes faces, sensitive text, QR codes, and barcodes.</p></details><details><summary>Is automatic detection enough on its own?</summary><p>No. Detection results should be reviewed and corrected manually before export.</p></details></section>
+      <section class="feature-evidence"><h2>Project evidence</h2><ul class="evidence-list"><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/PrivacyFragment.kt</code></li><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyDetectionManager.kt</code></li><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyVipsRedactionExporter.kt</code></li></ul></section>
+      <a class="primary-action" href="../../blog/privacy-redaction/">Read the related guide</a>
+    </article>
+  </main>
+  <footer>
+    <p>&copy; 2026 上海促动科技有限公司. All rights reserved.</p>
+    <nav aria-label="Footer navigation">
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../about.html">Company</a>
+      <a href="../../support.html">Support</a>
+    </nav>
+  </footer>
+</body>
+</html>

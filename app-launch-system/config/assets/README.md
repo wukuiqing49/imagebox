@@ -20,7 +20,7 @@ config/assets/
 
 ```yaml
 assets:
-  root: "config/assets"
+  root: "app-launch-system/config/assets"
   icon: "icon/icon.png"
   coverImage: "cover/cover.png"
   socialImage: "social/social-cover.png"

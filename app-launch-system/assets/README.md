@@ -4,13 +4,16 @@
 
 把希望用于官网的图片放在这个目录，不需要放进 Android 项目，也不需要复制到聊天框。
 
-推荐结构：
+当前使用的结构：
 
 ```text
-assets/
-├── icon.png
-├── cover.png
-├── social-cover.png
+app-launch-system/config/assets/
+├── icon/
+│   └── icon.png
+├── cover/
+│   └── cover.png
+├── social/
+│   └── social-cover.png
 └── screenshots/
     ├── home.png
     ├── editor.png
@@ -28,10 +31,10 @@ assets/
 
 ```yaml
 assets:
-  root: "assets"
-  icon: "icon.png"
-  coverImage: "cover.png"
-  socialImage: "social-cover.png"
+  root: "app-launch-system/config/assets"
+  icon: "icon/icon.png"
+  coverImage: "cover/cover.png"
+  socialImage: "social/social-cover.png"
   screenshots:
     - "screenshots/home.png"
     - "screenshots/editor.png"

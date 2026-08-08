@@ -35,6 +35,20 @@ features:
     description: ""
     evidence: []
     confidence: "unknown"
+    details:
+      problem: ""
+      capabilities: []
+      supportedInputs: []
+      supportedOutputs: []
+      options: []
+      steps: []
+      limitations: []
+      searchIntents: []
+      faq:
+        - question: ""
+          answer: ""
+    blog:
+      template: "standard-article"
 technicalHighlights: []
 
 keywords:
@@ -51,7 +65,7 @@ brand:
   logo: ""
 
 assets:
-  root: "config/assets"
+  root: "app-launch-system/config/assets"
   icon: ""
   coverImage: ""
   socialImage: ""
@@ -61,6 +75,11 @@ languages:
   source: "en-US"
   targets: []
   availableInApp: []
+  routing:
+    autoDetect: true
+    rememberSelection: true
+    sourceAtRoot: true
+    aliases: {}
 
 screenshots:
   - path: ""
@@ -70,6 +89,9 @@ screenshots:
 
 googlePlayUrl: ""
 websiteUrl: ""
+editorial:
+  publishedAt: ""
+  updatedAt: ""
 support:
   email: ""
   url: ""

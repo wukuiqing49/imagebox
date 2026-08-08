@@ -2,7 +2,3 @@
 .idea/
 __pycache__/
 *.py[cod]
-
-# Generated launch outputs
-launch-output/
-**/launch-output/
