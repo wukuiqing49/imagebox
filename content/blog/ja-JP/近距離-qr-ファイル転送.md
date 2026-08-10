@@ -2,9 +2,8 @@
 contentId: qr-transfer
 locale: ja-JP
 status: machine-draft
-title: How to use 近距離 QR ファイル転送 in Batch Photo
-description: 短時間有効な QR コードで近くの Android 端末間にファイルを転送します。 Learn the exact problem, options,
-  verified steps, and known limitations.
+title: Batch Photo で近距離 QR ファイル転送を使う方法
+description: 短時間有効な QR コードで近くの Android 端末間にファイルを転送します。 解決する問題、設定項目、確認済みの手順、既知の制限を紹介します。
 slug: 近距離-qr-ファイル転送
 intent: feature education
 audience: app users
@@ -13,25 +12,25 @@ evidence:
 - feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt
 - feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt
 - feature/feature_app/src/main/res/values/feature_page_strings.xml
-primaryKeyword: How to use 近距離 QR ファイル転送 in Batch Photo
+primaryKeyword: Batch Photo で近距離 QR ファイル転送を使う方法
 relatedPages:
 - /
 - /support.html
 template: tutorial
 ---
 
-# How to use 近距離 QR ファイル転送 in Batch Photo
+# Batch Photo で近距離 QR ファイル転送を使う方法
 
 Moving files between nearby phones should not require first uploading them to a developer-operated server.
 
-## What this feature helps you do
+## この機能で解決できること
 
 - Create a short-lived QR pairing code on the receiving phone.
 - Select images or files to send from the other phone.
 - Connect nearby devices through Bluetooth and Wi-Fi.
 - Verify the one-time session and file integrity before saving.
 
-## Where it fits in the workflow
+## ワークフローへの組み込み方
 
 - Create a receive code on the destination phone.
 - Select files on the sending phone and scan the code.
@@ -39,13 +38,13 @@ Moving files between nearby phones should not require first uploading them to a 
 - Keep the phones nearby while transfer and integrity verification complete.
 - Open the selected destination and review the received files.
 
-## What to check before export
+## 書き出し前の確認事項
 
 - Image or file selection
 - Custom receive folder
 - Manual matching-digit confirmation when required
 
-## What to keep in mind
+## 注意点
 
 - The feature requires compatible Google Play services and nearby-device permissions.
 - Bluetooth and Wi-Fi must be available, and the QR code expires after 60 seconds.

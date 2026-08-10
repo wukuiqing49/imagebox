@@ -29,28 +29,28 @@
   <main id="main">
     <article class="feature-detail">
       <header class="feature-hero">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">홈</a><span aria-hidden="true">/</span><a href="../../#features">기능</a></nav>
-        <p class="category">Verified feature</p>
+        <nav class="breadcrumbs" aria-label="이동 경로"><a href="../../">홈</a><span aria-hidden="true">/</span><a href="../../#features">기능</a></nav>
+        <p class="category">검증된 기능</p>
         <h1>근거리 QR 파일 전송</h1>
         <p class="tagline">짧은 시간 동안 유효한 QR 코드로 가까운 Android 기기 사이에서 파일을 전송합니다.</p>
-        <p class="feature-problem"><strong>The problem it solves:</strong> Moving files between nearby phones should not require first uploading them to a developer-operated server.</p>
+        <p class="feature-problem"><strong>해결하는 문제:</strong> Moving files between nearby phones should not require first uploading them to a developer-operated server.</p>
       </header>
       <figure class="feature-media"><img src="../../../assets/screenshots/07-qr-tools.png" alt="짧은 시간 동안 유효한 QR 코드로 가까운 Android 기기 사이에서 파일을 전송합니다." loading="eager"><figcaption>짧은 시간 동안 유효한 QR 코드로 가까운 Android 기기 사이에서 파일을 전송합니다.</figcaption></figure>
       <div class="feature-content-grid">
-        <section><h2>What you can do</h2><ul><li>Create a short-lived QR pairing code on the receiving phone.</li><li>Select images or files to send from the other phone.</li><li>Connect nearby devices through Bluetooth and Wi-Fi.</li><li>Verify the one-time session and file integrity before saving.</li></ul></section>
-        <section><h2>Available options</h2><ul><li>Image or file selection</li><li>Custom receive folder</li><li>Manual matching-digit confirmation when required</li></ul></section>
-        <section><h2>Supported inputs</h2><ul><li>Selected images or files on a sending Android phone</li></ul></section>
-        <section><h2>Outputs</h2><ul><li>Files saved to a selected folder or private app storage on the receiving phone</li></ul></section>
+        <section><h2>할 수 있는 작업</h2><ul><li>Create a short-lived QR pairing code on the receiving phone.</li><li>Select images or files to send from the other phone.</li><li>Connect nearby devices through Bluetooth and Wi-Fi.</li><li>Verify the one-time session and file integrity before saving.</li></ul></section>
+        <section><h2>사용 가능한 옵션</h2><ul><li>Image or file selection</li><li>Custom receive folder</li><li>Manual matching-digit confirmation when required</li></ul></section>
+        <section><h2>지원 입력</h2><ul><li>Selected images or files on a sending Android phone</li></ul></section>
+        <section><h2>출력 결과</h2><ul><li>Files saved to a selected folder or private app storage on the receiving phone</li></ul></section>
       </div>
-      <section class="feature-workflow"><h2>Workflow</h2><ol><li>Create a receive code on the destination phone.</li><li>Select files on the sending phone and scan the code.</li><li>Confirm matching digits when automatic verification asks for confirmation.</li><li>Keep the phones nearby while transfer and integrity verification complete.</li><li>Open the selected destination and review the received files.</li></ol></section>
-      <section class="feature-limitations"><h2>Limitations</h2><ul><li>The feature requires compatible Google Play services and nearby-device permissions.</li><li>Bluetooth and Wi-Fi must be available, and the QR code expires after 60 seconds.</li></ul></section>
-      <section class="feature-faq"><h2>Common questions</h2><details><summary>Are files uploaded to a developer server?</summary><p>No. The verified QR Transfer flow connects nearby phones directly using Bluetooth and Wi-Fi.</p></details><details><summary>Why can the pairing QR code expire?</summary><p>The receiving screen states that the one-time code is valid for 60 seconds to limit reuse.</p></details></section>
-      <section class="feature-evidence"><h2>Project evidence</h2><ul class="evidence-list"><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt</code></li><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt</code></li><li><code>feature/feature_app/src/main/res/values/feature_page_strings.xml</code></li></ul></section>
-      <a class="primary-action" href="../../../blog/ko-KR/근거리-qr-파일-전송/">Read the related guide</a>
+      <section class="feature-workflow"><h2>작업 흐름</h2><ol><li>Create a receive code on the destination phone.</li><li>Select files on the sending phone and scan the code.</li><li>Confirm matching digits when automatic verification asks for confirmation.</li><li>Keep the phones nearby while transfer and integrity verification complete.</li><li>Open the selected destination and review the received files.</li></ol></section>
+      <section class="feature-limitations"><h2>제한 사항</h2><ul><li>The feature requires compatible Google Play services and nearby-device permissions.</li><li>Bluetooth and Wi-Fi must be available, and the QR code expires after 60 seconds.</li></ul></section>
+      <section class="feature-faq"><h2>자주 묻는 질문</h2><details><summary>Are files uploaded to a developer server?</summary><p>No. The verified QR Transfer flow connects nearby phones directly using Bluetooth and Wi-Fi.</p></details><details><summary>Why can the pairing QR code expire?</summary><p>The receiving screen states that the one-time code is valid for 60 seconds to limit reuse.</p></details></section>
+      <section class="feature-evidence"><h2>프로젝트 근거</h2><ul class="evidence-list"><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt</code></li><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt</code></li><li><code>feature/feature_app/src/main/res/values/feature_page_strings.xml</code></li></ul></section>
+      <a class="primary-action" href="../../../blog/ko-KR/근거리-qr-파일-전송/">관련 가이드 읽기</a>
     </article>
   </main>
   <footer>
-    <p>&copy; 2026 上海促动科技有限公司. All rights reserved.</p>
+    <p>&copy; 2026 上海促动科技有限公司. 모든 권리 보유.</p>
     <nav aria-label="푸터 탐색">
       <a href="../../privacy.html">개인정보</a>
       <a href="../../about.html">회사</a>

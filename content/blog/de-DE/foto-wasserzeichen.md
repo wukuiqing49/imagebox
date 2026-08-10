@@ -2,9 +2,10 @@
 contentId: watermark
 locale: de-DE
 status: machine-draft
-title: How to use Foto-Wasserzeichen in Batch Photo
+title: Foto-Wasserzeichen in Batch Photo verwenden
 description: Text- oder Logo-Wasserzeichen hinzufügen, positionieren und vor dem Export
-  prüfen. Learn the exact problem, options, verified steps, and known limitations.
+  prüfen. Erfahren Sie mehr über Problem, Optionen, geprüfte Schritte und bekannte
+  Einschränkungen.
 slug: foto-wasserzeichen
 intent: feature education
 audience: app users
@@ -12,25 +13,25 @@ canonical: ''
 evidence:
 - feature/feature_app/src/main/java/com/wkq/photo/feature/app/tools/WatermarkEditorActivity.kt
 - feature/feature_app/src/main/res/values/feature_page_strings.xml
-primaryKeyword: How to use Foto-Wasserzeichen in Batch Photo
+primaryKeyword: Foto-Wasserzeichen in Batch Photo verwenden
 relatedPages:
 - /
 - /support.html
 template: tutorial
 ---
 
-# How to use Foto-Wasserzeichen in Batch Photo
+# Foto-Wasserzeichen in Batch Photo verwenden
 
 Adding the same ownership or brand mark manually to many images is repetitive and inconsistent.
 
-## What this feature helps you do
+## Was diese Funktion ermöglicht
 
 - Apply text or image-logo watermarks.
 - Use a single watermark or a tiled pattern.
 - Preview the watermark against the selected image before processing.
 - Include watermarking as a batch processing step.
 
-## Where it fits in the workflow
+## Einordnung in den Workflow
 
 - Select the base image or batch.
 - Choose a text or logo watermark.
@@ -38,13 +39,13 @@ Adding the same ownership or brand mark manually to many images is repetitive an
 - Generate and inspect the preview.
 - Process and save the result.
 
-## What to check before export
+## Vor dem Export prüfen
 
 - Text or logo content
 - Manual position
 - Size, opacity, rotation, and tile density
 
-## What to keep in mind
+## Wichtige Hinweise
 
 - Watermarking re-encodes the output, so EXIF preservation may be unavailable in a combined batch.
 

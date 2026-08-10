@@ -2,9 +2,9 @@
 contentId: file-utilities
 locale: pt-BR
 status: machine-draft
-title: 'Renomear, ZIP e PDF em lote: what it does in Batch Photo'
-description: Renomeie arquivos, crie ZIPs ou combine imagens em um PDF. Learn the
-  exact problem, options, verified steps, and known limitations.
+title: 'Renomear, ZIP e PDF em lote: o que faz no Batch Photo'
+description: Renomeie arquivos, crie ZIPs ou combine imagens em um PDF. Entenda o
+  problema, as opções, as etapas verificadas e as limitações conhecidas.
 slug: renomear-zip-e-pdf-em-lote
 intent: feature education
 audience: app users
@@ -14,25 +14,25 @@ evidence:
 - feature/feature_app/src/main/java/com/wkq/photo/feature/app/zip/ZipExportFragment.kt
 - feature/feature_app/src/main/java/com/wkq/photo/feature/app/pdf/PdfExportFragment.kt
 - feature/feature_app/src/main/res/values/batch_file_strings.xml
-primaryKeyword: 'Renomear, ZIP e PDF em lote: what it does in Batch Photo'
+primaryKeyword: 'Renomear, ZIP e PDF em lote: o que faz no Batch Photo'
 relatedPages:
 - /
 - /support.html
 template: standard-article
 ---
 
-# Renomear, ZIP e PDF em lote: what it does in Batch Photo
+# Renomear, ZIP e PDF em lote: o que faz no Batch Photo
 
 Organizing and delivering many image files often requires consistent names or a single archive or document.
 
-## What this feature helps you do
+## O que este recurso ajuda você a fazer
 
 - Rename files with sequence, capture date, original name, or custom text tokens.
 - Preview replacement and case-conversion rules before batch rename.
 - Create ZIP archives with selectable compression and optional password protection.
 - Combine selected images into one PDF in selection order.
 
-## Where it fits in the workflow
+## Como ele se encaixa no fluxo
 
 - Select the files.
 - Choose rename, ZIP, or PDF output.
@@ -40,13 +40,13 @@ Organizing and delivering many image files often requires consistent names or a 
 - Run the task.
 - Open or share the generated file.
 
-## What to check before export
+## O que conferir antes de exportar
 
 - Rename pattern, start index, case conversion, and character replacement
 - ZIP archive name, compression level, and password
 - PDF image order
 
-## What to keep in mind
+## Pontos de atenção
 
 - ZIP passwords must meet the configured length rules.
 - PDF pages follow the selected image order.

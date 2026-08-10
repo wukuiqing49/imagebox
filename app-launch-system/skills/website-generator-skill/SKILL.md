@@ -44,6 +44,8 @@ The generator also writes `aso/`, `seo-geo/`, and `launch-readiness.yaml`. Treat
 
 ## Localization
 
+Generator-owned labels for overview, feature pages, blogs, video, and company pages must resolve through the locale map; a non-source locale must never fall back to English UI text.
+
 Use the source locale as factual ground truth and keep it at the project root. Transcreate for local search intent and natural phrasing instead of literal translation. Preserve meaning and claim strength. Format dates, punctuation, numbers, and reading direction by locale; set `dir="rtl"` for right-to-left languages.
 
 For every page, generate `LOCALE_ROUTES_JSON` and a native-language `<select data-locale-switcher>` using only locales where that page exists. The recommended international website set is `en-US`, `zh-CN`, `ja-JP`, `ko-KR`, `es-ES`, `fr-FR`, `de-DE`, and `pt-BR`; add other BCP 47 locales only with a prepared translation file. Enable automatic detection only on source-locale root pages. Match a saved explicit choice first, then `navigator.languages`, configured aliases, base language, and finally the source locale. Store explicit selection locally, never overwrite it with automatic detection, and never redirect localized subdirectory pages automatically. Mark every non-reviewed locale as `machine-draft` in `<project-root>/localization-status.yaml`.

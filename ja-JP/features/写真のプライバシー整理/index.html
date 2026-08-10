@@ -29,24 +29,24 @@
   <main id="main">
     <article class="feature-detail">
       <header class="feature-hero">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">ホーム</a><span aria-hidden="true">/</span><a href="../../#features">機能</a></nav>
-        <p class="category">Verified feature</p>
+        <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="../../">ホーム</a><span aria-hidden="true">/</span><a href="../../#features">機能</a></nav>
+        <p class="category">検証済みの機能</p>
         <h1>写真のプライバシー整理</h1>
         <p class="tagline">書き出し前に位置情報、端末情報、時刻、作者、EXIF を確認して削除します。</p>
-        <p class="feature-problem"><strong>The problem it solves:</strong> Shared photos can contain location, device, time, author, and copyright metadata that the sender did not intend to disclose.</p>
+        <p class="feature-problem"><strong>解決できる問題:</strong> Shared photos can contain location, device, time, author, and copyright metadata that the sender did not intend to disclose.</p>
       </header>
       <figure class="feature-media"><img src="../../../assets/screenshots/05-id-photo.png" alt="書き出し前に位置情報、端末情報、時刻、作者、EXIF を確認して削除します。" loading="eager"><figcaption>書き出し前に位置情報、端末情報、時刻、作者、EXIF を確認して削除します。</figcaption></figure>
       <div class="feature-content-grid">
-        <section><h2>What you can do</h2><ul><li>Inspect selected photos for metadata privacy risks.</li><li>Remove GPS coordinates, city, street, and geofence tags.</li><li>Remove camera model, aperture, shutter, focal length, and detailed EXIF parameters.</li><li>Remove capture time, modified time, author, photographer, copyright, and IPTC copyright data.</li></ul></section>
-        <section><h2>Available options</h2><ul><li>Location data</li><li>Device data</li><li>Time data</li><li>Author and copyright data</li></ul></section>
-        <section><h2>Supported inputs</h2><ul><li>Selected photos with readable metadata</li></ul></section>
-        <section><h2>Outputs</h2><ul><li>Cleaned image copies with the selected metadata categories removed</li></ul></section>
+        <section><h2>できること</h2><ul><li>Inspect selected photos for metadata privacy risks.</li><li>Remove GPS coordinates, city, street, and geofence tags.</li><li>Remove camera model, aperture, shutter, focal length, and detailed EXIF parameters.</li><li>Remove capture time, modified time, author, photographer, copyright, and IPTC copyright data.</li></ul></section>
+        <section><h2>設定できる項目</h2><ul><li>Location data</li><li>Device data</li><li>Time data</li><li>Author and copyright data</li></ul></section>
+        <section><h2>対応する入力</h2><ul><li>Selected photos with readable metadata</li></ul></section>
+        <section><h2>出力</h2><ul><li>Cleaned image copies with the selected metadata categories removed</li></ul></section>
       </div>
-      <section class="feature-workflow"><h2>Workflow</h2><ol><li>Select the photos to inspect.</li><li>Review detected location, device, time, and author risks.</li><li>Enable the metadata categories that should be removed.</li><li>Keep an original copy when the metadata may be needed later.</li><li>Run cleanup and review the exported copies.</li></ol></section>
-      <section class="feature-limitations"><h2>Limitations</h2><ul><li>Metadata cleanup cannot be undone on the generated copy.</li><li>A field can only be removed when it is present and readable in the source file.</li></ul></section>
-      <section class="feature-faq"><h2>Common questions</h2><details><summary>Can it remove GPS coordinates?</summary><p>Yes. The location cleanup category covers GPS coordinates and related city, street, and geofence tags when present.</p></details><details><summary>Does cleanup change the original file?</summary><p>The workflow produces cleaned output. Keep the original until you have confirmed that no metadata needs to be retained.</p></details></section>
-      <section class="feature-evidence"><h2>Project evidence</h2><ul class="evidence-list"><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt</code></li><li><code>feature/feature_app/src/main/res/values/batch_privacy_strings.xml</code></li></ul></section>
-      <a class="primary-action" href="../../../blog/ja-JP/写真のプライバシー整理/">Read the related guide</a>
+      <section class="feature-workflow"><h2>ワークフロー</h2><ol><li>Select the photos to inspect.</li><li>Review detected location, device, time, and author risks.</li><li>Enable the metadata categories that should be removed.</li><li>Keep an original copy when the metadata may be needed later.</li><li>Run cleanup and review the exported copies.</li></ol></section>
+      <section class="feature-limitations"><h2>制限事項</h2><ul><li>Metadata cleanup cannot be undone on the generated copy.</li><li>A field can only be removed when it is present and readable in the source file.</li></ul></section>
+      <section class="feature-faq"><h2>よくある質問</h2><details><summary>Can it remove GPS coordinates?</summary><p>Yes. The location cleanup category covers GPS coordinates and related city, street, and geofence tags when present.</p></details><details><summary>Does cleanup change the original file?</summary><p>The workflow produces cleaned output. Keep the original until you have confirmed that no metadata needs to be retained.</p></details></section>
+      <section class="feature-evidence"><h2>プロジェクトの根拠</h2><ul class="evidence-list"><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt</code></li><li><code>feature/feature_app/src/main/res/values/batch_privacy_strings.xml</code></li></ul></section>
+      <a class="primary-action" href="../../../blog/ja-JP/写真のプライバシー整理/">関連ガイドを読む</a>
     </article>
   </main>
   <footer>

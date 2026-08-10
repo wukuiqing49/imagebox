@@ -258,39 +258,67 @@ def localized_organization(organization: dict, locale: str) -> dict:
 
 
 def organization_labels(locale: str) -> dict[str, str]:
-    if locale.split("-")[0].lower() == "zh":
-        return {
-            "pageTitle": "公司信息",
-            "metaDescription": "公司主体、联系渠道和公开信息。",
-            "kicker": "公司信息",
-            "heading": "关于公司",
-            "details": "公开信息",
-            "legalName": "公司全称",
-            "developerName": "开发者名称",
-            "website": "官方网站",
-            "email": "联系邮箱",
-            "location": "注册地址",
-            "contact": "联系我们",
-            "contactCopy": "如需产品支持、隐私协助或商务联系，请通过公开邮箱与我们联系。",
-            "contactCta": "发送邮件",
-            "operator": "运营主体",
-        }
-    return {
-        "pageTitle": "Company information",
-        "metaDescription": "Company identity, contact channels, and public information.",
-        "kicker": "Company information",
-        "heading": "About the company",
-        "details": "Public information",
-        "legalName": "Legal name",
-        "developerName": "Developer name",
-        "website": "Official website",
-        "email": "Contact email",
-        "location": "Registered address",
-        "contact": "Contact",
-        "contactCopy": "For product support, privacy assistance, or business inquiries, contact us through the public email address.",
-        "contactCta": "Send email",
-        "operator": "Operator",
+    labels = {
+        "en": {
+            "pageTitle": "Company information",
+            "metaDescription": "Company identity, contact channels, and public information.",
+            "kicker": "Company information",
+            "heading": "About the company",
+            "details": "Public information",
+            "legalName": "Legal name",
+            "developerName": "Developer name",
+            "website": "Official website",
+            "email": "Contact email",
+            "location": "Registered address",
+            "contact": "Contact",
+            "contactCopy": "For product support, privacy assistance, or business inquiries, contact us through the public email address.",
+            "contactCta": "Send email",
+            "operator": "Operator",
+        },
+        "zh": {
+            "pageTitle": "公司信息", "metaDescription": "公司主体、联系渠道和公开信息。", "kicker": "公司信息",
+            "heading": "关于公司", "details": "公开信息", "legalName": "公司全称", "developerName": "开发者名称",
+            "website": "官方网站", "email": "联系邮箱", "location": "注册地址", "contact": "联系我们",
+            "contactCopy": "如需产品支持、隐私协助或商务联系，请通过公开邮箱与我们联系。", "contactCta": "发送邮件", "operator": "运营主体",
+        },
+        "ja": {
+            "pageTitle": "会社情報", "metaDescription": "会社の概要、連絡先、公開情報。", "kicker": "会社情報",
+            "heading": "会社について", "details": "公開情報", "legalName": "正式名称", "developerName": "開発者名",
+            "website": "公式サイト", "email": "連絡先メールアドレス", "location": "登録住所", "contact": "お問い合わせ",
+            "contactCopy": "製品サポート、プライバシー、ビジネスに関するお問い合わせは公開メールアドレスからご連絡ください。", "contactCta": "メールを送る", "operator": "運営主体",
+        },
+        "ko": {
+            "pageTitle": "회사 정보", "metaDescription": "회사 정보, 연락 채널 및 공개 정보입니다.", "kicker": "회사 정보",
+            "heading": "회사 소개", "details": "공개 정보", "legalName": "법인명", "developerName": "개발자 이름",
+            "website": "공식 웹사이트", "email": "연락처 이메일", "location": "등록 주소", "contact": "문의하기",
+            "contactCopy": "제품 지원, 개인정보 보호 또는 사업 문의는 공개 이메일로 연락해 주세요.", "contactCta": "이메일 보내기", "operator": "운영 주체",
+        },
+        "es": {
+            "pageTitle": "Información de la empresa", "metaDescription": "Identidad, canales de contacto e información pública de la empresa.", "kicker": "Información de la empresa",
+            "heading": "Sobre la empresa", "details": "Información pública", "legalName": "Razón social", "developerName": "Nombre del desarrollador",
+            "website": "Sitio web oficial", "email": "Correo de contacto", "location": "Domicilio registrado", "contact": "Contacto",
+            "contactCopy": "Para soporte del producto, ayuda sobre privacidad o consultas comerciales, escríbenos al correo público.", "contactCta": "Enviar correo", "operator": "Entidad operadora",
+        },
+        "fr": {
+            "pageTitle": "Informations sur l'entreprise", "metaDescription": "Identité, contacts et informations publiques de l'entreprise.", "kicker": "Informations sur l'entreprise",
+            "heading": "À propos de l'entreprise", "details": "Informations publiques", "legalName": "Dénomination légale", "developerName": "Nom du développeur",
+            "website": "Site officiel", "email": "E-mail de contact", "location": "Adresse enregistrée", "contact": "Contact",
+            "contactCopy": "Pour l'assistance produit, la confidentialité ou les demandes commerciales, contactez-nous à l'adresse publique.", "contactCta": "Envoyer un e-mail", "operator": "Entité exploitante",
+        },
+        "de": {
+            "pageTitle": "Unternehmensinformationen", "metaDescription": "Identität, Kontaktwege und öffentliche Informationen des Unternehmens.", "kicker": "Unternehmensinformationen",
+            "heading": "Über das Unternehmen", "details": "Öffentliche Informationen", "legalName": "Rechtlicher Name", "developerName": "Name des Entwicklers",
+            "website": "Offizielle Website", "email": "Kontakt-E-Mail", "location": "Registrierte Adresse", "contact": "Kontakt",
+            "contactCopy": "Bei Fragen zu Produkt, Datenschutz oder Geschäftlichem erreichen Sie uns über die öffentliche E-Mail-Adresse.", "contactCta": "E-Mail senden", "operator": "Betreibergesellschaft",
+        },
+        "pt": {
+            "pageTitle": "Informações da empresa", "metaDescription": "Identidade, canais de contato e informações públicas da empresa.", "kicker": "Informações da empresa",
+            "heading": "Sobre a empresa", "details": "Informações públicas", "legalName": "Nome legal", "developerName": "Nome do desenvolvedor",
+            "website": "Site oficial", "email": "E-mail de contato", "location": "Endereço registrado", "contact": "Contato",
+            "contactCopy": "Para suporte do produto, privacidade ou assuntos comerciais, entre em contato pelo e-mail público.", "contactCta": "Enviar e-mail", "operator": "Entidade operadora",
+        },
     }
+    return labels.get(locale.split("-")[0].lower(), labels["en"])
 
 
 def organization_entity(organization: dict) -> dict:
@@ -759,6 +787,30 @@ OVERVIEW_LABELS = {
         "heading": "用一套流程完成 {app} 的工作",
         "intro": "从输入、处理到检查和导出，都集中在清晰的工作流中。",
     },
+    "ja": {
+        "heading": "{app} の作業を一つの流れで整理",
+        "intro": "入力から確認、書き出しまでを一つの集中したワークフローで進めます。",
+    },
+    "ko": {
+        "heading": "{app} 작업을 하나의 흐름으로 정리",
+        "intro": "입력부터 검토와 내보내기까지 한곳의 작업 흐름에서 처리합니다.",
+    },
+    "es": {
+        "heading": "Un flujo más claro para {app}",
+        "intro": "Pasa de la entrada a la revisión y la exportación en un flujo centrado.",
+    },
+    "fr": {
+        "heading": "Un flux plus clair pour {app}",
+        "intro": "Passez de l'importation à la vérification et à l'exportation dans un flux unique.",
+    },
+    "de": {
+        "heading": "Ein klarer Workflow für {app}",
+        "intro": "Von der Auswahl über die Prüfung bis zum Export in einem fokussierten Ablauf.",
+    },
+    "pt": {
+        "heading": "Um fluxo mais claro para {app}",
+        "intro": "Passe da entrada à revisão e à exportação em um fluxo de trabalho concentrado.",
+    },
 }
 
 
@@ -920,7 +972,11 @@ def locale_controls(
 def render_feature_items(content: dict, features: list[dict], locale: str, source: str) -> str:
     translated = nested(content, "home.features", {})
     ready_ids = {str(feature["id"]) for feature in content_ready_features(features)}
-    link_label = "查看功能详情" if locale.split("-")[0].lower() == "zh" else "Explore this feature"
+    link_labels = {
+        "en": "Explore this feature", "zh": "查看功能详情", "ja": "機能の詳細を見る", "ko": "기능 자세히 보기",
+        "es": "Explorar esta función", "fr": "Découvrir cette fonction", "de": "Funktion ansehen", "pt": "Ver este recurso",
+    }
+    link_label = link_labels.get(locale.split("-")[0].lower(), link_labels["en"])
     cards = []
     for feature in features:
         feature_id = str(feature["id"])
@@ -1022,35 +1078,17 @@ def feature_page_path(locale: str, source: str, slug: str) -> str:
 
 
 def feature_labels(locale: str) -> dict[str, str]:
-    if locale.split("-")[0].lower() == "zh":
-        return {
-            "kicker": "已验证功能",
-            "problem": "解决什么问题",
-            "capabilities": "可以完成什么",
-            "inputs": "支持的输入",
-            "outputs": "生成的结果",
-            "options": "可配置选项",
-            "steps": "操作流程",
-            "limitations": "使用限制",
-            "faq": "常见问题",
-            "evidence": "项目证据",
-            "blog": "阅读相关指南",
-            "breadcrumb": "面包屑导航",
-        }
-    return {
-        "kicker": "Verified feature",
-        "problem": "The problem it solves",
-        "capabilities": "What you can do",
-        "inputs": "Supported inputs",
-        "outputs": "Outputs",
-        "options": "Available options",
-        "steps": "Workflow",
-        "limitations": "Limitations",
-        "faq": "Common questions",
-        "evidence": "Project evidence",
-        "blog": "Read the related guide",
-        "breadcrumb": "Breadcrumb",
+    labels = {
+        "en": {"kicker": "Verified feature", "problem": "The problem it solves", "capabilities": "What you can do", "inputs": "Supported inputs", "outputs": "Outputs", "options": "Available options", "steps": "Workflow", "limitations": "Limitations", "faq": "Common questions", "evidence": "Project evidence", "blog": "Read the related guide", "breadcrumb": "Breadcrumb"},
+        "zh": {"kicker": "已验证功能", "problem": "解决什么问题", "capabilities": "可以完成什么", "inputs": "支持的输入", "outputs": "生成的结果", "options": "可配置选项", "steps": "操作流程", "limitations": "使用限制", "faq": "常见问题", "evidence": "项目证据", "blog": "阅读相关指南", "breadcrumb": "面包屑导航"},
+        "ja": {"kicker": "検証済みの機能", "problem": "解決できる問題", "capabilities": "できること", "inputs": "対応する入力", "outputs": "出力", "options": "設定できる項目", "steps": "ワークフロー", "limitations": "制限事項", "faq": "よくある質問", "evidence": "プロジェクトの根拠", "blog": "関連ガイドを読む", "breadcrumb": "パンくずリスト"},
+        "ko": {"kicker": "검증된 기능", "problem": "해결하는 문제", "capabilities": "할 수 있는 작업", "inputs": "지원 입력", "outputs": "출력 결과", "options": "사용 가능한 옵션", "steps": "작업 흐름", "limitations": "제한 사항", "faq": "자주 묻는 질문", "evidence": "프로젝트 근거", "blog": "관련 가이드 읽기", "breadcrumb": "이동 경로"},
+        "es": {"kicker": "Función verificada", "problem": "El problema que resuelve", "capabilities": "Qué puedes hacer", "inputs": "Entradas compatibles", "outputs": "Resultados", "options": "Opciones disponibles", "steps": "Flujo de trabajo", "limitations": "Limitaciones", "faq": "Preguntas frecuentes", "evidence": "Evidencia del proyecto", "blog": "Leer la guía relacionada", "breadcrumb": "Ruta de navegación"},
+        "fr": {"kicker": "Fonction vérifiée", "problem": "Le problème résolu", "capabilities": "Ce que vous pouvez faire", "inputs": "Entrées prises en charge", "outputs": "Résultats", "options": "Options disponibles", "steps": "Flux de travail", "limitations": "Limites", "faq": "Questions fréquentes", "evidence": "Éléments du projet", "blog": "Lire le guide associé", "breadcrumb": "Fil d’Ariane"},
+        "de": {"kicker": "Verifizierte Funktion", "problem": "Das gelöste Problem", "capabilities": "Was Sie tun können", "inputs": "Unterstützte Eingaben", "outputs": "Ausgaben", "options": "Verfügbare Optionen", "steps": "Workflow", "limitations": "Einschränkungen", "faq": "Häufige Fragen", "evidence": "Projektnachweise", "blog": "Passenden Leitfaden lesen", "breadcrumb": "Brotkrümelnavigation"},
+        "pt": {"kicker": "Recurso verificado", "problem": "O problema que ele resolve", "capabilities": "O que você pode fazer", "inputs": "Entradas compatíveis", "outputs": "Resultados", "options": "Opções disponíveis", "steps": "Fluxo de trabalho", "limitations": "Limitações", "faq": "Perguntas frequentes", "evidence": "Evidências do projeto", "blog": "Ler o guia relacionado", "breadcrumb": "Trilha de navegação"},
     }
+    return labels.get(locale.split("-")[0].lower(), labels["en"])
 
 
 def blog_page_path(locale: str, source: str, slug: str = "") -> str:
@@ -1068,36 +1106,7 @@ def relative_href(current_page: str, target_page: str) -> str:
 
 
 def blog_labels(locale: str, app_name: str) -> dict[str, str]:
-    if locale.split("-")[0].lower() == "zh":
-        return {
-            "heading": f"{app_name} 功能指南",
-            "intro": "基于当前应用真实功能整理的操作方法、使用场景与注意事项。",
-            "topicNav": "功能主题",
-            "latest": "功能文章",
-            "latestIntro": "从具体任务出发，了解每项工具如何融入完整处理流程。",
-            "read": "阅读文章",
-            "guide": "功能指南",
-            "tutorial": "操作教程",
-            "contents": "本文目录",
-            "related": "相关功能",
-            "viewAll": "查看全部文章",
-            "breadcrumb": "面包屑导航",
-            "published": "发布于",
-            "author": "发布机构",
-            "overview": "教程概览",
-            "difficulty": "难度",
-            "easy": "入门",
-            "steps": "步骤",
-            "requirements": "准备事项",
-            "android": "Android 设备与待处理文件",
-            "prerequisites": "开始之前",
-            "result": "检查结果",
-            "limitations": "注意事项",
-            "what": "这项功能解决什么问题",
-            "workflow": "如何融入处理流程",
-            "review": "导出前需要检查什么",
-        }
-    return {
+    labels = {
         "heading": f"{app_name} feature guides",
         "intro": "Practical workflows, use cases, and limitations based on capabilities verified in the current app.",
         "topicNav": "Feature topics",
@@ -1125,6 +1134,17 @@ def blog_labels(locale: str, app_name: str) -> dict[str, str]:
         "workflow": "Where it fits in the workflow",
         "review": "What to check before export",
     }
+    translations = {
+        "zh": {"heading": f"{app_name} 功能指南", "intro": "基于当前应用真实功能整理的操作方法、使用场景与注意事项。", "topicNav": "功能主题", "latest": "功能文章", "latestIntro": "从具体任务出发，了解每项工具如何融入完整处理流程。", "read": "阅读文章", "guide": "功能指南", "tutorial": "操作教程", "contents": "本文目录", "related": "相关功能", "viewAll": "查看全部文章", "breadcrumb": "面包屑导航", "published": "发布于", "author": "发布机构", "overview": "教程概览", "difficulty": "难度", "easy": "入门", "steps": "步骤", "requirements": "准备事项", "android": "Android 设备与待处理文件", "prerequisites": "开始之前", "result": "检查结果", "limitations": "注意事项", "what": "这项功能解决什么问题", "workflow": "如何融入处理流程", "review": "导出前需要检查什么"},
+        "ja": {"heading": f"{app_name} 機能ガイド", "intro": "現在のアプリで確認できる機能に基づく実用的な手順、用途、注意点を紹介します。", "topicNav": "機能トピック", "latest": "機能記事", "latestIntro": "具体的な作業から始めて、各ツールが処理の流れにどう組み込まれるかを確認できます。", "read": "記事を読む", "guide": "機能ガイド", "tutorial": "操作チュートリアル", "contents": "この記事の内容", "related": "関連機能", "viewAll": "すべての記事を見る", "breadcrumb": "パンくずリスト", "published": "公開日", "author": "公開者", "overview": "チュートリアル概要", "difficulty": "難易度", "easy": "入門", "steps": "手順", "requirements": "準備", "android": "Android 端末と処理するファイル", "prerequisites": "始める前に", "result": "結果を確認", "limitations": "注意点", "what": "この機能で解決できること", "workflow": "ワークフローへの組み込み方", "review": "書き出し前の確認事項"},
+        "ko": {"heading": f"{app_name} 기능 가이드", "intro": "현재 앱에서 확인된 기능을 바탕으로 실제 작업 방법, 사용 사례와 주의점을 안내합니다.", "topicNav": "기능 주제", "latest": "기능 문서", "latestIntro": "구체적인 작업에서 시작해 각 도구를 전체 처리 흐름에 연결하는 방법을 확인하세요.", "read": "문서 읽기", "guide": "기능 가이드", "tutorial": "사용 안내", "contents": "이 문서의 내용", "related": "관련 기능", "viewAll": "모든 문서 보기", "breadcrumb": "이동 경로", "published": "게시일", "author": "게시 기관", "overview": "사용 안내 개요", "difficulty": "난이도", "easy": "입문", "steps": "단계", "requirements": "준비 사항", "android": "Android 기기와 처리할 파일", "prerequisites": "시작하기 전에", "result": "결과 확인", "limitations": "주의할 점", "what": "이 기능으로 해결하는 문제", "workflow": "작업 흐름에 활용하는 방법", "review": "내보내기 전 확인할 점"},
+        "es": {"heading": f"Guías de funciones de {app_name}", "intro": "Métodos prácticos, casos de uso y limitaciones basados en las funciones verificadas de la aplicación.", "topicNav": "Temas de funciones", "latest": "Artículos sobre funciones", "latestIntro": "Empieza con una tarea y descubre cómo encaja cada herramienta en un flujo completo.", "read": "Leer artículo", "guide": "Guía de funciones", "tutorial": "Tutorial", "contents": "En esta página", "related": "Funciones relacionadas", "viewAll": "Ver todos los artículos", "breadcrumb": "Ruta de navegación", "published": "Publicado", "author": "Entidad publicadora", "overview": "Resumen del tutorial", "difficulty": "Dificultad", "easy": "Principiante", "steps": "Pasos", "requirements": "Requisitos", "android": "Dispositivo Android y archivos que procesar", "prerequisites": "Antes de empezar", "result": "Revisa el resultado", "limitations": "Aspectos importantes", "what": "Qué puedes hacer con esta función", "workflow": "Cómo encaja en el flujo", "review": "Qué revisar antes de exportar"},
+        "fr": {"heading": f"Guides des fonctions de {app_name}", "intro": "Méthodes pratiques, cas d’usage et limites fondés sur les fonctions vérifiées de l’application.", "topicNav": "Thèmes des fonctions", "latest": "Articles sur les fonctions", "latestIntro": "Commencez par une tâche et voyez comment chaque outil s’intègre à un flux complet.", "read": "Lire l’article", "guide": "Guide de fonction", "tutorial": "Tutoriel", "contents": "Sur cette page", "related": "Fonctions associées", "viewAll": "Voir tous les articles", "breadcrumb": "Fil d’Ariane", "published": "Publié le", "author": "Organisme éditeur", "overview": "Aperçu du tutoriel", "difficulty": "Difficulté", "easy": "Débutant", "steps": "Étapes", "requirements": "Prérequis", "android": "Appareil Android et fichiers à traiter", "prerequisites": "Avant de commencer", "result": "Vérifier le résultat", "limitations": "Points à retenir", "what": "Ce que cette fonction vous permet de faire", "workflow": "Sa place dans le flux", "review": "À vérifier avant l’export"},
+        "de": {"heading": f"{app_name}-Funktionsleitfäden", "intro": "Praktische Abläufe, Anwendungsfälle und Einschränkungen auf Grundlage der verifizierten App-Funktionen.", "topicNav": "Funktionsthemen", "latest": "Funktionsartikel", "latestIntro": "Beginnen Sie mit einer Aufgabe und sehen Sie, wie jedes Werkzeug in einen vollständigen Ablauf passt.", "read": "Artikel lesen", "guide": "Funktionsleitfaden", "tutorial": "Anleitung", "contents": "Auf dieser Seite", "related": "Verwandte Funktionen", "viewAll": "Alle Artikel ansehen", "breadcrumb": "Brotkrümelnavigation", "published": "Veröffentlicht", "author": "Herausgeber", "overview": "Anleitungsübersicht", "difficulty": "Schwierigkeit", "easy": "Anfänger", "steps": "Schritte", "requirements": "Voraussetzungen", "android": "Android-Gerät und zu verarbeitende Dateien", "prerequisites": "Bevor Sie beginnen", "result": "Ergebnis prüfen", "limitations": "Wichtige Hinweise", "what": "Was diese Funktion ermöglicht", "workflow": "Einordnung in den Workflow", "review": "Vor dem Export prüfen"},
+        "pt": {"heading": f"Guias de recursos do {app_name}", "intro": "Fluxos práticos, casos de uso e limitações baseados nos recursos verificados do aplicativo.", "topicNav": "Tópicos de recursos", "latest": "Artigos sobre recursos", "latestIntro": "Comece por uma tarefa e veja como cada ferramenta se encaixa em um fluxo completo.", "read": "Ler artigo", "guide": "Guia do recurso", "tutorial": "Tutorial", "contents": "Nesta página", "related": "Recursos relacionados", "viewAll": "Ver todos os artigos", "breadcrumb": "Trilha de navegação", "published": "Publicado", "author": "Organização publicadora", "overview": "Visão geral do tutorial", "difficulty": "Dificuldade", "easy": "Iniciante", "steps": "Etapas", "requirements": "Requisitos", "android": "Dispositivo Android e arquivos a processar", "prerequisites": "Antes de começar", "result": "Confira o resultado", "limitations": "Pontos de atenção", "what": "O que este recurso ajuda você a fazer", "workflow": "Como ele se encaixa no fluxo", "review": "O que conferir antes de exportar"},
+    }
+    labels.update(translations.get(locale.split("-")[0].lower(), {}))
+    return labels
 
 
 def blog_article_text(
@@ -1145,29 +1165,52 @@ def blog_article_text(
     inputs = sentences("supportedInputs")
     outputs = sentences("supportedOutputs")
     limitations = sentences("limitations")
-    if locale.split("-")[0].lower() == "zh":
-        return {
-            "standardTitle": f"{feature_name}：在 {app_name} 中能做什么",
-            "tutorialTitle": f"如何在 {app_name} 中使用{feature_name}",
-            "summary": f"{description} 了解它解决的问题、具体选项、真实操作步骤和已知限制。",
-            "opening": problem,
-            "what": capabilities,
-            "workflow": steps,
-            "review": options,
-            "prerequisites": f"在已安装 {app_name} 的 Android 设备上准备以下输入：{inputs}",
-            "result": f"该流程生成：{outputs}",
-            "limitations": limitations,
-        }
+    wrappers = {
+        "en": {
+            "standardTitle": f"{{feature}}: what it does in {app_name}", "tutorialTitle": f"How to use {{feature}} in {app_name}",
+            "summary": f"{{description}} Learn the exact problem, options, verified steps, and known limitations.",
+            "prerequisites": f"On an Android device with {app_name} installed, prepare: {{inputs}}", "result": "The workflow produces: {outputs}",
+        },
+        "zh": {
+            "standardTitle": f"{{feature}}：在 {app_name} 中能做什么", "tutorialTitle": f"如何在 {app_name} 中使用{{feature}}",
+            "summary": f"{{description}} 了解它解决的问题、具体选项、真实操作步骤和已知限制。", "prerequisites": f"在已安装 {app_name} 的 Android 设备上准备以下输入：{{inputs}}", "result": "该流程生成：{outputs}",
+        },
+        "ja": {
+            "standardTitle": f"{{feature}}：{app_name} でできること", "tutorialTitle": f"{app_name} で{{feature}}を使う方法",
+            "summary": f"{{description}} 解決する問題、設定項目、確認済みの手順、既知の制限を紹介します。", "prerequisites": f"{app_name} をインストールした Android 端末で、次の入力を準備します：{{inputs}}", "result": "このワークフローの出力：{outputs}",
+        },
+        "ko": {
+            "standardTitle": f"{{feature}}: {app_name}에서 할 수 있는 작업", "tutorialTitle": f"{app_name}에서 {{feature}} 사용하는 방법",
+            "summary": f"{{description}} 해결하는 문제, 옵션, 검증된 단계와 알려진 제한 사항을 확인하세요.", "prerequisites": f"{app_name}이 설치된 Android 기기에서 다음 입력을 준비하세요: {{inputs}}", "result": "이 작업 흐름의 결과: {outputs}",
+        },
+        "es": {
+            "standardTitle": f"{{feature}}: qué hace en {app_name}", "tutorialTitle": f"Cómo usar {{feature}} en {app_name}",
+            "summary": f"{{description}} Conoce el problema, las opciones, los pasos verificados y las limitaciones conocidas.", "prerequisites": f"En un dispositivo Android con {app_name} instalado, prepara: {{inputs}}", "result": "El flujo produce: {outputs}",
+        },
+        "fr": {
+            "standardTitle": f"{{feature}} : son rôle dans {app_name}", "tutorialTitle": f"Comment utiliser {{feature}} dans {app_name}",
+            "summary": f"{{description}} Découvrez le problème, les options, les étapes vérifiées et les limites connues.", "prerequisites": f"Sur un appareil Android où {app_name} est installé, préparez : {{inputs}}", "result": "Le flux produit : {outputs}",
+        },
+        "de": {
+            "standardTitle": f"{{feature}}: Funktion in {app_name}", "tutorialTitle": f"{{feature}} in {app_name} verwenden",
+            "summary": f"{{description}} Erfahren Sie mehr über Problem, Optionen, geprüfte Schritte und bekannte Einschränkungen.", "prerequisites": f"Bereiten Sie auf einem Android-Gerät mit installiertem {app_name} Folgendes vor: {{inputs}}", "result": "Der Workflow erzeugt: {outputs}",
+        },
+        "pt": {
+            "standardTitle": f"{{feature}}: o que faz no {app_name}", "tutorialTitle": f"Como usar {{feature}} no {app_name}",
+            "summary": f"{{description}} Entenda o problema, as opções, as etapas verificadas e as limitações conhecidas.", "prerequisites": f"Em um dispositivo Android com o {app_name} instalado, prepare: {{inputs}}", "result": "O fluxo produz: {outputs}",
+        },
+    }
+    text = wrappers.get(locale.split("-")[0].lower(), wrappers["en"])
     return {
-        "standardTitle": f"{feature_name}: what it does in {app_name}",
-        "tutorialTitle": f"How to use {feature_name} in {app_name}",
-        "summary": f"{description} Learn the exact problem, options, verified steps, and known limitations.",
+        "standardTitle": text["standardTitle"].format(feature=feature_name),
+        "tutorialTitle": text["tutorialTitle"].format(feature=feature_name),
+        "summary": text["summary"].format(description=description),
         "opening": problem,
         "what": capabilities,
         "workflow": steps,
         "review": options,
-        "prerequisites": f"On an Android device with {app_name} installed, prepare: {inputs}",
-        "result": f"The workflow produces: {outputs}",
+        "prerequisites": text["prerequisites"].format(inputs=inputs),
+        "result": text["result"].format(outputs=outputs),
         "limitations": limitations,
     }
 

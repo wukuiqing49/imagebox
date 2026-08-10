@@ -57,7 +57,7 @@ h2 { font-size: 2.5rem; }
 .hero-video figcaption { text-align: left; }
 .hero-video figcaption a { display: inline-block; margin-top: 0.35rem; font-weight: 700; }
 .overview-band { padding: clamp(3rem, 7vw, 6rem) clamp(1rem, 4vw, 2.5rem); }
-.overview-band > * { max-width: var(--max); margin-inline: auto; }
+.overview-band > * { width: min(100%, var(--max)); max-width: var(--max); min-width: 0; margin-inline: auto; }
 .overview-points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin-top: 2rem; }
 .overview-point { min-width: 0; padding-top: 1rem; border-top: 2px solid var(--accent); }
 .overview-point h3 { margin: 0; font-size: 1.2rem; }

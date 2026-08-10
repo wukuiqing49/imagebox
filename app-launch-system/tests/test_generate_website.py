@@ -334,6 +334,23 @@ class GenerateWebsiteTests(unittest.TestCase):
         self.assertTrue((self.output / "blog" / "ja-JP" / "index.html").is_file())
         self.assertTrue((self.output / "ja-JP" / "features" / "ビジュアルノート" / "index.html").is_file())
 
+    def test_non_english_structural_labels_do_not_fall_back_to_english(self) -> None:
+        app_info = self.write_app_info(["ja-JP"])
+        (self.locales / "ja-JP.yaml").write_text(
+            yaml.safe_dump(self.target_content(), allow_unicode=True, sort_keys=False), encoding="utf-8"
+        )
+        generate(app_info, self.output, self.locales)
+        home = (self.output / "ja-JP" / "index.html").read_text(encoding="utf-8")
+        feature = next((self.output / "ja-JP" / "features").glob("*/index.html")).read_text(encoding="utf-8")
+        blog = (self.output / "blog" / "ja-JP" / "index.html").read_text(encoding="utf-8")
+        for page in (home, feature, blog):
+            self.assertNotIn("Explore this feature", page)
+            self.assertNotIn("Verified feature", page)
+            self.assertNotIn("Feature topics", page)
+        self.assertIn("機能の詳細を見る", home)
+        self.assertIn("検証済みの機能", feature)
+        self.assertIn("機能トピック", blog)
+
     def test_website_targets_can_extend_app_locales_with_explicit_inheritance(self) -> None:
         data = self.app_data()
         data["languages"]["targets"] = []

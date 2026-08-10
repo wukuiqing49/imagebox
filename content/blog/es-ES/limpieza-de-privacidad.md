@@ -2,9 +2,10 @@
 contentId: privacy-cleanup
 locale: es-ES
 status: machine-draft
-title: How to use Limpieza de privacidad in Batch Photo
+title: Cómo usar Limpieza de privacidad en Batch Photo
 description: Revisa y elimina ubicación, dispositivo, fecha, autor y metadatos EXIF
-  antes de exportar. Learn the exact problem, options, verified steps, and known limitations.
+  antes de exportar. Conoce el problema, las opciones, los pasos verificados y las
+  limitaciones conocidas.
 slug: limpieza-de-privacidad
 intent: feature education
 audience: app users
@@ -12,25 +13,25 @@ canonical: ''
 evidence:
 - feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt
 - feature/feature_app/src/main/res/values/batch_privacy_strings.xml
-primaryKeyword: How to use Limpieza de privacidad in Batch Photo
+primaryKeyword: Cómo usar Limpieza de privacidad en Batch Photo
 relatedPages:
 - /
 - /support.html
 template: tutorial
 ---
 
-# How to use Limpieza de privacidad in Batch Photo
+# Cómo usar Limpieza de privacidad en Batch Photo
 
 Shared photos can contain location, device, time, author, and copyright metadata that the sender did not intend to disclose.
 
-## What this feature helps you do
+## Qué puedes hacer con esta función
 
 - Inspect selected photos for metadata privacy risks.
 - Remove GPS coordinates, city, street, and geofence tags.
 - Remove camera model, aperture, shutter, focal length, and detailed EXIF parameters.
 - Remove capture time, modified time, author, photographer, copyright, and IPTC copyright data.
 
-## Where it fits in the workflow
+## Cómo encaja en el flujo
 
 - Select the photos to inspect.
 - Review detected location, device, time, and author risks.
@@ -38,14 +39,14 @@ Shared photos can contain location, device, time, author, and copyright metadata
 - Keep an original copy when the metadata may be needed later.
 - Run cleanup and review the exported copies.
 
-## What to check before export
+## Qué revisar antes de exportar
 
 - Location data
 - Device data
 - Time data
 - Author and copyright data
 
-## What to keep in mind
+## Aspectos importantes
 
 - Metadata cleanup cannot be undone on the generated copy.
 - A field can only be removed when it is present and readable in the source file.

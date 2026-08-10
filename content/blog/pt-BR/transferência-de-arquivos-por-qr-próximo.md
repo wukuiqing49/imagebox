@@ -2,9 +2,9 @@
 contentId: qr-transfer
 locale: pt-BR
 status: machine-draft
-title: How to use Transferência de arquivos por QR próximo in Batch Photo
+title: Como usar Transferência de arquivos por QR próximo no Batch Photo
 description: Conecte dois telefones Android próximos com um QR temporário e transfira
-  arquivos. Learn the exact problem, options, verified steps, and known limitations.
+  arquivos. Entenda o problema, as opções, as etapas verificadas e as limitações conhecidas.
 slug: transferência-de-arquivos-por-qr-próximo
 intent: feature education
 audience: app users
@@ -13,25 +13,25 @@ evidence:
 - feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt
 - feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt
 - feature/feature_app/src/main/res/values/feature_page_strings.xml
-primaryKeyword: How to use Transferência de arquivos por QR próximo in Batch Photo
+primaryKeyword: Como usar Transferência de arquivos por QR próximo no Batch Photo
 relatedPages:
 - /
 - /support.html
 template: tutorial
 ---
 
-# How to use Transferência de arquivos por QR próximo in Batch Photo
+# Como usar Transferência de arquivos por QR próximo no Batch Photo
 
 Moving files between nearby phones should not require first uploading them to a developer-operated server.
 
-## What this feature helps you do
+## O que este recurso ajuda você a fazer
 
 - Create a short-lived QR pairing code on the receiving phone.
 - Select images or files to send from the other phone.
 - Connect nearby devices through Bluetooth and Wi-Fi.
 - Verify the one-time session and file integrity before saving.
 
-## Where it fits in the workflow
+## Como ele se encaixa no fluxo
 
 - Create a receive code on the destination phone.
 - Select files on the sending phone and scan the code.
@@ -39,13 +39,13 @@ Moving files between nearby phones should not require first uploading them to a 
 - Keep the phones nearby while transfer and integrity verification complete.
 - Open the selected destination and review the received files.
 
-## What to check before export
+## O que conferir antes de exportar
 
 - Image or file selection
 - Custom receive folder
 - Manual matching-digit confirmation when required
 
-## What to keep in mind
+## Pontos de atenção
 
 - The feature requires compatible Google Play services and nearby-device permissions.
 - Bluetooth and Wi-Fi must be available, and the QR code expires after 60 seconds.
