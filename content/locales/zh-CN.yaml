@@ -28,6 +28,7 @@ common:
 home:
   pageTitle: "Batch Photo - Android 批量图片处理工作台"
   metaDescription: "在 Android 上完成批量压缩、尺寸调整、格式转换、隐私清理、证件照、人像背景和二维码处理。"
+  seoPrimaryQuery: "Android 批量处理图片"
   category: "Android 图片工具"
   tagline: "把重复的图片操作，变成设备上的批处理工作流。"
   shortDescription: "选择图片、配置任务、检查结果并导出，不再逐张重复操作。"

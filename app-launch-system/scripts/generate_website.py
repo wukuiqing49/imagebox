@@ -1780,8 +1780,10 @@ def write_launch_artifacts(
             )
         short_candidates = [
             str(nested(app, "description.short", "")) if locale == source else "",
-            str(nested(content, "home.metaDescription", "")),
+            str(nested(content, "home.tagline", "")),
             str(nested(content, "home.shortDescription", "")),
+            str(nested(content, "home.metaDescription", "")),
+            str(nested(content, "home.category", "")),
             app_name,
         ]
         short_description = next(
@@ -1800,6 +1802,21 @@ def write_launch_artifacts(
             "appName": app_name,
             "shortDescription": short_description,
             "fullDescription": full_description,
+            "termMap": {
+                "status": "qualitative-draft",
+                "primary": seo_primary_query(locale, app, content),
+                "featureTerms": [
+                    str(item.get("name") or "")
+                    for item in localized_features.values()
+                    if isinstance(item, dict) and str(item.get("name") or "").strip()
+                ],
+            },
+            "evidence": sorted({
+                str(path)
+                for feature in ready
+                for path in (feature.get("evidence") or [])
+                if str(path).strip()
+            }),
             "characterCounts": {
                 "appName": len(app_name),
                 "shortDescription": len(short_description),
@@ -1845,8 +1862,14 @@ def write_launch_artifacts(
         home_path = "/" if locale == source else f"/{locale}/"
         locale_metadata[home_path] = {
             "title": str(nested(content, "home.pageTitle", "")),
-            "description": short_description,
+            "description": str(nested(content, "home.metaDescription", "")),
             "primaryQuery": seo_primary_query(locale, app, content),
+            "canonical": page_url(base_url, locale, source, "index.html") if base_url else "",
+            "robots": "index,follow" if base_url else "noindex,follow",
+            "social": {
+                "title": str(nested(content, "home.pageTitle", "")),
+                "description": str(nested(content, "home.metaDescription", "")),
+            },
         }
         page_map.append({"locale": locale, "path": home_path, "type": "home", "status": "blocked" if not base_url else "ready"})
         keyword_rows.append([locale, home_path, seo_primary_query(locale, app, content), app_name, "product discovery", "draft"])
@@ -1858,12 +1881,23 @@ def write_launch_artifacts(
             feature_path = "/" + feature_page_path(locale, source, slug).removesuffix("index.html")
             blog_slug = slugify(feature_id if locale == source else str(localized["name"]), feature_id)
             article_path = "/" + blog_page_path(locale, source, blog_slug).removesuffix("index.html")
-            queries = [str(item) for item in details.get("searchIntents") or feature.get("details", {}).get("searchIntents") or []]
+            inherited_details = bool(str(contents[locale].get("inheritFrom") or "").strip())
+            queries = [] if inherited_details else [
+                str(item) for item in details.get("searchIntents") or []
+            ]
+            if not queries and locale == source:
+                queries = [str(item) for item in feature.get("details", {}).get("searchIntents") or []]
             primary_query = queries[0] if queries else str(localized["name"])
             locale_metadata[feature_path] = {
                 "title": f'{localized["name"]} - {app_name}',
                 "description": str(localized["description"]),
                 "primaryQuery": primary_query,
+                "canonical": urljoin(base_url, feature_path.removesuffix("index.html")) if base_url else "",
+                "robots": "index,follow" if base_url else "noindex,follow",
+                "social": {
+                    "title": f'{localized["name"]} - {app_name}',
+                    "description": str(localized["description"]),
+                },
             }
             page_map.extend([
                 {"locale": locale, "path": feature_path, "type": "feature", "contentId": feature_id, "status": "blocked" if not base_url else "ready"},
@@ -1898,8 +1932,32 @@ def write_launch_artifacts(
             "schemaVersion": "1.0",
             "status": "planned",
             "experiments": [
-                {"id": "short-description-value", "variable": "shortDescription", "metric": "store listing conversion", "requiresLiveListing": True},
-                {"id": "screenshot-order", "variable": "firstThreeScreenshots", "metric": "store listing conversion", "requiresReleaseScreenshots": True},
+                {
+                    "id": "short-description-value",
+                    "hypothesis": "A benefit-led short description will improve store listing conversion versus the current copy.",
+                    "audience": "New store visitors in the selected market",
+                    "variable": "shortDescription",
+                    "baseline": "Current reviewed listing short description",
+                    "variants": ["Current reviewed copy", "Localized benefit-led copy"],
+                    "metric": "Store listing conversion",
+                    "guardrail": "Uninstall rate and crash-free users must not worsen",
+                    "minimumRuntime": "Until each variant has a comparable store impression sample",
+                    "stopCondition": "Stop when a policy issue, misleading claim, or materially worse guardrail metric appears",
+                    "requiresLiveListing": True,
+                },
+                {
+                    "id": "screenshot-order",
+                    "hypothesis": "Leading with the clearest workflow screens will improve listing conversion.",
+                    "audience": "New store visitors in the selected market",
+                    "variable": "firstThreeScreenshots",
+                    "baseline": "Current reviewed screenshot order",
+                    "variants": ["Current order", "Outcome-first order"],
+                    "metric": "Store listing conversion",
+                    "guardrail": "Screenshot policy compliance and retention must not worsen",
+                    "minimumRuntime": "Until each variant has a comparable store impression sample",
+                    "stopCondition": "Stop when screenshot mismatch, policy risk, or materially worse guardrail metrics appear",
+                    "requiresReleaseScreenshots": True,
+                },
             ],
         }, sort_keys=False), encoding="utf-8"
     )
@@ -2451,9 +2509,12 @@ def render_site(
             sitemap_entries.append(f"  <url><loc>{esc(urljoin(base_url, relative_url))}</loc></url>")
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(sitemap_entries) + "\n</urlset>\n"
     (stage / "sitemap.xml").write_text(sitemap, encoding="utf-8")
-    robots = "User-agent: *\nAllow: /\n"
+    robots = "User-agent: *\n"
     if base_url:
+        robots += "Allow: /\n"
         robots += f"\nSitemap: {urljoin(base_url, 'sitemap.xml')}\n"
+    else:
+        robots += "Disallow: /\n"
     (stage / "robots.txt").write_text(robots, encoding="utf-8")
 
     status = {

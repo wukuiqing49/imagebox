@@ -3,52 +3,117 @@ locale: es-ES
 pages:
   /es-ES/:
     title: Batch Photo - flujos de trabajo fotográficos para Android
-    description: Batch Photo
+    description: Comprime, cambia el tamaño, convierte y limpia metadatos de fotos
+      en Android, además de usar herramientas de retrato, documentos y QR.
     primaryQuery: procesamiento por lotes de fotos en Android
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Batch Photo - flujos de trabajo fotográficos para Android
+      description: Comprime, cambia el tamaño, convierte y limpia metadatos de fotos
+        en Android, además de usar herramientas de retrato, documentos y QR.
   /es-ES/features/flujos-por-lotes/:
     title: Flujos por lotes - Batch Photo
     description: Organiza operaciones para varias fotos y consulta el progreso de
       cada tarea.
-    primaryQuery: batch photo processing Android
+    primaryQuery: Flujos por lotes
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Flujos por lotes - Batch Photo
+      description: Organiza operaciones para varias fotos y consulta el progreso de
+        cada tarea.
   /es-ES/features/comprimir-cambiar-tamaño-y-convertir/:
     title: Comprimir, cambiar tamaño y convertir - Batch Photo
     description: Configura tamaño de archivo, dimensiones, proporciones y salida JPG,
       PNG o WebP.
-    primaryQuery: compress photos on Android
+    primaryQuery: Comprimir, cambiar tamaño y convertir
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Comprimir, cambiar tamaño y convertir - Batch Photo
+      description: Configura tamaño de archivo, dimensiones, proporciones y salida
+        JPG, PNG o WebP.
   /es-ES/features/marcas-de-agua/:
     title: Marcas de agua - Batch Photo
     description: Añade marcas de texto o logotipo, ajusta su posición y revisa el
       resultado.
-    primaryQuery: add watermark to photos Android
+    primaryQuery: Marcas de agua
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Marcas de agua - Batch Photo
+      description: Añade marcas de texto o logotipo, ajusta su posición y revisa el
+        resultado.
   /es-ES/features/limpieza-de-privacidad/:
     title: Limpieza de privacidad - Batch Photo
     description: Revisa y elimina ubicación, dispositivo, fecha, autor y metadatos
       EXIF antes de exportar.
-    primaryQuery: remove EXIF metadata Android
+    primaryQuery: Limpieza de privacidad
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Limpieza de privacidad - Batch Photo
+      description: Revisa y elimina ubicación, dispositivo, fecha, autor y metadatos
+        EXIF antes de exportar.
   /es-ES/features/ocultar-información-sensible/:
     title: Ocultar información sensible - Batch Photo
     description: Detecta y cubre caras, texto, códigos QR y códigos de barras en las
       imágenes.
-    primaryQuery: blur private information in photo
+    primaryQuery: Ocultar información sensible
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Ocultar información sensible - Batch Photo
+      description: Detecta y cubre caras, texto, códigos QR y códigos de barras en
+        las imágenes.
   /es-ES/features/herramientas-para-fotos-de-documento/:
     title: Herramientas para fotos de documento - Batch Photo
     description: Prepara retratos con fondos, dimensiones y diseños de impresión configurables.
-    primaryQuery: ID photo maker Android
+    primaryQuery: Herramientas para fotos de documento
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Herramientas para fotos de documento - Batch Photo
+      description: Prepara retratos con fondos, dimensiones y diseños de impresión
+        configurables.
   /es-ES/features/cambiar-fondos-de-retrato/:
     title: Cambiar fondos de retrato - Batch Photo
     description: Detecta a la persona en el dispositivo y reemplaza el fondo que la
       rodea.
-    primaryQuery: change portrait background Android
+    primaryQuery: Cambiar fondos de retrato
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Cambiar fondos de retrato - Batch Photo
+      description: Detecta a la persona en el dispositivo y reemplaza el fondo que
+        la rodea.
   /es-ES/features/herramientas-qr/:
     title: Herramientas QR - Batch Photo
     description: Crea, escanea, personaliza y exporta códigos QR y diseños de póster.
-    primaryQuery: QR code maker Android
+    primaryQuery: Herramientas QR
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Herramientas QR - Batch Photo
+      description: Crea, escanea, personaliza y exporta códigos QR y diseños de póster.
   /es-ES/features/renombrar-zip-y-pdf-por-lotes/:
     title: Renombrar, ZIP y PDF por lotes - Batch Photo
     description: Renombra archivos, crea archivos ZIP o combina imágenes en un PDF.
-    primaryQuery: batch rename photos Android
+    primaryQuery: Renombrar, ZIP y PDF por lotes
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Renombrar, ZIP y PDF por lotes - Batch Photo
+      description: Renombra archivos, crea archivos ZIP o combina imágenes en un PDF.
   /es-ES/features/transferencia-de-archivos-por-qr-cercano/:
     title: Transferencia de archivos por QR cercano - Batch Photo
     description: Conecta dos teléfonos Android cercanos mediante un código QR temporal
       y transfiere archivos.
-    primaryQuery: transfer photos between Android phones QR
+    primaryQuery: Transferencia de archivos por QR cercano
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Transferencia de archivos por QR cercano - Batch Photo
+      description: Conecta dos teléfonos Android cercanos mediante un código QR temporal
+        y transfiere archivos.

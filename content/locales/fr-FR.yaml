@@ -29,6 +29,7 @@ common:
 home:
   pageTitle: "Batch Photo - flux photo pour Android"
   metaDescription: "Compressez, redimensionnez, convertissez et nettoyez les métadonnées des photos sur Android, avec des outils de portrait, d'identité et de QR."
+  seoPrimaryQuery: "traitement photo par lots Android"
   category: "Outils photo Android"
   tagline: "Des flux photo par lots traités sur votre appareil."
   shortDescription: "Sélectionnez des photos, configurez une tâche, vérifiez les résultats et exportez-les depuis l'appareil."

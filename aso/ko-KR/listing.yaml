@@ -2,7 +2,7 @@ schemaVersion: '1.0'
 locale: ko-KR
 status: draft
 appName: Batch Photo
-shortDescription: Android에서 사진 일괄 압축, 크기 조정, 변환, 메타데이터 정리, 증명사진, 배경 교체, QR 도구를 사용하세요.
+shortDescription: 반복되는 사진 작업을 기기에서 처리하는 흐름으로 정리합니다.
 fullDescription: '사진을 선택하고 작업을 설정한 뒤 결과를 확인하고 내보낼 수 있습니다.
 
 
@@ -66,9 +66,46 @@ fullDescription: '사진을 선택하고 작업을 설정한 뒤 결과를 확�
 
 
   Batch Photo는 자주 쓰는 이미지 작업을 하나의 Android 흐름으로 모읍니다.'
+termMap:
+  status: qualitative-draft
+  primary: Android 사진 일괄 처리
+  featureTerms:
+  - 일괄 처리 작업 흐름
+  - 압축·크기 조정·변환
+  - 사진 워터마크
+  - 사진 개인정보 정리
+  - 민감 정보 가리기
+  - 증명사진 도구
+  - 인물 배경 교체
+  - QR 도구
+  - 일괄 이름 변경·ZIP·PDF
+  - 근거리 QR 파일 전송
+evidence:
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/aibackground/AiBackgroundFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchRenameFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/compression/CompressionFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/formatconvert/FormatConvertFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/idphoto/IdPhotoFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/pdf/PdfExportFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/PrivacyFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyDetectionManager.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyVipsRedactionExporter.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcode/QrCodeFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcodeposter/QrPosterFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/tools/WatermarkEditorActivity.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/zip/ZipExportFragment.kt
+- feature/feature_app/src/main/res/values/batch_file_strings.xml
+- feature/feature_app/src/main/res/values/batch_privacy_strings.xml
+- feature/feature_app/src/main/res/values/batch_resize_strings.xml
+- feature/feature_app/src/main/res/values/feature_page_strings.xml
+- feature/feature_app/src/main/res/values/home_strings.xml
 characterCounts:
   appName: 11
-  shortDescription: 67
+  shortDescription: 33
   fullDescription: 3050
 limits:
   appName: 30

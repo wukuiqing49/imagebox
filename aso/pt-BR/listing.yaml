@@ -2,7 +2,7 @@ schemaVersion: '1.0'
 locale: pt-BR
 status: draft
 appName: Batch Photo
-shortDescription: Batch Photo
+shortDescription: Fluxos de fotos em lote processados no seu dispositivo.
 fullDescription: 'Selecione fotos, configure uma tarefa, confira os resultados e exporte
   pelo dispositivo.
 
@@ -75,9 +75,46 @@ fullDescription: 'Selecione fotos, configure uma tarefa, confira os resultados e
 
 
   O Batch Photo reúne operações comuns de imagem em um fluxo Android.'
+termMap:
+  status: qualitative-draft
+  primary: processamento de fotos em lote Android
+  featureTerms:
+  - Fluxos em lote
+  - Comprimir, redimensionar e converter
+  - Marca-d'água em fotos
+  - Limpeza de privacidade
+  - Ocultar informações sensíveis
+  - Ferramentas de foto para documentos
+  - Troca de fundo de retrato
+  - Ferramentas QR
+  - Renomear, ZIP e PDF em lote
+  - Transferência de arquivos por QR próximo
+evidence:
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/aibackground/AiBackgroundFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchRenameFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/compression/CompressionFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/formatconvert/FormatConvertFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/idphoto/IdPhotoFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/pdf/PdfExportFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/PrivacyFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyDetectionManager.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyVipsRedactionExporter.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcode/QrCodeFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcodeposter/QrPosterFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/tools/WatermarkEditorActivity.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/zip/ZipExportFragment.kt
+- feature/feature_app/src/main/res/values/batch_file_strings.xml
+- feature/feature_app/src/main/res/values/batch_privacy_strings.xml
+- feature/feature_app/src/main/res/values/batch_resize_strings.xml
+- feature/feature_app/src/main/res/values/feature_page_strings.xml
+- feature/feature_app/src/main/res/values/home_strings.xml
 characterCounts:
   appName: 11
-  shortDescription: 11
+  shortDescription: 55
   fullDescription: 3660
 limits:
   appName: 30

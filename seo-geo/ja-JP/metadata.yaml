@@ -5,43 +5,98 @@ pages:
     title: Batch Photo - Android 写真ワークフロー
     description: Android で写真の一括圧縮、サイズ変更、変換、メタデータ整理、証明写真、背景変更、QR ツールを利用できます。
     primaryQuery: Android 写真一括処理
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Batch Photo - Android 写真ワークフロー
+      description: Android で写真の一括圧縮、サイズ変更、変換、メタデータ整理、証明写真、背景変更、QR ツールを利用できます。
   /ja-JP/features/一括処理ワークフロー/:
     title: 一括処理ワークフロー - Batch Photo
     description: 複数の写真をまとめて処理し、タスクの進行状況を確認します。
-    primaryQuery: batch photo processing Android
+    primaryQuery: 一括処理ワークフロー
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 一括処理ワークフロー - Batch Photo
+      description: 複数の写真をまとめて処理し、タスクの進行状況を確認します。
   /ja-JP/features/圧縮-サイズ変更-変換/:
     title: 圧縮・サイズ変更・変換 - Batch Photo
     description: ファイルサイズ、寸法、比率、JPG・PNG・WebP 出力を設定します。
-    primaryQuery: compress photos on Android
+    primaryQuery: 圧縮・サイズ変更・変換
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 圧縮・サイズ変更・変換 - Batch Photo
+      description: ファイルサイズ、寸法、比率、JPG・PNG・WebP 出力を設定します。
   /ja-JP/features/写真の透かし/:
     title: 写真の透かし - Batch Photo
     description: 文字やロゴの透かしを追加し、位置と見た目を確認します。
-    primaryQuery: add watermark to photos Android
+    primaryQuery: 写真の透かし
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 写真の透かし - Batch Photo
+      description: 文字やロゴの透かしを追加し、位置と見た目を確認します。
   /ja-JP/features/写真のプライバシー整理/:
     title: 写真のプライバシー整理 - Batch Photo
     description: 書き出し前に位置情報、端末情報、時刻、作者、EXIF を確認して削除します。
-    primaryQuery: remove EXIF metadata Android
+    primaryQuery: 写真のプライバシー整理
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 写真のプライバシー整理 - Batch Photo
+      description: 書き出し前に位置情報、端末情報、時刻、作者、EXIF を確認して削除します。
   /ja-JP/features/機密情報の隠し処理/:
     title: 機密情報の隠し処理 - Batch Photo
     description: 写真の顔、文字、QR コード、バーコードなどの領域を隠します。
-    primaryQuery: blur private information in photo
+    primaryQuery: 機密情報の隠し処理
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 機密情報の隠し処理 - Batch Photo
+      description: 写真の顔、文字、QR コード、バーコードなどの領域を隠します。
   /ja-JP/features/証明写真ツール/:
     title: 証明写真ツール - Batch Photo
     description: 背景、サイズ、印刷レイアウトを選んで人物写真を整えます。
-    primaryQuery: ID photo maker Android
+    primaryQuery: 証明写真ツール
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 証明写真ツール - Batch Photo
+      description: 背景、サイズ、印刷レイアウトを選んで人物写真を整えます。
   /ja-JP/features/人物写真の背景変更/:
     title: 人物写真の背景変更 - Batch Photo
     description: 端末上で人物を検出し、周囲の背景を置き換えます。
-    primaryQuery: change portrait background Android
+    primaryQuery: 人物写真の背景変更
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 人物写真の背景変更 - Batch Photo
+      description: 端末上で人物を検出し、周囲の背景を置き換えます。
   /ja-JP/features/qr-ツール/:
     title: QR ツール - Batch Photo
     description: QR コードとポスターを作成、読み取り、編集、書き出しします。
-    primaryQuery: QR code maker Android
+    primaryQuery: QR ツール
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: QR ツール - Batch Photo
+      description: QR コードとポスターを作成、読み取り、編集、書き出しします。
   /ja-JP/features/一括名前変更-zip-pdf/:
     title: 一括名前変更・ZIP・PDF - Batch Photo
     description: 複数ファイルの名前変更、ZIP 化、画像から PDF への結合を行います。
-    primaryQuery: batch rename photos Android
+    primaryQuery: 一括名前変更・ZIP・PDF
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 一括名前変更・ZIP・PDF - Batch Photo
+      description: 複数ファイルの名前変更、ZIP 化、画像から PDF への結合を行います。
   /ja-JP/features/近距離-qr-ファイル転送/:
     title: 近距離 QR ファイル転送 - Batch Photo
     description: 短時間有効な QR コードで近くの Android 端末間にファイルを転送します。
-    primaryQuery: transfer photos between Android phones QR
+    primaryQuery: 近距離 QR ファイル転送
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 近距離 QR ファイル転送 - Batch Photo
+      description: 短時間有効な QR コードで近くの Android 端末間にファイルを転送します。

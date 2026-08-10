@@ -10,7 +10,7 @@ en-US,/features/portrait-background/,change portrait background Android,replace 
 en-US,/features/qr-tools/,QR code maker Android,scan QR from gallery | QR poster creator,feature evaluation,draft
 en-US,/features/file-utilities/,batch rename photos Android,images to PDF Android | zip photos Android,feature evaluation,draft
 en-US,/features/qr-transfer/,transfer photos between Android phones QR,nearby file transfer without cloud,feature evaluation,draft
-zh-CN,/zh-CN/,batch photo processing,Batch Photo,product discovery,draft
+zh-CN,/zh-CN/,Android 批量处理图片,Batch Photo,product discovery,draft
 zh-CN,/zh-CN/features/批处理工作流/,Android 批量处理图片,一次处理多张照片,feature evaluation,draft
 zh-CN,/zh-CN/features/压缩-尺寸与格式转换/,Android 压缩照片,批量调整图片尺寸 | HEIC 转 JPG,feature evaluation,draft
 zh-CN,/zh-CN/features/图片水印/,Android 图片加水印,批量添加图片水印,feature evaluation,draft
@@ -22,68 +22,68 @@ zh-CN,/zh-CN/features/二维码工具/,Android 二维码生成器,识别相册�
 zh-CN,/zh-CN/features/批量重命名-zip-与-pdf/,Android 批量重命名照片,图片合成 PDF | 照片打包 ZIP,feature evaluation,draft
 zh-CN,/zh-CN/features/附近二维码文件传输/,二维码传输安卓文件,两台安卓手机互传照片,feature evaluation,draft
 ja-JP,/ja-JP/,Android 写真一括処理,Batch Photo,product discovery,draft
-ja-JP,/ja-JP/features/一括処理ワークフロー/,batch photo processing Android,process multiple photos at once,feature evaluation,draft
-ja-JP,/ja-JP/features/圧縮-サイズ変更-変換/,compress photos on Android,resize multiple images | convert HEIC to JPG Android,feature evaluation,draft
-ja-JP,/ja-JP/features/写真の透かし/,add watermark to photos Android,batch watermark images,feature evaluation,draft
-ja-JP,/ja-JP/features/写真のプライバシー整理/,remove EXIF metadata Android,remove photo location before sharing,feature evaluation,draft
-ja-JP,/ja-JP/features/機密情報の隠し処理/,blur private information in photo,hide faces and text Android,feature evaluation,draft
-ja-JP,/ja-JP/features/証明写真ツール/,ID photo maker Android,passport photo size app | 4x6 ID photo print sheet,feature evaluation,draft
-ja-JP,/ja-JP/features/人物写真の背景変更/,change portrait background Android,replace photo background color,feature evaluation,draft
-ja-JP,/ja-JP/features/qr-ツール/,QR code maker Android,scan QR from gallery | QR poster creator,feature evaluation,draft
-ja-JP,/ja-JP/features/一括名前変更-zip-pdf/,batch rename photos Android,images to PDF Android | zip photos Android,feature evaluation,draft
-ja-JP,/ja-JP/features/近距離-qr-ファイル転送/,transfer photos between Android phones QR,nearby file transfer without cloud,feature evaluation,draft
+ja-JP,/ja-JP/features/一括処理ワークフロー/,一括処理ワークフロー,,feature evaluation,draft
+ja-JP,/ja-JP/features/圧縮-サイズ変更-変換/,圧縮・サイズ変更・変換,,feature evaluation,draft
+ja-JP,/ja-JP/features/写真の透かし/,写真の透かし,,feature evaluation,draft
+ja-JP,/ja-JP/features/写真のプライバシー整理/,写真のプライバシー整理,,feature evaluation,draft
+ja-JP,/ja-JP/features/機密情報の隠し処理/,機密情報の隠し処理,,feature evaluation,draft
+ja-JP,/ja-JP/features/証明写真ツール/,証明写真ツール,,feature evaluation,draft
+ja-JP,/ja-JP/features/人物写真の背景変更/,人物写真の背景変更,,feature evaluation,draft
+ja-JP,/ja-JP/features/qr-ツール/,QR ツール,,feature evaluation,draft
+ja-JP,/ja-JP/features/一括名前変更-zip-pdf/,一括名前変更・ZIP・PDF,,feature evaluation,draft
+ja-JP,/ja-JP/features/近距離-qr-ファイル転送/,近距離 QR ファイル転送,,feature evaluation,draft
 ko-KR,/ko-KR/,Android 사진 일괄 처리,Batch Photo,product discovery,draft
-ko-KR,/ko-KR/features/일괄-처리-작업-흐름/,batch photo processing Android,process multiple photos at once,feature evaluation,draft
-ko-KR,/ko-KR/features/압축-크기-조정-변환/,compress photos on Android,resize multiple images | convert HEIC to JPG Android,feature evaluation,draft
-ko-KR,/ko-KR/features/사진-워터마크/,add watermark to photos Android,batch watermark images,feature evaluation,draft
-ko-KR,/ko-KR/features/사진-개인정보-정리/,remove EXIF metadata Android,remove photo location before sharing,feature evaluation,draft
-ko-KR,/ko-KR/features/민감-정보-가리기/,blur private information in photo,hide faces and text Android,feature evaluation,draft
-ko-KR,/ko-KR/features/증명사진-도구/,ID photo maker Android,passport photo size app | 4x6 ID photo print sheet,feature evaluation,draft
-ko-KR,/ko-KR/features/인물-배경-교체/,change portrait background Android,replace photo background color,feature evaluation,draft
-ko-KR,/ko-KR/features/qr-도구/,QR code maker Android,scan QR from gallery | QR poster creator,feature evaluation,draft
-ko-KR,/ko-KR/features/일괄-이름-변경-zip-pdf/,batch rename photos Android,images to PDF Android | zip photos Android,feature evaluation,draft
-ko-KR,/ko-KR/features/근거리-qr-파일-전송/,transfer photos between Android phones QR,nearby file transfer without cloud,feature evaluation,draft
+ko-KR,/ko-KR/features/일괄-처리-작업-흐름/,일괄 처리 작업 흐름,,feature evaluation,draft
+ko-KR,/ko-KR/features/압축-크기-조정-변환/,압축·크기 조정·변환,,feature evaluation,draft
+ko-KR,/ko-KR/features/사진-워터마크/,사진 워터마크,,feature evaluation,draft
+ko-KR,/ko-KR/features/사진-개인정보-정리/,사진 개인정보 정리,,feature evaluation,draft
+ko-KR,/ko-KR/features/민감-정보-가리기/,민감 정보 가리기,,feature evaluation,draft
+ko-KR,/ko-KR/features/증명사진-도구/,증명사진 도구,,feature evaluation,draft
+ko-KR,/ko-KR/features/인물-배경-교체/,인물 배경 교체,,feature evaluation,draft
+ko-KR,/ko-KR/features/qr-도구/,QR 도구,,feature evaluation,draft
+ko-KR,/ko-KR/features/일괄-이름-변경-zip-pdf/,일괄 이름 변경·ZIP·PDF,,feature evaluation,draft
+ko-KR,/ko-KR/features/근거리-qr-파일-전송/,근거리 QR 파일 전송,,feature evaluation,draft
 es-ES,/es-ES/,procesamiento por lotes de fotos en Android,Batch Photo,product discovery,draft
-es-ES,/es-ES/features/flujos-por-lotes/,batch photo processing Android,process multiple photos at once,feature evaluation,draft
-es-ES,/es-ES/features/comprimir-cambiar-tamaño-y-convertir/,compress photos on Android,resize multiple images | convert HEIC to JPG Android,feature evaluation,draft
-es-ES,/es-ES/features/marcas-de-agua/,add watermark to photos Android,batch watermark images,feature evaluation,draft
-es-ES,/es-ES/features/limpieza-de-privacidad/,remove EXIF metadata Android,remove photo location before sharing,feature evaluation,draft
-es-ES,/es-ES/features/ocultar-información-sensible/,blur private information in photo,hide faces and text Android,feature evaluation,draft
-es-ES,/es-ES/features/herramientas-para-fotos-de-documento/,ID photo maker Android,passport photo size app | 4x6 ID photo print sheet,feature evaluation,draft
-es-ES,/es-ES/features/cambiar-fondos-de-retrato/,change portrait background Android,replace photo background color,feature evaluation,draft
-es-ES,/es-ES/features/herramientas-qr/,QR code maker Android,scan QR from gallery | QR poster creator,feature evaluation,draft
-es-ES,/es-ES/features/renombrar-zip-y-pdf-por-lotes/,batch rename photos Android,images to PDF Android | zip photos Android,feature evaluation,draft
-es-ES,/es-ES/features/transferencia-de-archivos-por-qr-cercano/,transfer photos between Android phones QR,nearby file transfer without cloud,feature evaluation,draft
+es-ES,/es-ES/features/flujos-por-lotes/,Flujos por lotes,,feature evaluation,draft
+es-ES,/es-ES/features/comprimir-cambiar-tamaño-y-convertir/,"Comprimir, cambiar tamaño y convertir",,feature evaluation,draft
+es-ES,/es-ES/features/marcas-de-agua/,Marcas de agua,,feature evaluation,draft
+es-ES,/es-ES/features/limpieza-de-privacidad/,Limpieza de privacidad,,feature evaluation,draft
+es-ES,/es-ES/features/ocultar-información-sensible/,Ocultar información sensible,,feature evaluation,draft
+es-ES,/es-ES/features/herramientas-para-fotos-de-documento/,Herramientas para fotos de documento,,feature evaluation,draft
+es-ES,/es-ES/features/cambiar-fondos-de-retrato/,Cambiar fondos de retrato,,feature evaluation,draft
+es-ES,/es-ES/features/herramientas-qr/,Herramientas QR,,feature evaluation,draft
+es-ES,/es-ES/features/renombrar-zip-y-pdf-por-lotes/,"Renombrar, ZIP y PDF por lotes",,feature evaluation,draft
+es-ES,/es-ES/features/transferencia-de-archivos-por-qr-cercano/,Transferencia de archivos por QR cercano,,feature evaluation,draft
 fr-FR,/fr-FR/,traitement photo par lots Android,Batch Photo,product discovery,draft
-fr-FR,/fr-FR/features/flux-par-lots/,batch photo processing Android,process multiple photos at once,feature evaluation,draft
-fr-FR,/fr-FR/features/compresser-redimensionner-et-convertir/,compress photos on Android,resize multiple images | convert HEIC to JPG Android,feature evaluation,draft
-fr-FR,/fr-FR/features/filigranes-photo/,add watermark to photos Android,batch watermark images,feature evaluation,draft
-fr-FR,/fr-FR/features/nettoyage-de-la-confidentialité/,remove EXIF metadata Android,remove photo location before sharing,feature evaluation,draft
-fr-FR,/fr-FR/features/masquer-les-informations-sensibles/,blur private information in photo,hide faces and text Android,feature evaluation,draft
-fr-FR,/fr-FR/features/outils-photo-d-identité/,ID photo maker Android,passport photo size app | 4x6 ID photo print sheet,feature evaluation,draft
-fr-FR,/fr-FR/features/arrière-plan-de-portrait/,change portrait background Android,replace photo background color,feature evaluation,draft
-fr-FR,/fr-FR/features/outils-qr/,QR code maker Android,scan QR from gallery | QR poster creator,feature evaluation,draft
-fr-FR,/fr-FR/features/renommage-zip-et-pdf-par-lots/,batch rename photos Android,images to PDF Android | zip photos Android,feature evaluation,draft
-fr-FR,/fr-FR/features/transfert-de-fichiers-qr-à-proximité/,transfer photos between Android phones QR,nearby file transfer without cloud,feature evaluation,draft
+fr-FR,/fr-FR/features/flux-par-lots/,Flux par lots,,feature evaluation,draft
+fr-FR,/fr-FR/features/compresser-redimensionner-et-convertir/,"Compresser, redimensionner et convertir",,feature evaluation,draft
+fr-FR,/fr-FR/features/filigranes-photo/,Filigranes photo,,feature evaluation,draft
+fr-FR,/fr-FR/features/nettoyage-de-la-confidentialité/,Nettoyage de la confidentialité,,feature evaluation,draft
+fr-FR,/fr-FR/features/masquer-les-informations-sensibles/,Masquer les informations sensibles,,feature evaluation,draft
+fr-FR,/fr-FR/features/outils-photo-d-identité/,Outils photo d'identité,,feature evaluation,draft
+fr-FR,/fr-FR/features/arrière-plan-de-portrait/,Arrière-plan de portrait,,feature evaluation,draft
+fr-FR,/fr-FR/features/outils-qr/,Outils QR,,feature evaluation,draft
+fr-FR,/fr-FR/features/renommage-zip-et-pdf-par-lots/,"Renommage, ZIP et PDF par lots",,feature evaluation,draft
+fr-FR,/fr-FR/features/transfert-de-fichiers-qr-à-proximité/,Transfert de fichiers QR à proximité,,feature evaluation,draft
 de-DE,/de-DE/,Fotos stapelweise bearbeiten Android,Batch Photo,product discovery,draft
-de-DE,/de-DE/features/stapelverarbeitungs-workflows/,batch photo processing Android,process multiple photos at once,feature evaluation,draft
-de-DE,/de-DE/features/komprimieren-skalieren-und-konvertieren/,compress photos on Android,resize multiple images | convert HEIC to JPG Android,feature evaluation,draft
-de-DE,/de-DE/features/foto-wasserzeichen/,add watermark to photos Android,batch watermark images,feature evaluation,draft
-de-DE,/de-DE/features/datenschutzbereinigung-für-fotos/,remove EXIF metadata Android,remove photo location before sharing,feature evaluation,draft
-de-DE,/de-DE/features/sensible-informationen-abdecken/,blur private information in photo,hide faces and text Android,feature evaluation,draft
-de-DE,/de-DE/features/passfoto-werkzeuge/,ID photo maker Android,passport photo size app | 4x6 ID photo print sheet,feature evaluation,draft
-de-DE,/de-DE/features/porträthintergrund-ändern/,change portrait background Android,replace photo background color,feature evaluation,draft
-de-DE,/de-DE/features/qr-werkzeuge/,QR code maker Android,scan QR from gallery | QR poster creator,feature evaluation,draft
-de-DE,/de-DE/features/stapel-umbenennung-zip-und-pdf/,batch rename photos Android,images to PDF Android | zip photos Android,feature evaluation,draft
-de-DE,/de-DE/features/qr-dateiübertragung-in-der-nähe/,transfer photos between Android phones QR,nearby file transfer without cloud,feature evaluation,draft
+de-DE,/de-DE/features/stapelverarbeitungs-workflows/,Stapelverarbeitungs-Workflows,,feature evaluation,draft
+de-DE,/de-DE/features/komprimieren-skalieren-und-konvertieren/,"Komprimieren, skalieren und konvertieren",,feature evaluation,draft
+de-DE,/de-DE/features/foto-wasserzeichen/,Foto-Wasserzeichen,,feature evaluation,draft
+de-DE,/de-DE/features/datenschutzbereinigung-für-fotos/,Datenschutzbereinigung für Fotos,,feature evaluation,draft
+de-DE,/de-DE/features/sensible-informationen-abdecken/,Sensible Informationen abdecken,,feature evaluation,draft
+de-DE,/de-DE/features/passfoto-werkzeuge/,Passfoto-Werkzeuge,,feature evaluation,draft
+de-DE,/de-DE/features/porträthintergrund-ändern/,Porträthintergrund ändern,,feature evaluation,draft
+de-DE,/de-DE/features/qr-werkzeuge/,QR-Werkzeuge,,feature evaluation,draft
+de-DE,/de-DE/features/stapel-umbenennung-zip-und-pdf/,"Stapel-Umbenennung, ZIP und PDF",,feature evaluation,draft
+de-DE,/de-DE/features/qr-dateiübertragung-in-der-nähe/,QR-Dateiübertragung in der Nähe,,feature evaluation,draft
 pt-BR,/pt-BR/,processamento de fotos em lote Android,Batch Photo,product discovery,draft
-pt-BR,/pt-BR/features/fluxos-em-lote/,batch photo processing Android,process multiple photos at once,feature evaluation,draft
-pt-BR,/pt-BR/features/comprimir-redimensionar-e-converter/,compress photos on Android,resize multiple images | convert HEIC to JPG Android,feature evaluation,draft
-pt-BR,/pt-BR/features/marca-d-água-em-fotos/,add watermark to photos Android,batch watermark images,feature evaluation,draft
-pt-BR,/pt-BR/features/limpeza-de-privacidade/,remove EXIF metadata Android,remove photo location before sharing,feature evaluation,draft
-pt-BR,/pt-BR/features/ocultar-informações-sensíveis/,blur private information in photo,hide faces and text Android,feature evaluation,draft
-pt-BR,/pt-BR/features/ferramentas-de-foto-para-documentos/,ID photo maker Android,passport photo size app | 4x6 ID photo print sheet,feature evaluation,draft
-pt-BR,/pt-BR/features/troca-de-fundo-de-retrato/,change portrait background Android,replace photo background color,feature evaluation,draft
-pt-BR,/pt-BR/features/ferramentas-qr/,QR code maker Android,scan QR from gallery | QR poster creator,feature evaluation,draft
-pt-BR,/pt-BR/features/renomear-zip-e-pdf-em-lote/,batch rename photos Android,images to PDF Android | zip photos Android,feature evaluation,draft
-pt-BR,/pt-BR/features/transferência-de-arquivos-por-qr-próximo/,transfer photos between Android phones QR,nearby file transfer without cloud,feature evaluation,draft
+pt-BR,/pt-BR/features/fluxos-em-lote/,Fluxos em lote,,feature evaluation,draft
+pt-BR,/pt-BR/features/comprimir-redimensionar-e-converter/,"Comprimir, redimensionar e converter",,feature evaluation,draft
+pt-BR,/pt-BR/features/marca-d-água-em-fotos/,Marca-d'água em fotos,,feature evaluation,draft
+pt-BR,/pt-BR/features/limpeza-de-privacidade/,Limpeza de privacidade,,feature evaluation,draft
+pt-BR,/pt-BR/features/ocultar-informações-sensíveis/,Ocultar informações sensíveis,,feature evaluation,draft
+pt-BR,/pt-BR/features/ferramentas-de-foto-para-documentos/,Ferramentas de foto para documentos,,feature evaluation,draft
+pt-BR,/pt-BR/features/troca-de-fundo-de-retrato/,Troca de fundo de retrato,,feature evaluation,draft
+pt-BR,/pt-BR/features/ferramentas-qr/,Ferramentas QR,,feature evaluation,draft
+pt-BR,/pt-BR/features/renomear-zip-e-pdf-em-lote/,"Renomear, ZIP e PDF em lote",,feature evaluation,draft
+pt-BR,/pt-BR/features/transferência-de-arquivos-por-qr-próximo/,Transferência de arquivos por QR próximo,,feature evaluation,draft

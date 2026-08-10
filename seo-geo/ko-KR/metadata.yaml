@@ -5,43 +5,98 @@ pages:
     title: Batch Photo - Android 사진 작업 흐름
     description: Android에서 사진 일괄 압축, 크기 조정, 변환, 메타데이터 정리, 증명사진, 배경 교체, QR 도구를 사용하세요.
     primaryQuery: Android 사진 일괄 처리
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: Batch Photo - Android 사진 작업 흐름
+      description: Android에서 사진 일괄 압축, 크기 조정, 변환, 메타데이터 정리, 증명사진, 배경 교체, QR 도구를 사용하세요.
   /ko-KR/features/일괄-처리-작업-흐름/:
     title: 일괄 처리 작업 흐름 - Batch Photo
     description: 여러 사진을 함께 처리하고 작업 진행 상황을 확인합니다.
-    primaryQuery: batch photo processing Android
+    primaryQuery: 일괄 처리 작업 흐름
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 일괄 처리 작업 흐름 - Batch Photo
+      description: 여러 사진을 함께 처리하고 작업 진행 상황을 확인합니다.
   /ko-KR/features/압축-크기-조정-변환/:
     title: 압축·크기 조정·변환 - Batch Photo
     description: 파일 크기, 치수, 비율과 JPG·PNG·WebP 출력을 설정합니다.
-    primaryQuery: compress photos on Android
+    primaryQuery: 압축·크기 조정·변환
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 압축·크기 조정·변환 - Batch Photo
+      description: 파일 크기, 치수, 비율과 JPG·PNG·WebP 출력을 설정합니다.
   /ko-KR/features/사진-워터마크/:
     title: 사진 워터마크 - Batch Photo
     description: 텍스트나 로고 워터마크를 추가하고 위치와 모양을 확인합니다.
-    primaryQuery: add watermark to photos Android
+    primaryQuery: 사진 워터마크
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 사진 워터마크 - Batch Photo
+      description: 텍스트나 로고 워터마크를 추가하고 위치와 모양을 확인합니다.
   /ko-KR/features/사진-개인정보-정리/:
     title: 사진 개인정보 정리 - Batch Photo
     description: 내보내기 전에 위치, 기기, 시간, 작성자와 EXIF 정보를 확인하고 제거합니다.
-    primaryQuery: remove EXIF metadata Android
+    primaryQuery: 사진 개인정보 정리
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 사진 개인정보 정리 - Batch Photo
+      description: 내보내기 전에 위치, 기기, 시간, 작성자와 EXIF 정보를 확인하고 제거합니다.
   /ko-KR/features/민감-정보-가리기/:
     title: 민감 정보 가리기 - Batch Photo
     description: 사진의 얼굴, 문자, QR 코드와 바코드 영역을 가립니다.
-    primaryQuery: blur private information in photo
+    primaryQuery: 민감 정보 가리기
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 민감 정보 가리기 - Batch Photo
+      description: 사진의 얼굴, 문자, QR 코드와 바코드 영역을 가립니다.
   /ko-KR/features/증명사진-도구/:
     title: 증명사진 도구 - Batch Photo
     description: 인물 사진의 배경, 크기와 인쇄 레이아웃을 설정합니다.
-    primaryQuery: ID photo maker Android
+    primaryQuery: 증명사진 도구
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 증명사진 도구 - Batch Photo
+      description: 인물 사진의 배경, 크기와 인쇄 레이아웃을 설정합니다.
   /ko-KR/features/인물-배경-교체/:
     title: 인물 배경 교체 - Batch Photo
     description: 기기에서 인물을 감지하고 주변 배경을 교체합니다.
-    primaryQuery: change portrait background Android
+    primaryQuery: 인물 배경 교체
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 인물 배경 교체 - Batch Photo
+      description: 기기에서 인물을 감지하고 주변 배경을 교체합니다.
   /ko-KR/features/qr-도구/:
     title: QR 도구 - Batch Photo
     description: QR 코드와 포스터를 만들고 스캔하고 편집하고 내보냅니다.
-    primaryQuery: QR code maker Android
+    primaryQuery: QR 도구
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: QR 도구 - Batch Photo
+      description: QR 코드와 포스터를 만들고 스캔하고 편집하고 내보냅니다.
   /ko-KR/features/일괄-이름-변경-zip-pdf/:
     title: 일괄 이름 변경·ZIP·PDF - Batch Photo
     description: 여러 파일의 이름을 바꾸고 ZIP으로 묶거나 이미지에서 PDF를 만듭니다.
-    primaryQuery: batch rename photos Android
+    primaryQuery: 일괄 이름 변경·ZIP·PDF
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 일괄 이름 변경·ZIP·PDF - Batch Photo
+      description: 여러 파일의 이름을 바꾸고 ZIP으로 묶거나 이미지에서 PDF를 만듭니다.
   /ko-KR/features/근거리-qr-파일-전송/:
     title: 근거리 QR 파일 전송 - Batch Photo
     description: 짧은 시간 동안 유효한 QR 코드로 가까운 Android 기기 사이에서 파일을 전송합니다.
-    primaryQuery: transfer photos between Android phones QR
+    primaryQuery: 근거리 QR 파일 전송
+    canonical: ''
+    robots: noindex,follow
+    social:
+      title: 근거리 QR 파일 전송 - Batch Photo
+      description: 짧은 시간 동안 유효한 QR 코드로 가까운 Android 기기 사이에서 파일을 전송합니다.

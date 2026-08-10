@@ -2,7 +2,7 @@ schemaVersion: '1.0'
 locale: zh-CN
 status: draft
 appName: Batch Photo
-shortDescription: 在 Android 上完成批量压缩、尺寸调整、格式转换、隐私清理、证件照、人像背景和二维码处理。
+shortDescription: 把重复的图片操作，变成设备上的批处理工作流。
 fullDescription: '选择图片、配置任务、检查结果并导出，不再逐张重复操作。
 
 
@@ -45,9 +45,46 @@ fullDescription: '选择图片、配置任务、检查结果并导出，不再�
 
 
   Batch Photo 把常用图片操作集中到清晰的 Android 工作流中。'
+termMap:
+  status: qualitative-draft
+  primary: Android 批量处理图片
+  featureTerms:
+  - 批处理工作流
+  - 压缩、尺寸与格式转换
+  - 图片水印
+  - 图片隐私清理
+  - 敏感信息遮盖
+  - 证件照工具
+  - 人像换背景
+  - 二维码工具
+  - 批量重命名、ZIP 与 PDF
+  - 附近二维码文件传输
+evidence:
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/aibackground/AiBackgroundFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchPrivacyFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/batch/BatchRenameFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/compression/CompressionFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/formatconvert/FormatConvertFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/idphoto/IdPhotoFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/pdf/PdfExportFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/PrivacyFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyDetectionManager.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/privacy/detection/PrivacyVipsRedactionExporter.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcode/QrCodeFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrcodeposter/QrPosterFragment.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/tools/WatermarkEditorActivity.kt
+- feature/feature_app/src/main/java/com/wkq/photo/feature/app/zip/ZipExportFragment.kt
+- feature/feature_app/src/main/res/values/batch_file_strings.xml
+- feature/feature_app/src/main/res/values/batch_privacy_strings.xml
+- feature/feature_app/src/main/res/values/batch_resize_strings.xml
+- feature/feature_app/src/main/res/values/feature_page_strings.xml
+- feature/feature_app/src/main/res/values/home_strings.xml
 characterCounts:
   appName: 11
-  shortDescription: 48
+  shortDescription: 22
   fullDescription: 1196
 limits:
   appName: 30

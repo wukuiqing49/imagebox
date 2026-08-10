@@ -2,10 +2,31 @@ schemaVersion: '1.0'
 status: planned
 experiments:
 - id: short-description-value
+  hypothesis: A benefit-led short description will improve store listing conversion
+    versus the current copy.
+  audience: New store visitors in the selected market
   variable: shortDescription
-  metric: store listing conversion
+  baseline: Current reviewed listing short description
+  variants:
+  - Current reviewed copy
+  - Localized benefit-led copy
+  metric: Store listing conversion
+  guardrail: Uninstall rate and crash-free users must not worsen
+  minimumRuntime: Until each variant has a comparable store impression sample
+  stopCondition: Stop when a policy issue, misleading claim, or materially worse guardrail
+    metric appears
   requiresLiveListing: true
 - id: screenshot-order
+  hypothesis: Leading with the clearest workflow screens will improve listing conversion.
+  audience: New store visitors in the selected market
   variable: firstThreeScreenshots
-  metric: store listing conversion
+  baseline: Current reviewed screenshot order
+  variants:
+  - Current order
+  - Outcome-first order
+  metric: Store listing conversion
+  guardrail: Screenshot policy compliance and retention must not worsen
+  minimumRuntime: Until each variant has a comparable store impression sample
+  stopCondition: Stop when screenshot mismatch, policy risk, or materially worse guardrail
+    metrics appear
   requiresReleaseScreenshots: true

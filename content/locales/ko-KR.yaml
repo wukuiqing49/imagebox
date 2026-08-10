@@ -29,6 +29,7 @@ common:
 home:
   pageTitle: "Batch Photo - Android 사진 작업 흐름"
   metaDescription: "Android에서 사진 일괄 압축, 크기 조정, 변환, 메타데이터 정리, 증명사진, 배경 교체, QR 도구를 사용하세요."
+  seoPrimaryQuery: "Android 사진 일괄 처리"
   category: "Android 사진 도구"
   tagline: "반복되는 사진 작업을 기기에서 처리하는 흐름으로 정리합니다."
   shortDescription: "사진을 선택하고 작업을 설정한 뒤 결과를 확인하고 내보낼 수 있습니다."

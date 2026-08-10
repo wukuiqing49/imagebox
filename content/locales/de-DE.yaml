@@ -29,6 +29,7 @@ common:
 home:
   pageTitle: "Batch Photo - Fotoworkflows für Android"
   metaDescription: "Fotos auf Android stapelweise komprimieren, skalieren, konvertieren und Metadaten bereinigen, mit Porträt-, Passfoto- und QR-Werkzeugen."
+  seoPrimaryQuery: "Fotos stapelweise bearbeiten Android"
   category: "Android-Fotowerkzeuge"
   tagline: "Stapelverarbeitung für Fotos direkt auf deinem Gerät."
   shortDescription: "Fotos auswählen, Aufgabe konfigurieren, Ergebnisse prüfen und direkt vom Gerät exportieren."

@@ -29,6 +29,7 @@ common:
 home:
   pageTitle: "Batch Photo - Android 写真ワークフロー"
   metaDescription: "Android で写真の一括圧縮、サイズ変更、変換、メタデータ整理、証明写真、背景変更、QR ツールを利用できます。"
+  seoPrimaryQuery: "Android 写真一括処理"
   category: "Android 写真ツール"
   tagline: "写真の繰り返し作業を端末上のワークフローに。"
   shortDescription: "写真を選び、処理を設定し、結果を確認して書き出せます。"

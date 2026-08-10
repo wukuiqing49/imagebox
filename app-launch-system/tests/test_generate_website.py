@@ -209,6 +209,7 @@ class GenerateWebsiteTests(unittest.TestCase):
         self.assertTrue((self.output / "index.html").is_file())
         self.assertTrue((self.output / "404.html").is_file())
         self.assertTrue((self.output / "_headers").is_file())
+        self.assertIn("Disallow: /", (self.output / "robots.txt").read_text(encoding="utf-8"))
         public_manifest = json.loads(
             (self.output / "static-site-manifest.json").read_text(encoding="utf-8")
         )
@@ -333,6 +334,13 @@ class GenerateWebsiteTests(unittest.TestCase):
         self.assertIn('"autoRedirect":false', localized)
         self.assertTrue((self.output / "blog" / "ja-JP" / "index.html").is_file())
         self.assertTrue((self.output / "ja-JP" / "features" / "ビジュアルノート" / "index.html").is_file())
+        listing = yaml.safe_load((self.output / "aso" / "ja-JP" / "listing.yaml").read_text(encoding="utf-8"))
+        self.assertEqual("ビジュアルノートを整理", listing["shortDescription"])
+        self.assertIn("termMap", listing)
+        metadata = yaml.safe_load((self.output / "seo-geo" / "ja-JP" / "metadata.yaml").read_text(encoding="utf-8"))
+        feature_metadata = metadata["pages"]["/ja-JP/features/ビジュアルノート/"]
+        self.assertEqual("ビジュアルノート", feature_metadata["primaryQuery"])
+        self.assertEqual("noindex,follow", feature_metadata["robots"])
 
     def test_non_english_structural_labels_do_not_fall_back_to_english(self) -> None:
         app_info = self.write_app_info(["ja-JP"])

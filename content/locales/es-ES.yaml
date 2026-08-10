@@ -29,6 +29,7 @@ common:
 home:
   pageTitle: "Batch Photo - flujos de trabajo fotográficos para Android"
   metaDescription: "Comprime, cambia el tamaño, convierte y limpia metadatos de fotos en Android, además de usar herramientas de retrato, documentos y QR."
+  seoPrimaryQuery: "procesamiento por lotes de fotos en Android"
   category: "Herramientas fotográficas para Android"
   tagline: "Procesa los flujos de trabajo fotográficos por lotes en tu dispositivo."
   shortDescription: "Selecciona fotos, configura una tarea, revisa los resultados y expórtalos desde el dispositivo."
