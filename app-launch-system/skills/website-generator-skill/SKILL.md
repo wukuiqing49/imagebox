@@ -39,7 +39,7 @@ The generator also writes `aso/`, `seo-geo/`, and `launch-readiness.yaml`. Treat
 - Never emit an empty or placeholder `href` for an unknown `googlePlayUrl`; use visible availability text instead.
 - Include privacy and support pages. Include terms only when legal text or a policy owner is provided.
 - Do not fabricate reviews, user counts, ratings, awards, certifications, customers, pricing, guarantees, or data practices.
-- Use semantic HTML, visible focus states, descriptive alt text, and reduced-motion support.
+- Use semantic HTML, visible focus states for links and buttons, descriptive alt text, and reduced-motion support. The language selector intentionally has no focus outline.
 - Avoid decorative gradients, nested cards, oversized empty hero areas, and visuals that obscure the app.
 
 ## Localization
