@@ -4,7 +4,7 @@ pages:
   /:
     title: Batch Photo - Android batch photo workflows
     description: Batch-process, resize, convert, and clean photo metadata on Android.
-    primaryQuery: One workspace for repeated photo tasks
+    primaryQuery: batch photo processing
   /features/batch-workflows/:
     title: Batch workflows - Batch Photo
     description: Organize operations for multiple photos and keep task progress visible.

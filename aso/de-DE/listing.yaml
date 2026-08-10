@@ -1,0 +1,89 @@
+schemaVersion: '1.0'
+locale: de-DE
+status: draft
+appName: Batch Photo
+shortDescription: Batch Photo
+fullDescription: 'Fotos auswählen, Aufgabe konfigurieren, Ergebnisse prüfen und direkt
+  vom Gerät exportieren.
+
+
+  Stapelverarbeitungs-Workflows: Mehrere Fotos gemeinsam bearbeiten und den Fortschritt
+  der Aufgaben verfolgen. Select multiple images for one processing task. Combine
+  compression, resizing, watermarking, color enhancement, and format conversion steps.
+  Review successful and failed results before saving. Reuse processing templates and
+  inspect recent task history.
+
+
+  Komprimieren, skalieren und konvertieren: Dateigröße, Maße, Seitenverhältnis und
+  JPG-, PNG- oder WebP-Ausgabe konfigurieren. Compress multiple images with use-case
+  presets or a target file size. Resize by percentage, exact width and height, or
+  long edge. Convert selected images to JPG, PNG, or WebP. Choose whether compatible
+  conversions retain EXIF data or remove location information.
+
+
+  Foto-Wasserzeichen: Text- oder Logo-Wasserzeichen hinzufügen, positionieren und
+  vor dem Export prüfen. Apply text or image-logo watermarks. Use a single watermark
+  or a tiled pattern. Preview the watermark against the selected image before processing.
+  Include watermarking as a batch processing step.
+
+
+  Datenschutzbereinigung für Fotos: Standort, Gerät, Zeit, Autor und EXIF-Metadaten
+  vor dem Export prüfen und entfernen. Inspect selected photos for metadata privacy
+  risks. Remove GPS coordinates, city, street, and geofence tags. Remove camera model,
+  aperture, shutter, focal length, and detailed EXIF parameters. Remove capture time,
+  modified time, author, photographer, copyright, and IPTC copyright data.
+
+
+  Sensible Informationen abdecken: Gesichter, Text, QR-Codes und Barcodes in Bildern
+  erkennen und abdecken. Detect supported sensitive regions including faces, text,
+  QR codes, and barcodes. Add or adjust redaction regions manually. Render blur, pixelation,
+  or solid-color covers. Strip metadata from the redacted JPEG output.
+
+
+  Passfoto-Werkzeuge: Porträts mit wählbarem Hintergrund, Maßen und Drucklayouts vorbereiten.
+  Capture a guided portrait or choose an existing photo. Select country and document
+  presets or enter custom pixel dimensions. Check face height, top margin, eye line,
+  centering, shoulders, background, dimensions, format, and file size. Generate a
+  single image or a 4 × 6 inch, 300 DPI print sheet when the selected specification
+  permits it.
+
+
+  Porträthintergrund ändern: Personen auf dem Gerät erkennen und den umgebenden Hintergrund
+  ersetzen. Run on-device portrait subject detection. Refine the detected portrait
+  mask. Replace the surrounding area with a selected background color. Preview the
+  composition before saving.
+
+
+  QR-Werkzeuge: QR-Codes und Poster erstellen, scannen, anpassen und exportieren.
+  Create QR codes and customize their visual style. Build QR poster layouts and export
+  them. Recognize QR, Code 128, EAN-13, and UPC-A from a camera capture or gallery
+  image. Copy, open, or share recognized content.
+
+
+  Stapel-Umbenennung, ZIP und PDF: Dateien umbenennen, ZIP-Archive erstellen oder
+  Bilder zu einer PDF zusammenführen. Rename files with sequence, capture date, original
+  name, or custom text tokens. Preview replacement and case-conversion rules before
+  batch rename. Create ZIP archives with selectable compression and optional password
+  protection. Combine selected images into one PDF in selection order.
+
+
+  QR-Dateiübertragung in der Nähe: Zwei nahe Android-Telefone mit einem kurz gültigen
+  QR-Code verbinden und Dateien übertragen. Create a short-lived QR pairing code on
+  the receiving phone. Select images or files to send from the other phone. Connect
+  nearby devices through Bluetooth and Wi-Fi. Verify the one-time session and file
+  integrity before saving.
+
+
+  Batch Photo bündelt häufige Bildbearbeitungen in einem Android-Workflow.'
+characterCounts:
+  appName: 11
+  shortDescription: 11
+  fullDescription: 3717
+limits:
+  appName: 30
+  shortDescription: 80
+  fullDescription: 4000
+googlePlayUrl: ''
+validation:
+  valid: true
+  violations: []

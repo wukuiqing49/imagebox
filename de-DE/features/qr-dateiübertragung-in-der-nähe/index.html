@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de-DE" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR-Dateiübertragung in der Nähe - Batch Photo</title>
+  <meta name="description" content="Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden und Dateien übertragen.">
+  <meta name="theme-color" content="#1268D3">
+  
+  
+  <link rel="manifest" href="../../../site.webmanifest">
+  <link rel="stylesheet" href="../../../assets/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"QR-Dateiübertragung in der Nähe","description":"Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden und Dateien übertragen.","mainEntity":{"@id":"#qr-transfer-app"}},{"@type":"SoftwareApplication","@id":"#qr-transfer-app","name":"Batch Photo","operatingSystem":"Android","featureList":["Create a short-lived QR pairing code on the receiving phone.","Select images or files to send from the other phone.","Connect nearby devices through Bluetooth and Wi-Fi.","Verify the one-time session and file integrity before saving."]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are files uploaded to a developer server?","acceptedAnswer":{"@type":"Answer","text":"No. The verified QR Transfer flow connects nearby phones directly using Bluetooth and Wi-Fi."}},{"@type":"Question","name":"Why can the pairing QR code expire?","acceptedAnswer":{"@type":"Answer","text":"The receiving screen states that the one-time code is valid for 60 seconds to limit reuse."}}]},{"@type":"Organization","@id":"https://heyehoi.cn/#organization","name":"上海促动科技有限公司","alternateName":"AndroidManTou","url":"https://heyehoi.cn/","email":"wukuiqing@gmail.com","address":{"@type":"PostalAddress","streetAddress":"金山区枫泾镇环东一路65弄11号（枫泾经济小区）","addressLocality":"金山区","addressRegion":"上海市","postalCode":"201501","addressCountry":"CN"}}]}</script>
+  <script id="locale-routes" type="application/json">{"sourceLocale":"en-US","currentLocale":"de-DE","autoRedirect":false,"rememberSelection":true,"storageKey":"com.wkq.photo:locale","aliases":{"zh":"zh-CN"},"locales":[{"code":"en-US","url":"../../../features/qr-transfer/"},{"code":"zh-CN","url":"../../../zh-CN/features/附近二维码文件传输/"},{"code":"ja-JP","url":"../../../ja-JP/features/近距離-qr-ファイル転送/"},{"code":"ko-KR","url":"../../../ko-KR/features/근거리-qr-파일-전송/"},{"code":"es-ES","url":"../../../es-ES/features/transferencia-de-archivos-por-qr-cercano/"},{"code":"fr-FR","url":"../../../fr-FR/features/transfert-de-fichiers-qr-à-proximité/"},{"code":"de-DE","url":"./"},{"code":"pt-BR","url":"../../../pt-BR/features/transferência-de-arquivos-por-qr-próximo/"}]}</script>
+  <script src="../../../assets/locale-router.js" defer></script>
+</head>
+<body class="feature-page">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <a class="brand" href="../../" aria-label="Batch Photo"><img src="../../../assets/icon.png" alt="" width="40" height="40"><span>Batch Photo</span></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="../../">Startseite</a>
+      <a href="../../../blog/de-DE/">Blog</a>
+      <a href="../../about.html">Unternehmen</a>
+      <a href="../../support.html">Support</a>
+      <label class="language-picker"><span class="visually-hidden">Sprache</span><select data-locale-switcher aria-label="Sprache"><option value="en-US">English</option><option value="zh-CN">简体中文</option><option value="ja-JP">日本語</option><option value="ko-KR">한국어</option><option value="es-ES">Español</option><option value="fr-FR">Français</option><option value="de-DE">Deutsch</option><option value="pt-BR">Português (Brasil)</option></select></label>
+    </nav>
+  </header>
+  <main id="main">
+    <article class="feature-detail">
+      <header class="feature-hero">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Startseite</a><span aria-hidden="true">/</span><a href="../../#features">Funktionen</a></nav>
+        <p class="category">Verified feature</p>
+        <h1>QR-Dateiübertragung in der Nähe</h1>
+        <p class="tagline">Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden und Dateien übertragen.</p>
+        <p class="feature-problem"><strong>The problem it solves:</strong> Moving files between nearby phones should not require first uploading them to a developer-operated server.</p>
+      </header>
+      <figure class="feature-media"><img src="../../../assets/screenshots/07-qr-tools.png" alt="Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden und Dateien übertragen." loading="eager"><figcaption>Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden und Dateien übertragen.</figcaption></figure>
+      <div class="feature-content-grid">
+        <section><h2>What you can do</h2><ul><li>Create a short-lived QR pairing code on the receiving phone.</li><li>Select images or files to send from the other phone.</li><li>Connect nearby devices through Bluetooth and Wi-Fi.</li><li>Verify the one-time session and file integrity before saving.</li></ul></section>
+        <section><h2>Available options</h2><ul><li>Image or file selection</li><li>Custom receive folder</li><li>Manual matching-digit confirmation when required</li></ul></section>
+        <section><h2>Supported inputs</h2><ul><li>Selected images or files on a sending Android phone</li></ul></section>
+        <section><h2>Outputs</h2><ul><li>Files saved to a selected folder or private app storage on the receiving phone</li></ul></section>
+      </div>
+      <section class="feature-workflow"><h2>Workflow</h2><ol><li>Create a receive code on the destination phone.</li><li>Select files on the sending phone and scan the code.</li><li>Confirm matching digits when automatic verification asks for confirmation.</li><li>Keep the phones nearby while transfer and integrity verification complete.</li><li>Open the selected destination and review the received files.</li></ol></section>
+      <section class="feature-limitations"><h2>Limitations</h2><ul><li>The feature requires compatible Google Play services and nearby-device permissions.</li><li>Bluetooth and Wi-Fi must be available, and the QR code expires after 60 seconds.</li></ul></section>
+      <section class="feature-faq"><h2>Common questions</h2><details><summary>Are files uploaded to a developer server?</summary><p>No. The verified QR Transfer flow connects nearby phones directly using Bluetooth and Wi-Fi.</p></details><details><summary>Why can the pairing QR code expire?</summary><p>The receiving screen states that the one-time code is valid for 60 seconds to limit reuse.</p></details></section>
+      <section class="feature-evidence"><h2>Project evidence</h2><ul class="evidence-list"><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferActivity.kt</code></li><li><code>feature/feature_app/src/main/java/com/wkq/photo/feature/app/qrtransfer/QrTransferService.kt</code></li><li><code>feature/feature_app/src/main/res/values/feature_page_strings.xml</code></li></ul></section>
+      <a class="primary-action" href="../../../blog/de-DE/qr-dateiübertragung-in-der-nähe/">Read the related guide</a>
+    </article>
+  </main>
+  <footer>
+    <p>&copy; 2026 上海促动科技有限公司. Alle Rechte vorbehalten.</p>
+    <nav aria-label="Fußnavigation">
+      <a href="../../privacy.html">Datenschutz</a>
+      <a href="../../about.html">Unternehmen</a>
+      <a href="../../support.html">Support</a>
+    </nav>
+  </footer>
+</body>
+</html>

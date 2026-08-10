@@ -1,0 +1,56 @@
+schemaVersion: '1.0'
+locale: fr-FR
+pages:
+  /fr-FR/:
+    title: Batch Photo - flux photo pour Android
+    description: Batch Photo
+    primaryQuery: traitement photo par lots Android
+  /fr-FR/features/flux-par-lots/:
+    title: Flux par lots - Batch Photo
+    description: Organisez les opérations sur plusieurs photos et suivez la progression
+      des tâches.
+    primaryQuery: batch photo processing Android
+  /fr-FR/features/compresser-redimensionner-et-convertir/:
+    title: Compresser, redimensionner et convertir - Batch Photo
+    description: Configurez la taille, les dimensions, les proportions et les sorties
+      JPG, PNG ou WebP.
+    primaryQuery: compress photos on Android
+  /fr-FR/features/filigranes-photo/:
+    title: Filigranes photo - Batch Photo
+    description: Ajoutez un filigrane texte ou logo, réglez sa position et vérifiez
+      le résultat.
+    primaryQuery: add watermark to photos Android
+  /fr-FR/features/nettoyage-de-la-confidentialité/:
+    title: Nettoyage de la confidentialité - Batch Photo
+    description: Vérifiez et supprimez la localisation, l'appareil, la date, l'auteur
+      et les métadonnées EXIF.
+    primaryQuery: remove EXIF metadata Android
+  /fr-FR/features/masquer-les-informations-sensibles/:
+    title: Masquer les informations sensibles - Batch Photo
+    description: Détectez et masquez les visages, textes, QR codes et codes-barres
+      dans les images.
+    primaryQuery: blur private information in photo
+  /fr-FR/features/outils-photo-d-identité/:
+    title: Outils photo d'identité - Batch Photo
+    description: Préparez des portraits avec des arrière-plans, dimensions et mises
+      en page imprimées configurables.
+    primaryQuery: ID photo maker Android
+  /fr-FR/features/arrière-plan-de-portrait/:
+    title: Arrière-plan de portrait - Batch Photo
+    description: Détectez la personne sur l'appareil et remplacez l'arrière-plan qui
+      l'entoure.
+    primaryQuery: change portrait background Android
+  /fr-FR/features/outils-qr/:
+    title: Outils QR - Batch Photo
+    description: Créez, scannez, personnalisez et exportez des QR codes et des affiches.
+    primaryQuery: QR code maker Android
+  /fr-FR/features/renommage-zip-et-pdf-par-lots/:
+    title: Renommage, ZIP et PDF par lots - Batch Photo
+    description: Renommez des fichiers, créez des archives ZIP ou combinez des images
+      en PDF.
+    primaryQuery: batch rename photos Android
+  /fr-FR/features/transfert-de-fichiers-qr-à-proximité/:
+    title: Transfert de fichiers QR à proximité - Batch Photo
+    description: Associez deux téléphones Android proches avec un QR code temporaire
+      et transférez des fichiers.
+    primaryQuery: transfer photos between Android phones QR

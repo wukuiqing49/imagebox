@@ -1,0 +1,73 @@
+locale: "fr-FR"
+languageName: "Français"
+direction: "ltr"
+reviewStatus: "machine-draft"
+inheritFrom: "en-US"
+
+navigation:
+  primaryLabel: "Navigation principale"
+  footerLabel: "Navigation du pied de page"
+  home: "Accueil"
+  features: "Fonctions"
+  screenshots: "Captures"
+  support: "Assistance"
+  privacy: "Confidentialité"
+  about: "Entreprise"
+  blog: "Blog"
+  language: "Langue"
+  backToApp: "Retour à Batch Photo"
+
+common:
+  skipToContent: "Aller au contenu"
+  googlePlayCta: "Disponible sur Google Play"
+  availability: "Lien Google Play bientôt disponible"
+  rights: "Tous droits réservés."
+  notFoundTitle: "Page introuvable"
+  notFoundCopy: "La page demandée n'existe pas."
+  returnHome: "Retour à l'accueil"
+
+home:
+  pageTitle: "Batch Photo - flux photo pour Android"
+  metaDescription: "Compressez, redimensionnez, convertissez et nettoyez les métadonnées des photos sur Android, avec des outils de portrait, d'identité et de QR."
+  category: "Outils photo Android"
+  tagline: "Des flux photo par lots traités sur votre appareil."
+  shortDescription: "Sélectionnez des photos, configurez une tâche, vérifiez les résultats et exportez-les depuis l'appareil."
+  heroScreenshotAlt: "Interface Android de Batch Photo"
+  heroScreenshotCaption: "Espace de travail Batch Photo"
+  featuresHeading: "Un espace pour les tâches photo répétitives"
+  featuresIntro: "Fonctions vérifiées dans le projet Android actuel."
+  screenshotsHeading: "Voir l'application"
+  screenshotsIntro: "Captures sélectionnées de l'interface actuelle."
+  closingHeading: "Simplifiez votre prochaine série de photos"
+  closingCopy: "Batch Photo réunit les opérations d'image courantes dans un flux Android."
+  seoPrimaryQuery: "traitement photo par lots Android"
+  features:
+    batch-workflows: {name: "Flux par lots", description: "Organisez les opérations sur plusieurs photos et suivez la progression des tâches."}
+    compress-resize-convert: {name: "Compresser, redimensionner et convertir", description: "Configurez la taille, les dimensions, les proportions et les sorties JPG, PNG ou WebP."}
+    watermark: {name: "Filigranes photo", description: "Ajoutez un filigrane texte ou logo, réglez sa position et vérifiez le résultat."}
+    privacy-cleanup: {name: "Nettoyage de la confidentialité", description: "Vérifiez et supprimez la localisation, l'appareil, la date, l'auteur et les métadonnées EXIF."}
+    privacy-redaction: {name: "Masquer les informations sensibles", description: "Détectez et masquez les visages, textes, QR codes et codes-barres dans les images."}
+    id-photo: {name: "Outils photo d'identité", description: "Préparez des portraits avec des arrière-plans, dimensions et mises en page imprimées configurables."}
+    portrait-background: {name: "Arrière-plan de portrait", description: "Détectez la personne sur l'appareil et remplacez l'arrière-plan qui l'entoure."}
+    qr-tools: {name: "Outils QR", description: "Créez, scannez, personnalisez et exportez des QR codes et des affiches."}
+    file-utilities: {name: "Renommage, ZIP et PDF par lots", description: "Renommez des fichiers, créez des archives ZIP ou combinez des images en PDF."}
+    qr-transfer: {name: "Transfert de fichiers QR à proximité", description: "Associez deux téléphones Android proches avec un QR code temporaire et transférez des fichiers."}
+
+privacy:
+  pageTitle: "Confidentialité - Batch Photo"
+  metaDescription: "Comment Batch Photo traite les images, métadonnées, autorisations et transferts à proximité."
+  heading: "Politique de confidentialité"
+  lastUpdatedLabel: "Dernière mise à jour"
+  content:
+    - heading: "Traitement des données"
+      paragraphs:
+        - "Le traitement courant des images est effectué sur l'appareil. Les fichiers ne quittent l'appareil que lorsque vous choisissez de les partager ou de les transférer."
+
+support:
+  pageTitle: "Assistance - Batch Photo"
+  metaDescription: "Aide concernant le traitement, l'exportation et les autorisations de Batch Photo."
+  heading: "Assistance Batch Photo"
+  intro: "Consultez les informations sur le traitement, les exportations et les autorisations."
+  contactHeading: "Contacter l'assistance"
+  contactCopy: "Indiquez la version de l'application et une courte description du problème."
+  contactCta: "Envoyer un e-mail"

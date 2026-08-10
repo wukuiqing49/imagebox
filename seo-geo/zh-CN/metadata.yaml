@@ -4,7 +4,7 @@ pages:
   /zh-CN/:
     title: Batch Photo - Android 批量图片处理工作台
     description: 在 Android 上完成批量压缩、尺寸调整、格式转换、隐私清理、证件照、人像背景和二维码处理。
-    primaryQuery: 集中处理重复的图片任务
+    primaryQuery: batch photo processing
   /zh-CN/features/批处理工作流/:
     title: 批处理工作流 - Batch Photo
     description: 为多张图片组织处理操作，并持续查看任务进度。

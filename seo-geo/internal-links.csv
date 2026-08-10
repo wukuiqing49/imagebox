@@ -59,3 +59,183 @@ zh-CN,/blog/zh-CN/批量重命名-zip-与-pdf/,/zh-CN/features/批量重命名-z
 zh-CN,/zh-CN/,/zh-CN/features/附近二维码文件传输/,附近二维码文件传输,home feature discovery
 zh-CN,/zh-CN/features/附近二维码文件传输/,/blog/zh-CN/附近二维码文件传输/,附近二维码文件传输,task education
 zh-CN,/blog/zh-CN/附近二维码文件传输/,/zh-CN/features/附近二维码文件传输/,附近二维码文件传输,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/一括処理ワークフロー/,一括処理ワークフロー,home feature discovery
+ja-JP,/ja-JP/features/一括処理ワークフロー/,/blog/ja-JP/一括処理ワークフロー/,一括処理ワークフロー,task education
+ja-JP,/blog/ja-JP/一括処理ワークフロー/,/ja-JP/features/一括処理ワークフロー/,一括処理ワークフロー,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/圧縮-サイズ変更-変換/,圧縮・サイズ変更・変換,home feature discovery
+ja-JP,/ja-JP/features/圧縮-サイズ変更-変換/,/blog/ja-JP/圧縮-サイズ変更-変換/,圧縮・サイズ変更・変換,task education
+ja-JP,/blog/ja-JP/圧縮-サイズ変更-変換/,/ja-JP/features/圧縮-サイズ変更-変換/,圧縮・サイズ変更・変換,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/写真の透かし/,写真の透かし,home feature discovery
+ja-JP,/ja-JP/features/写真の透かし/,/blog/ja-JP/写真の透かし/,写真の透かし,task education
+ja-JP,/blog/ja-JP/写真の透かし/,/ja-JP/features/写真の透かし/,写真の透かし,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/写真のプライバシー整理/,写真のプライバシー整理,home feature discovery
+ja-JP,/ja-JP/features/写真のプライバシー整理/,/blog/ja-JP/写真のプライバシー整理/,写真のプライバシー整理,task education
+ja-JP,/blog/ja-JP/写真のプライバシー整理/,/ja-JP/features/写真のプライバシー整理/,写真のプライバシー整理,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/機密情報の隠し処理/,機密情報の隠し処理,home feature discovery
+ja-JP,/ja-JP/features/機密情報の隠し処理/,/blog/ja-JP/機密情報の隠し処理/,機密情報の隠し処理,task education
+ja-JP,/blog/ja-JP/機密情報の隠し処理/,/ja-JP/features/機密情報の隠し処理/,機密情報の隠し処理,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/証明写真ツール/,証明写真ツール,home feature discovery
+ja-JP,/ja-JP/features/証明写真ツール/,/blog/ja-JP/証明写真ツール/,証明写真ツール,task education
+ja-JP,/blog/ja-JP/証明写真ツール/,/ja-JP/features/証明写真ツール/,証明写真ツール,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/人物写真の背景変更/,人物写真の背景変更,home feature discovery
+ja-JP,/ja-JP/features/人物写真の背景変更/,/blog/ja-JP/人物写真の背景変更/,人物写真の背景変更,task education
+ja-JP,/blog/ja-JP/人物写真の背景変更/,/ja-JP/features/人物写真の背景変更/,人物写真の背景変更,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/qr-ツール/,QR ツール,home feature discovery
+ja-JP,/ja-JP/features/qr-ツール/,/blog/ja-JP/qr-ツール/,QR ツール,task education
+ja-JP,/blog/ja-JP/qr-ツール/,/ja-JP/features/qr-ツール/,QR ツール,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/一括名前変更-zip-pdf/,一括名前変更・ZIP・PDF,home feature discovery
+ja-JP,/ja-JP/features/一括名前変更-zip-pdf/,/blog/ja-JP/一括名前変更-zip-pdf/,一括名前変更・ZIP・PDF,task education
+ja-JP,/blog/ja-JP/一括名前変更-zip-pdf/,/ja-JP/features/一括名前変更-zip-pdf/,一括名前変更・ZIP・PDF,feature verification
+ja-JP,/ja-JP/,/ja-JP/features/近距離-qr-ファイル転送/,近距離 QR ファイル転送,home feature discovery
+ja-JP,/ja-JP/features/近距離-qr-ファイル転送/,/blog/ja-JP/近距離-qr-ファイル転送/,近距離 QR ファイル転送,task education
+ja-JP,/blog/ja-JP/近距離-qr-ファイル転送/,/ja-JP/features/近距離-qr-ファイル転送/,近距離 QR ファイル転送,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/일괄-처리-작업-흐름/,일괄 처리 작업 흐름,home feature discovery
+ko-KR,/ko-KR/features/일괄-처리-작업-흐름/,/blog/ko-KR/일괄-처리-작업-흐름/,일괄 처리 작업 흐름,task education
+ko-KR,/blog/ko-KR/일괄-처리-작업-흐름/,/ko-KR/features/일괄-처리-작업-흐름/,일괄 처리 작업 흐름,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/압축-크기-조정-변환/,압축·크기 조정·변환,home feature discovery
+ko-KR,/ko-KR/features/압축-크기-조정-변환/,/blog/ko-KR/압축-크기-조정-변환/,압축·크기 조정·변환,task education
+ko-KR,/blog/ko-KR/압축-크기-조정-변환/,/ko-KR/features/압축-크기-조정-변환/,압축·크기 조정·변환,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/사진-워터마크/,사진 워터마크,home feature discovery
+ko-KR,/ko-KR/features/사진-워터마크/,/blog/ko-KR/사진-워터마크/,사진 워터마크,task education
+ko-KR,/blog/ko-KR/사진-워터마크/,/ko-KR/features/사진-워터마크/,사진 워터마크,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/사진-개인정보-정리/,사진 개인정보 정리,home feature discovery
+ko-KR,/ko-KR/features/사진-개인정보-정리/,/blog/ko-KR/사진-개인정보-정리/,사진 개인정보 정리,task education
+ko-KR,/blog/ko-KR/사진-개인정보-정리/,/ko-KR/features/사진-개인정보-정리/,사진 개인정보 정리,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/민감-정보-가리기/,민감 정보 가리기,home feature discovery
+ko-KR,/ko-KR/features/민감-정보-가리기/,/blog/ko-KR/민감-정보-가리기/,민감 정보 가리기,task education
+ko-KR,/blog/ko-KR/민감-정보-가리기/,/ko-KR/features/민감-정보-가리기/,민감 정보 가리기,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/증명사진-도구/,증명사진 도구,home feature discovery
+ko-KR,/ko-KR/features/증명사진-도구/,/blog/ko-KR/증명사진-도구/,증명사진 도구,task education
+ko-KR,/blog/ko-KR/증명사진-도구/,/ko-KR/features/증명사진-도구/,증명사진 도구,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/인물-배경-교체/,인물 배경 교체,home feature discovery
+ko-KR,/ko-KR/features/인물-배경-교체/,/blog/ko-KR/인물-배경-교체/,인물 배경 교체,task education
+ko-KR,/blog/ko-KR/인물-배경-교체/,/ko-KR/features/인물-배경-교체/,인물 배경 교체,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/qr-도구/,QR 도구,home feature discovery
+ko-KR,/ko-KR/features/qr-도구/,/blog/ko-KR/qr-도구/,QR 도구,task education
+ko-KR,/blog/ko-KR/qr-도구/,/ko-KR/features/qr-도구/,QR 도구,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/일괄-이름-변경-zip-pdf/,일괄 이름 변경·ZIP·PDF,home feature discovery
+ko-KR,/ko-KR/features/일괄-이름-변경-zip-pdf/,/blog/ko-KR/일괄-이름-변경-zip-pdf/,일괄 이름 변경·ZIP·PDF,task education
+ko-KR,/blog/ko-KR/일괄-이름-변경-zip-pdf/,/ko-KR/features/일괄-이름-변경-zip-pdf/,일괄 이름 변경·ZIP·PDF,feature verification
+ko-KR,/ko-KR/,/ko-KR/features/근거리-qr-파일-전송/,근거리 QR 파일 전송,home feature discovery
+ko-KR,/ko-KR/features/근거리-qr-파일-전송/,/blog/ko-KR/근거리-qr-파일-전송/,근거리 QR 파일 전송,task education
+ko-KR,/blog/ko-KR/근거리-qr-파일-전송/,/ko-KR/features/근거리-qr-파일-전송/,근거리 QR 파일 전송,feature verification
+es-ES,/es-ES/,/es-ES/features/flujos-por-lotes/,Flujos por lotes,home feature discovery
+es-ES,/es-ES/features/flujos-por-lotes/,/blog/es-ES/flujos-por-lotes/,Flujos por lotes,task education
+es-ES,/blog/es-ES/flujos-por-lotes/,/es-ES/features/flujos-por-lotes/,Flujos por lotes,feature verification
+es-ES,/es-ES/,/es-ES/features/comprimir-cambiar-tamaño-y-convertir/,"Comprimir, cambiar tamaño y convertir",home feature discovery
+es-ES,/es-ES/features/comprimir-cambiar-tamaño-y-convertir/,/blog/es-ES/comprimir-cambiar-tamaño-y-convertir/,"Comprimir, cambiar tamaño y convertir",task education
+es-ES,/blog/es-ES/comprimir-cambiar-tamaño-y-convertir/,/es-ES/features/comprimir-cambiar-tamaño-y-convertir/,"Comprimir, cambiar tamaño y convertir",feature verification
+es-ES,/es-ES/,/es-ES/features/marcas-de-agua/,Marcas de agua,home feature discovery
+es-ES,/es-ES/features/marcas-de-agua/,/blog/es-ES/marcas-de-agua/,Marcas de agua,task education
+es-ES,/blog/es-ES/marcas-de-agua/,/es-ES/features/marcas-de-agua/,Marcas de agua,feature verification
+es-ES,/es-ES/,/es-ES/features/limpieza-de-privacidad/,Limpieza de privacidad,home feature discovery
+es-ES,/es-ES/features/limpieza-de-privacidad/,/blog/es-ES/limpieza-de-privacidad/,Limpieza de privacidad,task education
+es-ES,/blog/es-ES/limpieza-de-privacidad/,/es-ES/features/limpieza-de-privacidad/,Limpieza de privacidad,feature verification
+es-ES,/es-ES/,/es-ES/features/ocultar-información-sensible/,Ocultar información sensible,home feature discovery
+es-ES,/es-ES/features/ocultar-información-sensible/,/blog/es-ES/ocultar-información-sensible/,Ocultar información sensible,task education
+es-ES,/blog/es-ES/ocultar-información-sensible/,/es-ES/features/ocultar-información-sensible/,Ocultar información sensible,feature verification
+es-ES,/es-ES/,/es-ES/features/herramientas-para-fotos-de-documento/,Herramientas para fotos de documento,home feature discovery
+es-ES,/es-ES/features/herramientas-para-fotos-de-documento/,/blog/es-ES/herramientas-para-fotos-de-documento/,Herramientas para fotos de documento,task education
+es-ES,/blog/es-ES/herramientas-para-fotos-de-documento/,/es-ES/features/herramientas-para-fotos-de-documento/,Herramientas para fotos de documento,feature verification
+es-ES,/es-ES/,/es-ES/features/cambiar-fondos-de-retrato/,Cambiar fondos de retrato,home feature discovery
+es-ES,/es-ES/features/cambiar-fondos-de-retrato/,/blog/es-ES/cambiar-fondos-de-retrato/,Cambiar fondos de retrato,task education
+es-ES,/blog/es-ES/cambiar-fondos-de-retrato/,/es-ES/features/cambiar-fondos-de-retrato/,Cambiar fondos de retrato,feature verification
+es-ES,/es-ES/,/es-ES/features/herramientas-qr/,Herramientas QR,home feature discovery
+es-ES,/es-ES/features/herramientas-qr/,/blog/es-ES/herramientas-qr/,Herramientas QR,task education
+es-ES,/blog/es-ES/herramientas-qr/,/es-ES/features/herramientas-qr/,Herramientas QR,feature verification
+es-ES,/es-ES/,/es-ES/features/renombrar-zip-y-pdf-por-lotes/,"Renombrar, ZIP y PDF por lotes",home feature discovery
+es-ES,/es-ES/features/renombrar-zip-y-pdf-por-lotes/,/blog/es-ES/renombrar-zip-y-pdf-por-lotes/,"Renombrar, ZIP y PDF por lotes",task education
+es-ES,/blog/es-ES/renombrar-zip-y-pdf-por-lotes/,/es-ES/features/renombrar-zip-y-pdf-por-lotes/,"Renombrar, ZIP y PDF por lotes",feature verification
+es-ES,/es-ES/,/es-ES/features/transferencia-de-archivos-por-qr-cercano/,Transferencia de archivos por QR cercano,home feature discovery
+es-ES,/es-ES/features/transferencia-de-archivos-por-qr-cercano/,/blog/es-ES/transferencia-de-archivos-por-qr-cercano/,Transferencia de archivos por QR cercano,task education
+es-ES,/blog/es-ES/transferencia-de-archivos-por-qr-cercano/,/es-ES/features/transferencia-de-archivos-por-qr-cercano/,Transferencia de archivos por QR cercano,feature verification
+fr-FR,/fr-FR/,/fr-FR/features/flux-par-lots/,Flux par lots,home feature discovery
+fr-FR,/fr-FR/features/flux-par-lots/,/blog/fr-FR/flux-par-lots/,Flux par lots,task education
+fr-FR,/blog/fr-FR/flux-par-lots/,/fr-FR/features/flux-par-lots/,Flux par lots,feature verification
+fr-FR,/fr-FR/,/fr-FR/features/compresser-redimensionner-et-convertir/,"Compresser, redimensionner et convertir",home feature discovery
+fr-FR,/fr-FR/features/compresser-redimensionner-et-convertir/,/blog/fr-FR/compresser-redimensionner-et-convertir/,"Compresser, redimensionner et convertir",task education
+fr-FR,/blog/fr-FR/compresser-redimensionner-et-convertir/,/fr-FR/features/compresser-redimensionner-et-convertir/,"Compresser, redimensionner et convertir",feature verification
+fr-FR,/fr-FR/,/fr-FR/features/filigranes-photo/,Filigranes photo,home feature discovery
+fr-FR,/fr-FR/features/filigranes-photo/,/blog/fr-FR/filigranes-photo/,Filigranes photo,task education
+fr-FR,/blog/fr-FR/filigranes-photo/,/fr-FR/features/filigranes-photo/,Filigranes photo,feature verification
+fr-FR,/fr-FR/,/fr-FR/features/nettoyage-de-la-confidentialité/,Nettoyage de la confidentialité,home feature discovery
+fr-FR,/fr-FR/features/nettoyage-de-la-confidentialité/,/blog/fr-FR/nettoyage-de-la-confidentialité/,Nettoyage de la confidentialité,task education
+fr-FR,/blog/fr-FR/nettoyage-de-la-confidentialité/,/fr-FR/features/nettoyage-de-la-confidentialité/,Nettoyage de la confidentialité,feature verification
+fr-FR,/fr-FR/,/fr-FR/features/masquer-les-informations-sensibles/,Masquer les informations sensibles,home feature discovery
+fr-FR,/fr-FR/features/masquer-les-informations-sensibles/,/blog/fr-FR/masquer-les-informations-sensibles/,Masquer les informations sensibles,task education
+fr-FR,/blog/fr-FR/masquer-les-informations-sensibles/,/fr-FR/features/masquer-les-informations-sensibles/,Masquer les informations sensibles,feature verification
+fr-FR,/fr-FR/,/fr-FR/features/outils-photo-d-identité/,Outils photo d'identité,home feature discovery
+fr-FR,/fr-FR/features/outils-photo-d-identité/,/blog/fr-FR/outils-photo-d-identité/,Outils photo d'identité,task education
+fr-FR,/blog/fr-FR/outils-photo-d-identité/,/fr-FR/features/outils-photo-d-identité/,Outils photo d'identité,feature verification
+fr-FR,/fr-FR/,/fr-FR/features/arrière-plan-de-portrait/,Arrière-plan de portrait,home feature discovery
+fr-FR,/fr-FR/features/arrière-plan-de-portrait/,/blog/fr-FR/arrière-plan-de-portrait/,Arrière-plan de portrait,task education
+fr-FR,/blog/fr-FR/arrière-plan-de-portrait/,/fr-FR/features/arrière-plan-de-portrait/,Arrière-plan de portrait,feature verification
+fr-FR,/fr-FR/,/fr-FR/features/outils-qr/,Outils QR,home feature discovery
+fr-FR,/fr-FR/features/outils-qr/,/blog/fr-FR/outils-qr/,Outils QR,task education
+fr-FR,/blog/fr-FR/outils-qr/,/fr-FR/features/outils-qr/,Outils QR,feature verification
+fr-FR,/fr-FR/,/fr-FR/features/renommage-zip-et-pdf-par-lots/,"Renommage, ZIP et PDF par lots",home feature discovery
+fr-FR,/fr-FR/features/renommage-zip-et-pdf-par-lots/,/blog/fr-FR/renommage-zip-et-pdf-par-lots/,"Renommage, ZIP et PDF par lots",task education
+fr-FR,/blog/fr-FR/renommage-zip-et-pdf-par-lots/,/fr-FR/features/renommage-zip-et-pdf-par-lots/,"Renommage, ZIP et PDF par lots",feature verification
+fr-FR,/fr-FR/,/fr-FR/features/transfert-de-fichiers-qr-à-proximité/,Transfert de fichiers QR à proximité,home feature discovery
+fr-FR,/fr-FR/features/transfert-de-fichiers-qr-à-proximité/,/blog/fr-FR/transfert-de-fichiers-qr-à-proximité/,Transfert de fichiers QR à proximité,task education
+fr-FR,/blog/fr-FR/transfert-de-fichiers-qr-à-proximité/,/fr-FR/features/transfert-de-fichiers-qr-à-proximité/,Transfert de fichiers QR à proximité,feature verification
+de-DE,/de-DE/,/de-DE/features/stapelverarbeitungs-workflows/,Stapelverarbeitungs-Workflows,home feature discovery
+de-DE,/de-DE/features/stapelverarbeitungs-workflows/,/blog/de-DE/stapelverarbeitungs-workflows/,Stapelverarbeitungs-Workflows,task education
+de-DE,/blog/de-DE/stapelverarbeitungs-workflows/,/de-DE/features/stapelverarbeitungs-workflows/,Stapelverarbeitungs-Workflows,feature verification
+de-DE,/de-DE/,/de-DE/features/komprimieren-skalieren-und-konvertieren/,"Komprimieren, skalieren und konvertieren",home feature discovery
+de-DE,/de-DE/features/komprimieren-skalieren-und-konvertieren/,/blog/de-DE/komprimieren-skalieren-und-konvertieren/,"Komprimieren, skalieren und konvertieren",task education
+de-DE,/blog/de-DE/komprimieren-skalieren-und-konvertieren/,/de-DE/features/komprimieren-skalieren-und-konvertieren/,"Komprimieren, skalieren und konvertieren",feature verification
+de-DE,/de-DE/,/de-DE/features/foto-wasserzeichen/,Foto-Wasserzeichen,home feature discovery
+de-DE,/de-DE/features/foto-wasserzeichen/,/blog/de-DE/foto-wasserzeichen/,Foto-Wasserzeichen,task education
+de-DE,/blog/de-DE/foto-wasserzeichen/,/de-DE/features/foto-wasserzeichen/,Foto-Wasserzeichen,feature verification
+de-DE,/de-DE/,/de-DE/features/datenschutzbereinigung-für-fotos/,Datenschutzbereinigung für Fotos,home feature discovery
+de-DE,/de-DE/features/datenschutzbereinigung-für-fotos/,/blog/de-DE/datenschutzbereinigung-für-fotos/,Datenschutzbereinigung für Fotos,task education
+de-DE,/blog/de-DE/datenschutzbereinigung-für-fotos/,/de-DE/features/datenschutzbereinigung-für-fotos/,Datenschutzbereinigung für Fotos,feature verification
+de-DE,/de-DE/,/de-DE/features/sensible-informationen-abdecken/,Sensible Informationen abdecken,home feature discovery
+de-DE,/de-DE/features/sensible-informationen-abdecken/,/blog/de-DE/sensible-informationen-abdecken/,Sensible Informationen abdecken,task education
+de-DE,/blog/de-DE/sensible-informationen-abdecken/,/de-DE/features/sensible-informationen-abdecken/,Sensible Informationen abdecken,feature verification
+de-DE,/de-DE/,/de-DE/features/passfoto-werkzeuge/,Passfoto-Werkzeuge,home feature discovery
+de-DE,/de-DE/features/passfoto-werkzeuge/,/blog/de-DE/passfoto-werkzeuge/,Passfoto-Werkzeuge,task education
+de-DE,/blog/de-DE/passfoto-werkzeuge/,/de-DE/features/passfoto-werkzeuge/,Passfoto-Werkzeuge,feature verification
+de-DE,/de-DE/,/de-DE/features/porträthintergrund-ändern/,Porträthintergrund ändern,home feature discovery
+de-DE,/de-DE/features/porträthintergrund-ändern/,/blog/de-DE/porträthintergrund-ändern/,Porträthintergrund ändern,task education
+de-DE,/blog/de-DE/porträthintergrund-ändern/,/de-DE/features/porträthintergrund-ändern/,Porträthintergrund ändern,feature verification
+de-DE,/de-DE/,/de-DE/features/qr-werkzeuge/,QR-Werkzeuge,home feature discovery
+de-DE,/de-DE/features/qr-werkzeuge/,/blog/de-DE/qr-werkzeuge/,QR-Werkzeuge,task education
+de-DE,/blog/de-DE/qr-werkzeuge/,/de-DE/features/qr-werkzeuge/,QR-Werkzeuge,feature verification
+de-DE,/de-DE/,/de-DE/features/stapel-umbenennung-zip-und-pdf/,"Stapel-Umbenennung, ZIP und PDF",home feature discovery
+de-DE,/de-DE/features/stapel-umbenennung-zip-und-pdf/,/blog/de-DE/stapel-umbenennung-zip-und-pdf/,"Stapel-Umbenennung, ZIP und PDF",task education
+de-DE,/blog/de-DE/stapel-umbenennung-zip-und-pdf/,/de-DE/features/stapel-umbenennung-zip-und-pdf/,"Stapel-Umbenennung, ZIP und PDF",feature verification
+de-DE,/de-DE/,/de-DE/features/qr-dateiübertragung-in-der-nähe/,QR-Dateiübertragung in der Nähe,home feature discovery
+de-DE,/de-DE/features/qr-dateiübertragung-in-der-nähe/,/blog/de-DE/qr-dateiübertragung-in-der-nähe/,QR-Dateiübertragung in der Nähe,task education
+de-DE,/blog/de-DE/qr-dateiübertragung-in-der-nähe/,/de-DE/features/qr-dateiübertragung-in-der-nähe/,QR-Dateiübertragung in der Nähe,feature verification
+pt-BR,/pt-BR/,/pt-BR/features/fluxos-em-lote/,Fluxos em lote,home feature discovery
+pt-BR,/pt-BR/features/fluxos-em-lote/,/blog/pt-BR/fluxos-em-lote/,Fluxos em lote,task education
+pt-BR,/blog/pt-BR/fluxos-em-lote/,/pt-BR/features/fluxos-em-lote/,Fluxos em lote,feature verification
+pt-BR,/pt-BR/,/pt-BR/features/comprimir-redimensionar-e-converter/,"Comprimir, redimensionar e converter",home feature discovery
+pt-BR,/pt-BR/features/comprimir-redimensionar-e-converter/,/blog/pt-BR/comprimir-redimensionar-e-converter/,"Comprimir, redimensionar e converter",task education
+pt-BR,/blog/pt-BR/comprimir-redimensionar-e-converter/,/pt-BR/features/comprimir-redimensionar-e-converter/,"Comprimir, redimensionar e converter",feature verification
+pt-BR,/pt-BR/,/pt-BR/features/marca-d-água-em-fotos/,Marca-d'água em fotos,home feature discovery
+pt-BR,/pt-BR/features/marca-d-água-em-fotos/,/blog/pt-BR/marca-d-água-em-fotos/,Marca-d'água em fotos,task education
+pt-BR,/blog/pt-BR/marca-d-água-em-fotos/,/pt-BR/features/marca-d-água-em-fotos/,Marca-d'água em fotos,feature verification
+pt-BR,/pt-BR/,/pt-BR/features/limpeza-de-privacidade/,Limpeza de privacidade,home feature discovery
+pt-BR,/pt-BR/features/limpeza-de-privacidade/,/blog/pt-BR/limpeza-de-privacidade/,Limpeza de privacidade,task education
+pt-BR,/blog/pt-BR/limpeza-de-privacidade/,/pt-BR/features/limpeza-de-privacidade/,Limpeza de privacidade,feature verification
+pt-BR,/pt-BR/,/pt-BR/features/ocultar-informações-sensíveis/,Ocultar informações sensíveis,home feature discovery
+pt-BR,/pt-BR/features/ocultar-informações-sensíveis/,/blog/pt-BR/ocultar-informações-sensíveis/,Ocultar informações sensíveis,task education
+pt-BR,/blog/pt-BR/ocultar-informações-sensíveis/,/pt-BR/features/ocultar-informações-sensíveis/,Ocultar informações sensíveis,feature verification
+pt-BR,/pt-BR/,/pt-BR/features/ferramentas-de-foto-para-documentos/,Ferramentas de foto para documentos,home feature discovery
+pt-BR,/pt-BR/features/ferramentas-de-foto-para-documentos/,/blog/pt-BR/ferramentas-de-foto-para-documentos/,Ferramentas de foto para documentos,task education
+pt-BR,/blog/pt-BR/ferramentas-de-foto-para-documentos/,/pt-BR/features/ferramentas-de-foto-para-documentos/,Ferramentas de foto para documentos,feature verification
+pt-BR,/pt-BR/,/pt-BR/features/troca-de-fundo-de-retrato/,Troca de fundo de retrato,home feature discovery
+pt-BR,/pt-BR/features/troca-de-fundo-de-retrato/,/blog/pt-BR/troca-de-fundo-de-retrato/,Troca de fundo de retrato,task education
+pt-BR,/blog/pt-BR/troca-de-fundo-de-retrato/,/pt-BR/features/troca-de-fundo-de-retrato/,Troca de fundo de retrato,feature verification
+pt-BR,/pt-BR/,/pt-BR/features/ferramentas-qr/,Ferramentas QR,home feature discovery
+pt-BR,/pt-BR/features/ferramentas-qr/,/blog/pt-BR/ferramentas-qr/,Ferramentas QR,task education
+pt-BR,/blog/pt-BR/ferramentas-qr/,/pt-BR/features/ferramentas-qr/,Ferramentas QR,feature verification
+pt-BR,/pt-BR/,/pt-BR/features/renomear-zip-e-pdf-em-lote/,"Renomear, ZIP e PDF em lote",home feature discovery
+pt-BR,/pt-BR/features/renomear-zip-e-pdf-em-lote/,/blog/pt-BR/renomear-zip-e-pdf-em-lote/,"Renomear, ZIP e PDF em lote",task education
+pt-BR,/blog/pt-BR/renomear-zip-e-pdf-em-lote/,/pt-BR/features/renomear-zip-e-pdf-em-lote/,"Renomear, ZIP e PDF em lote",feature verification
+pt-BR,/pt-BR/,/pt-BR/features/transferência-de-arquivos-por-qr-próximo/,Transferência de arquivos por QR próximo,home feature discovery
+pt-BR,/pt-BR/features/transferência-de-arquivos-por-qr-próximo/,/blog/pt-BR/transferência-de-arquivos-por-qr-próximo/,Transferência de arquivos por QR próximo,task education
+pt-BR,/blog/pt-BR/transferência-de-arquivos-por-qr-próximo/,/pt-BR/features/transferência-de-arquivos-por-qr-próximo/,Transferência de arquivos por QR próximo,feature verification

@@ -1,0 +1,53 @@
+schemaVersion: '1.0'
+locale: de-DE
+pages:
+  /de-DE/:
+    title: Batch Photo - Fotoworkflows für Android
+    description: Batch Photo
+    primaryQuery: Fotos stapelweise bearbeiten Android
+  /de-DE/features/stapelverarbeitungs-workflows/:
+    title: Stapelverarbeitungs-Workflows - Batch Photo
+    description: Mehrere Fotos gemeinsam bearbeiten und den Fortschritt der Aufgaben
+      verfolgen.
+    primaryQuery: batch photo processing Android
+  /de-DE/features/komprimieren-skalieren-und-konvertieren/:
+    title: Komprimieren, skalieren und konvertieren - Batch Photo
+    description: Dateigröße, Maße, Seitenverhältnis und JPG-, PNG- oder WebP-Ausgabe
+      konfigurieren.
+    primaryQuery: compress photos on Android
+  /de-DE/features/foto-wasserzeichen/:
+    title: Foto-Wasserzeichen - Batch Photo
+    description: Text- oder Logo-Wasserzeichen hinzufügen, positionieren und vor dem
+      Export prüfen.
+    primaryQuery: add watermark to photos Android
+  /de-DE/features/datenschutzbereinigung-für-fotos/:
+    title: Datenschutzbereinigung für Fotos - Batch Photo
+    description: Standort, Gerät, Zeit, Autor und EXIF-Metadaten vor dem Export prüfen
+      und entfernen.
+    primaryQuery: remove EXIF metadata Android
+  /de-DE/features/sensible-informationen-abdecken/:
+    title: Sensible Informationen abdecken - Batch Photo
+    description: Gesichter, Text, QR-Codes und Barcodes in Bildern erkennen und abdecken.
+    primaryQuery: blur private information in photo
+  /de-DE/features/passfoto-werkzeuge/:
+    title: Passfoto-Werkzeuge - Batch Photo
+    description: Porträts mit wählbarem Hintergrund, Maßen und Drucklayouts vorbereiten.
+    primaryQuery: ID photo maker Android
+  /de-DE/features/porträthintergrund-ändern/:
+    title: Porträthintergrund ändern - Batch Photo
+    description: Personen auf dem Gerät erkennen und den umgebenden Hintergrund ersetzen.
+    primaryQuery: change portrait background Android
+  /de-DE/features/qr-werkzeuge/:
+    title: QR-Werkzeuge - Batch Photo
+    description: QR-Codes und Poster erstellen, scannen, anpassen und exportieren.
+    primaryQuery: QR code maker Android
+  /de-DE/features/stapel-umbenennung-zip-und-pdf/:
+    title: Stapel-Umbenennung, ZIP und PDF - Batch Photo
+    description: Dateien umbenennen, ZIP-Archive erstellen oder Bilder zu einer PDF
+      zusammenführen.
+    primaryQuery: batch rename photos Android
+  /de-DE/features/qr-dateiübertragung-in-der-nähe/:
+    title: QR-Dateiübertragung in der Nähe - Batch Photo
+    description: Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden
+      und Dateien übertragen.
+    primaryQuery: transfer photos between Android phones QR

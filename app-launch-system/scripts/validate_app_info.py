@@ -116,17 +116,17 @@ def errors_for(path: Path) -> list[str]:
         if value and not LOCALE.fullmatch(value):
             errors.append(f"invalid languages.{key}: {value}")
     source_locale = scalar(language_block, "source")
-    for key in ("targets", "availableInApp"):
+    for key in ("targets", "websiteTargets", "availableInApp"):
         locales = list_scalars(language_block, key)
         for locale in locales:
             if not LOCALE.fullmatch(locale):
                 errors.append(f"invalid languages.{key} locale: {locale}")
         if len(locales) != len(set(locales)):
             errors.append(f"languages.{key} contains duplicate locales")
-        if key == "targets" and source_locale in locales:
-            errors.append("languages.targets must not repeat languages.source")
+        if key in {"targets", "websiteTargets"} and source_locale in locales:
+            errors.append(f"languages.{key} must not repeat languages.source")
 
-    for key in ("googlePlayUrl", "websiteUrl"):
+    for key in ("googlePlayUrl", "videoUrl", "websiteUrl"):
         value = scalar(text, key)
         if value and not URL.fullmatch(value):
             errors.append(f"invalid {key}: {value}")

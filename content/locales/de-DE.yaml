@@ -1,0 +1,73 @@
+locale: "de-DE"
+languageName: "Deutsch"
+direction: "ltr"
+reviewStatus: "machine-draft"
+inheritFrom: "en-US"
+
+navigation:
+  primaryLabel: "Hauptnavigation"
+  footerLabel: "Fußnavigation"
+  home: "Startseite"
+  features: "Funktionen"
+  screenshots: "Screenshots"
+  support: "Support"
+  privacy: "Datenschutz"
+  about: "Unternehmen"
+  blog: "Blog"
+  language: "Sprache"
+  backToApp: "Zurück zu Batch Photo"
+
+common:
+  skipToContent: "Zum Inhalt springen"
+  googlePlayCta: "Bei Google Play erhältlich"
+  availability: "Google-Play-Link folgt"
+  rights: "Alle Rechte vorbehalten."
+  notFoundTitle: "Seite nicht gefunden"
+  notFoundCopy: "Die angeforderte Seite existiert nicht."
+  returnHome: "Zur Startseite"
+
+home:
+  pageTitle: "Batch Photo - Fotoworkflows für Android"
+  metaDescription: "Fotos auf Android stapelweise komprimieren, skalieren, konvertieren und Metadaten bereinigen, mit Porträt-, Passfoto- und QR-Werkzeugen."
+  category: "Android-Fotowerkzeuge"
+  tagline: "Stapelverarbeitung für Fotos direkt auf deinem Gerät."
+  shortDescription: "Fotos auswählen, Aufgabe konfigurieren, Ergebnisse prüfen und direkt vom Gerät exportieren."
+  heroScreenshotAlt: "Batch-Photo-Oberfläche auf Android"
+  heroScreenshotCaption: "Batch-Photo-Arbeitsbereich"
+  featuresHeading: "Ein Arbeitsbereich für wiederkehrende Fotoaufgaben"
+  featuresIntro: "Funktionen, die im aktuellen Android-Projekt verifiziert wurden."
+  screenshotsHeading: "Die App ansehen"
+  screenshotsIntro: "Ausgewählte Screenshots aus der aktuellen Oberfläche."
+  closingHeading: "Die nächste Fotoserie einfacher erledigen"
+  closingCopy: "Batch Photo bündelt häufige Bildbearbeitungen in einem Android-Workflow."
+  seoPrimaryQuery: "Fotos stapelweise bearbeiten Android"
+  features:
+    batch-workflows: {name: "Stapelverarbeitungs-Workflows", description: "Mehrere Fotos gemeinsam bearbeiten und den Fortschritt der Aufgaben verfolgen."}
+    compress-resize-convert: {name: "Komprimieren, skalieren und konvertieren", description: "Dateigröße, Maße, Seitenverhältnis und JPG-, PNG- oder WebP-Ausgabe konfigurieren."}
+    watermark: {name: "Foto-Wasserzeichen", description: "Text- oder Logo-Wasserzeichen hinzufügen, positionieren und vor dem Export prüfen."}
+    privacy-cleanup: {name: "Datenschutzbereinigung für Fotos", description: "Standort, Gerät, Zeit, Autor und EXIF-Metadaten vor dem Export prüfen und entfernen."}
+    privacy-redaction: {name: "Sensible Informationen abdecken", description: "Gesichter, Text, QR-Codes und Barcodes in Bildern erkennen und abdecken."}
+    id-photo: {name: "Passfoto-Werkzeuge", description: "Porträts mit wählbarem Hintergrund, Maßen und Drucklayouts vorbereiten."}
+    portrait-background: {name: "Porträthintergrund ändern", description: "Personen auf dem Gerät erkennen und den umgebenden Hintergrund ersetzen."}
+    qr-tools: {name: "QR-Werkzeuge", description: "QR-Codes und Poster erstellen, scannen, anpassen und exportieren."}
+    file-utilities: {name: "Stapel-Umbenennung, ZIP und PDF", description: "Dateien umbenennen, ZIP-Archive erstellen oder Bilder zu einer PDF zusammenführen."}
+    qr-transfer: {name: "QR-Dateiübertragung in der Nähe", description: "Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden und Dateien übertragen."}
+
+privacy:
+  pageTitle: "Datenschutz - Batch Photo"
+  metaDescription: "Wie Batch Photo Bilder, Metadaten, Berechtigungen und Übertragungen in der Nähe verarbeitet."
+  heading: "Datenschutzerklärung"
+  lastUpdatedLabel: "Zuletzt aktualisiert"
+  content:
+    - heading: "Datenverarbeitung"
+      paragraphs:
+        - "Die normale Bildbearbeitung erfolgt auf dem Gerät. Dateien verlassen das Gerät nur, wenn du sie ausdrücklich teilen oder übertragen möchtest."
+
+support:
+  pageTitle: "Support - Batch Photo"
+  metaDescription: "Hilfe zu Verarbeitung, Export und Berechtigungen in Batch Photo."
+  heading: "Batch-Photo-Support"
+  intro: "Informationen zu Verarbeitung, Exporten und Berechtigungen."
+  contactHeading: "Support kontaktieren"
+  contactCopy: "Nenne die App-Version und beschreibe das Problem kurz."
+  contactCta: "Support-Mail senden"

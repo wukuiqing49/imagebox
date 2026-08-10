@@ -4,6 +4,8 @@ locale: "en-US"
 languageName: "English"
 direction: "ltr"
 reviewStatus: "machine-draft"
+# Optional machine-draft bootstrap. Replace inherited feature facts with reviewed translations before publishing.
+inheritFrom: "en-US"
 
 navigation:
   primaryLabel: "Primary navigation"
@@ -45,6 +47,7 @@ home:
   workflowSteps: []
   closingHeading: "Ready to try the app?"
   closingCopy: "Download it from Google Play when available."
+  seoPrimaryQuery: "A localized primary search query"
 
 # Add one translated entry for every content-ready feature ID in app-info.yaml.
 featureDetails:

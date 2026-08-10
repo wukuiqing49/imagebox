@@ -1,0 +1,89 @@
+schemaVersion: '1.0'
+locale: pt-BR
+status: draft
+appName: Batch Photo
+shortDescription: Batch Photo
+fullDescription: 'Selecione fotos, configure uma tarefa, confira os resultados e exporte
+  pelo dispositivo.
+
+
+  Fluxos em lote: Organize operações para várias fotos e acompanhe o progresso das
+  tarefas. Select multiple images for one processing task. Combine compression, resizing,
+  watermarking, color enhancement, and format conversion steps. Review successful
+  and failed results before saving. Reuse processing templates and inspect recent
+  task history.
+
+
+  Comprimir, redimensionar e converter: Configure tamanho, dimensões, proporções e
+  saída JPG, PNG ou WebP. Compress multiple images with use-case presets or a target
+  file size. Resize by percentage, exact width and height, or long edge. Convert selected
+  images to JPG, PNG, or WebP. Choose whether compatible conversions retain EXIF data
+  or remove location information.
+
+
+  Marca-d''água em fotos: Adicione marcas de texto ou logotipo, ajuste a posição e
+  confira o resultado. Apply text or image-logo watermarks. Use a single watermark
+  or a tiled pattern. Preview the watermark against the selected image before processing.
+  Include watermarking as a batch processing step.
+
+
+  Limpeza de privacidade: Confira e remova localização, dispositivo, horário, autor
+  e metadados EXIF antes de exportar. Inspect selected photos for metadata privacy
+  risks. Remove GPS coordinates, city, street, and geofence tags. Remove camera model,
+  aperture, shutter, focal length, and detailed EXIF parameters. Remove capture time,
+  modified time, author, photographer, copyright, and IPTC copyright data.
+
+
+  Ocultar informações sensíveis: Detecte e cubra rostos, textos, códigos QR e códigos
+  de barras nas imagens. Detect supported sensitive regions including faces, text,
+  QR codes, and barcodes. Add or adjust redaction regions manually. Render blur, pixelation,
+  or solid-color covers. Strip metadata from the redacted JPEG output.
+
+
+  Ferramentas de foto para documentos: Prepare retratos com fundos, dimensões e layouts
+  de impressão configuráveis. Capture a guided portrait or choose an existing photo.
+  Select country and document presets or enter custom pixel dimensions. Check face
+  height, top margin, eye line, centering, shoulders, background, dimensions, format,
+  and file size. Generate a single image or a 4 × 6 inch, 300 DPI print sheet when
+  the selected specification permits it.
+
+
+  Troca de fundo de retrato: Detecte a pessoa no dispositivo e substitua o fundo ao
+  redor dela. Run on-device portrait subject detection. Refine the detected portrait
+  mask. Replace the surrounding area with a selected background color. Preview the
+  composition before saving.
+
+
+  Ferramentas QR: Crie, escaneie, personalize e exporte códigos QR e layouts de pôster.
+  Create QR codes and customize their visual style. Build QR poster layouts and export
+  them. Recognize QR, Code 128, EAN-13, and UPC-A from a camera capture or gallery
+  image. Copy, open, or share recognized content.
+
+
+  Renomear, ZIP e PDF em lote: Renomeie arquivos, crie ZIPs ou combine imagens em
+  um PDF. Rename files with sequence, capture date, original name, or custom text
+  tokens. Preview replacement and case-conversion rules before batch rename. Create
+  ZIP archives with selectable compression and optional password protection. Combine
+  selected images into one PDF in selection order.
+
+
+  Transferência de arquivos por QR próximo: Conecte dois telefones Android próximos
+  com um QR temporário e transfira arquivos. Create a short-lived QR pairing code
+  on the receiving phone. Select images or files to send from the other phone. Connect
+  nearby devices through Bluetooth and Wi-Fi. Verify the one-time session and file
+  integrity before saving.
+
+
+  O Batch Photo reúne operações comuns de imagem em um fluxo Android.'
+characterCounts:
+  appName: 11
+  shortDescription: 11
+  fullDescription: 3660
+limits:
+  appName: 30
+  shortDescription: 80
+  fullDescription: 4000
+googlePlayUrl: ''
+validation:
+  valid: true
+  violations: []

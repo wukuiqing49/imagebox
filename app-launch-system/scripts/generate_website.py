@@ -14,8 +14,9 @@ import re
 import shutil
 import sys
 import tempfile
+from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, urljoin, urlparse
 
 try:
     import yaml
@@ -34,6 +35,8 @@ BLOG_TEMPLATE_ROOT = SYSTEM_ROOT / "templates" / "blog-template"
 IMAGE_EXTENSIONS = {".avif", ".gif", ".jpeg", ".jpg", ".png", ".webp"}
 TOKEN_PATTERN = re.compile(r"\{\{[^{}]+\}\}")
 LOCAL_REFERENCE = re.compile(r"(?:href|src)=[\"']([^\"']+)[\"']", re.IGNORECASE)
+SEARCH_CONSOLE_TOKEN = re.compile(r"^[A-Za-z0-9_-]+$")
+SEARCH_CONSOLE_FILE = re.compile(r"^google[A-Za-z0-9_-]+\.html$")
 
 
 ENGLISH_UI = {
@@ -173,6 +176,50 @@ def merge(base: dict, override: dict) -> dict:
         else:
             result[key] = value
     return result
+
+
+def search_console_settings(app: dict) -> tuple[str, tuple[str, str] | None]:
+    """Resolve optional Search Console HTML-tag and HTML-file verification data."""
+    config = app.get("searchConsole") or {}
+    if not isinstance(config, dict):
+        raise GenerationError("searchConsole must be a mapping")
+
+    raw_token = str(config.get("verificationToken") or "").strip()
+    token = raw_token
+    if token.lower().startswith("google-site-verification="):
+        token = token.split("=", 1)[1].strip()
+    elif token.lower().startswith("google-site-verification:"):
+        token = token.split(":", 1)[1].strip()
+    meta_match = re.fullmatch(r"<meta[^>]+content=[\"']([^\"']+)[\"'][^>]*>", token, re.IGNORECASE)
+    if meta_match:
+        token = meta_match.group(1).strip()
+    if token and not SEARCH_CONSOLE_TOKEN.fullmatch(token):
+        raise GenerationError(
+            "searchConsole.verificationToken must contain only the Google token, "
+            "or a google-site-verification=... value"
+        )
+    tag = f'<meta name="google-site-verification" content="{esc(token)}">' if token else ""
+
+    file_name = str(config.get("verificationFileName") or "").strip()
+    file_content = str(config.get("verificationContent") or "").strip()
+    if bool(file_name) != bool(file_content):
+        raise GenerationError(
+            "searchConsole.verificationFileName and verificationContent must be provided together"
+        )
+    verification_file = None
+    if file_name:
+        if not SEARCH_CONSOLE_FILE.fullmatch(file_name):
+            raise GenerationError(
+                "searchConsole.verificationFileName must look like google1234567890abcdef.html"
+            )
+        expected = f"google-site-verification: {file_name}"
+        if file_content != expected:
+            raise GenerationError(
+                "searchConsole.verificationContent must exactly match "
+                f"{expected!r}"
+            )
+        verification_file = (file_name, file_content + "\n")
+    return tag, verification_file
 
 
 def load_organization(path: Path | None) -> dict:
@@ -373,6 +420,7 @@ def source_content(app: dict, locale: str, features: list[dict]) -> dict:
                 "category": category,
                 "tagline": tagline,
                 "shortDescription": short,
+                "fullDescription": str(description.get("full") or short),
                 "heroScreenshotAlt": f"{name} 应用界面截图",
                 "heroScreenshotCaption": f"{name} 的真实应用界面",
                 "featuresHeading": "核心功能",
@@ -421,6 +469,7 @@ def source_content(app: dict, locale: str, features: list[dict]) -> dict:
                 "category": category,
                 "tagline": tagline,
                 "shortDescription": short,
+                "fullDescription": str(description.get("full") or short),
                 "heroScreenshotAlt": f"{name} app interface screenshot",
                 "heroScreenshotCaption": f"The real {name} app interface",
                 "featuresHeading": "What it does",
@@ -524,7 +573,10 @@ def validate_target_content(content: dict, locale: str, features: list[dict], pa
 def resolve_locales(app: dict, locales_root: Path, features: list[dict]) -> tuple[str, list[str], dict[str, dict]]:
     languages = app.get("languages") or {}
     source = str(languages.get("source") or "").strip()
-    targets = [str(item) for item in (languages.get("targets") or [])]
+    configured_targets = languages.get("websiteTargets")
+    if configured_targets is None:
+        configured_targets = languages.get("targets") or []
+    targets = [str(item) for item in configured_targets]
     source_file = locales_root / f"{source}.yaml"
     try:
         source_defaults = source_content(app, source, features)
@@ -542,6 +594,12 @@ def resolve_locales(app: dict, locales_root: Path, features: list[dict]) -> tupl
         if not path.is_file():
             raise GenerationError(f"missing target locale content: {path}")
         content = load_yaml(path)
+        inherit_from = str(content.get("inheritFrom") or "").strip()
+        if inherit_from:
+            if inherit_from not in contents:
+                raise GenerationError(f"locale {locale} inherits from unavailable locale: {inherit_from}")
+            content = merge(contents[inherit_from], content)
+            content["locale"] = locale
         validate_target_content(content, locale, features, path)
         contents[locale] = content
     return source, targets, contents
@@ -587,6 +645,9 @@ def copy_assets(app: dict, app_info_path: Path, stage: Path) -> dict:
         shutil.copy2(TEMPLATE_ROOT / "assets" / filename, output_assets / filename)
 
     copied: dict[str, object] = {"screenshots": []}
+    if str(app.get("googlePlayUrl") or "").strip():
+        shutil.copy2(TEMPLATE_ROOT / "assets" / "google-play-badge.png", output_assets / "google-play-badge.png")
+        copied["googlePlayBadge"] = "assets/google-play-badge.png"
     for key, output_name in (("icon", "icon"), ("coverImage", "cover"), ("socialImage", "social")):
         source = resolve_asset(asset_root, config.get(key), f"assets.{key}")
         if source:
@@ -629,6 +690,149 @@ def copy_assets(app: dict, app_info_path: Path, stage: Path) -> dict:
 
 def esc(value: object) -> str:
     return html.escape(str(value or ""), quote=True)
+
+
+VIDEO_LABELS = {
+    "en": {
+        "heading": "Watch the {app} walkthrough",
+        "intro": "See {app} in action.",
+        "title": "{app} video walkthrough",
+        "link": "Watch on YouTube",
+    },
+    "zh": {
+        "heading": "观看 {app} 视频简介",
+        "intro": "了解 {app} 的实际使用流程。",
+        "title": "{app} 视频简介",
+        "link": "在 YouTube 上观看",
+    },
+    "es": {
+        "heading": "Mira el vídeo de {app}",
+        "intro": "Descubre {app} en acción.",
+        "title": "Vídeo de presentación de {app}",
+        "link": "Ver en YouTube",
+    },
+    "pt": {
+        "heading": "Veja o vídeo de {app}",
+        "intro": "Veja o {app} em ação.",
+        "title": "Vídeo de apresentação do {app}",
+        "link": "Assistir no YouTube",
+    },
+    "fr": {
+        "heading": "Voir la présentation de {app}",
+        "intro": "Découvrez {app} en action.",
+        "title": "Présentation vidéo de {app}",
+        "link": "Voir sur YouTube",
+    },
+    "de": {
+        "heading": "{app} im Video ansehen",
+        "intro": "Sehen Sie {app} in Aktion.",
+        "title": "{app} Videoeinführung",
+        "link": "Auf YouTube ansehen",
+    },
+    "ja": {
+        "heading": "{app} の紹介動画を見る",
+        "intro": "{app} の実際の使い方をご覧ください。",
+        "title": "{app} 紹介動画",
+        "link": "YouTube で見る",
+    },
+    "ko": {
+        "heading": "{app} 소개 영상 보기",
+        "intro": "{app}의 실제 사용 흐름을 확인해 보세요.",
+        "title": "{app} 소개 영상",
+        "link": "YouTube에서 보기",
+    },
+    "ar": {
+        "heading": "شاهد فيديو {app} التعريفي",
+        "intro": "تعرّف على {app} من خلال الاستخدام الفعلي.",
+        "title": "فيديو {app} التعريفي",
+        "link": "شاهد على YouTube",
+    },
+}
+
+
+OVERVIEW_LABELS = {
+    "en": {
+        "heading": "A clearer workflow for {app}",
+        "intro": "Move from input to review and export in one focused workflow.",
+    },
+    "zh": {
+        "heading": "用一套流程完成 {app} 的工作",
+        "intro": "从输入、处理到检查和导出，都集中在清晰的工作流中。",
+    },
+}
+
+
+YOUTUBE_VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
+
+
+def youtube_embed_url(value: object) -> str:
+    """Return a privacy-enhanced embed URL for a supported YouTube URL."""
+    raw = str(value or "").strip()
+    parsed = urlparse(raw)
+    host = parsed.hostname.lower() if parsed.hostname else ""
+    video_id = ""
+    if host in {"youtube.com", "www.youtube.com", "m.youtube.com"}:
+        if parsed.path == "/watch":
+            video_id = parse_qs(parsed.query).get("v", [""])[0]
+        elif parsed.path.startswith("/embed/"):
+            video_id = parsed.path.removeprefix("/embed/").split("/", 1)[0]
+    elif host == "youtu.be":
+        video_id = parsed.path.removeprefix("/").split("/", 1)[0]
+    if not YOUTUBE_VIDEO_ID.fullmatch(video_id):
+        raise GenerationError(
+            "videoUrl must be a valid YouTube watch, youtu.be, or embed URL"
+        )
+    return f"https://www.youtube-nocookie.com/embed/{video_id}"
+
+
+def render_video_poster(video_url: str, locale: str, base_path: str, poster_path: str, app_name: str) -> str:
+    labels = VIDEO_LABELS.get(locale.split("-")[0].lower(), VIDEO_LABELS["en"])
+    labels = {key: value.format(app=app_name) for key, value in labels.items()}
+    return (
+        f'<a class="hero-video-poster" href="{esc(video_url)}" target="_blank" '
+        f'rel="noopener noreferrer" aria-label="{esc(labels["link"])}: {esc(labels["title"])}">'
+        f'<img src="{esc(base_path + poster_path)}" alt="" width="1280" height="720">'
+        '<span class="video-play-icon" aria-hidden="true"></span></a>'
+    )
+
+
+def render_overview_section(content: dict, locale: str, app_name: str) -> str:
+    labels = OVERVIEW_LABELS.get(locale.split("-")[0].lower(), OVERVIEW_LABELS["en"])
+    labels = {key: value.format(app=app_name) for key, value in labels.items()}
+    translated = nested(content, "home.features", {}) or {}
+    items = []
+    for feature in list(translated.values())[:3]:
+        if not isinstance(feature, dict):
+            continue
+        name = str(feature.get("name") or "").strip()
+        description = str(feature.get("description") or "").strip()
+        if name and description:
+            items.append(
+                f'<article class="overview-point"><h3>{esc(name)}</h3><p>{esc(description)}</p></article>'
+            )
+    if not items:
+        return ""
+    return (
+        '<section class="overview-band" aria-labelledby="overview-title">'
+        '<div class="section-heading">'
+        f'<h2 id="overview-title">{esc(labels["heading"])}</h2>'
+        f'<p>{esc(labels["intro"])}</p>'
+        '</div><div class="overview-points">'
+        + "".join(items)
+        + "</div></section>"
+    )
+
+
+def seo_primary_query(locale: str, app: dict, content: dict | None = None) -> str:
+    localized = str(nested(content or {}, "home.seoPrimaryQuery", "") or "").strip()
+    if localized:
+        return localized
+    primary = nested(app, "keywords.primary", []) or []
+    if isinstance(primary, list):
+        for value in primary:
+            if str(value or "").strip():
+                return str(value).strip()
+    return str(nested(app, "name", ""))
 
 
 def render_template(name: str, values: dict[str, str]) -> str:
@@ -1599,10 +1803,10 @@ def write_launch_artifacts(
         locale_metadata[home_path] = {
             "title": str(nested(content, "home.pageTitle", "")),
             "description": short_description,
-            "primaryQuery": str(nested(content, "home.featuresHeading", "")),
+            "primaryQuery": seo_primary_query(locale, app, content),
         }
         page_map.append({"locale": locale, "path": home_path, "type": "home", "status": "blocked" if not base_url else "ready"})
-        keyword_rows.append([locale, home_path, str(nested(content, "home.featuresHeading", "")), app_name, "product discovery", "draft"])
+        keyword_rows.append([locale, home_path, seo_primary_query(locale, app, content), app_name, "product discovery", "draft"])
         for feature in ready:
             feature_id = str(feature["id"])
             localized = localized_features[feature_id]
@@ -1731,6 +1935,11 @@ def write_launch_artifacts(
         f'{locale} content status is {contents[locale].get("reviewStatus") or "machine-draft"}'
         for locale in locales if locale != source and contents[locale].get("reviewStatus") != "reviewed"
     ]
+    locale_warnings.extend(
+        f'{locale} inherits feature details from {str(contents[locale].get("inheritFrom"))}; human translation review is required'
+        for locale in locales
+        if locale != source and str(contents[locale].get("inheritFrom") or "").strip()
+    )
     skipped = [str(feature.get("id") or "") for feature in features if str(feature.get("id") or "") not in ready_ids]
     warnings = []
     if not base_url:
@@ -1752,6 +1961,75 @@ def write_launch_artifacts(
     }
     (stage / "launch-readiness.yaml").write_text(
         yaml.safe_dump(readiness, allow_unicode=True, sort_keys=False), encoding="utf-8"
+    )
+
+
+def write_launch_manifest(app: dict, stage: Path) -> None:
+    """Record the generated pipeline state outside the public file set."""
+    readiness_path = stage / "launch-readiness.yaml"
+    readiness = yaml.safe_load(readiness_path.read_text(encoding="utf-8")) or {}
+    now = datetime.now(timezone.utc).isoformat()
+    warnings = [str(item) for item in readiness.get("warnings") or []]
+    required_items = list(warnings)
+    if any(item.get("screenshotReviewRequired") for item in readiness.get("localization") or []):
+        required_items.append("Review release-build screenshots for every target locale")
+    if not nested(app, "privacy.policyUrl", ""):
+        required_items.append("Confirm the public privacy policy URL and legal review")
+    required_items = list(dict.fromkeys(required_items))
+
+    website_status = "completed" if readiness.get("website", {}).get("status") == "generated" else "blocked"
+    seo_status = "completed" if readiness.get("seoGeo", {}).get("status") == "draft" else "blocked"
+    aso_status = "completed" if readiness.get("aso", {}).get("status") == "draft" else "blocked"
+    stages = {
+        "analyzer": {
+            "status": "completed" if nested(app, "analysis.status") == "verified" else "blocked",
+            "output": "app-info.yaml",
+            "validatedAt": now,
+            "error": "" if nested(app, "analysis.status") == "verified" else "analysis.status is not verified",
+        },
+        "website": {
+            "status": website_status,
+            "output": "index.html",
+            "validatedAt": now,
+            "error": "" if website_status == "completed" else "website generation did not complete",
+        },
+        "seoGeo": {
+            "status": seo_status,
+            "output": "seo-geo/",
+            "validatedAt": now,
+            "error": "" if seo_status == "completed" else "websiteUrl is missing",
+        },
+        "aso": {
+            "status": aso_status,
+            "output": "aso/",
+            "validatedAt": now,
+            "error": "" if aso_status == "completed" else "googlePlayUrl is missing",
+        },
+        "blog": {
+            "status": "completed",
+            "output": "blog/",
+            "validatedAt": now,
+            "error": "",
+        },
+    }
+    all_completed = all(stage_data["status"] == "completed" for stage_data in stages.values())
+    manifest = {
+        "schemaVersion": "1.0",
+        "projectPath": str(app.get("sourceProject") or ""),
+        "outputRoot": ".",
+        "createdAt": now,
+        "updatedAt": now,
+        "status": "completed" if all_completed and readiness.get("publishReady") else "draft",
+        "stages": stages,
+        "review": {
+            "status": "draft" if required_items else "reviewed",
+            "requiredItems": required_items,
+            "reviewer": "",
+            "reviewedAt": "",
+        },
+    }
+    (stage / "launch-manifest.yaml").write_text(
+        yaml.safe_dump(manifest, allow_unicode=True, sort_keys=False), encoding="utf-8"
     )
 
 
@@ -1785,6 +2063,10 @@ def render_site(
     auto_detect = nested(app, "languages.routing.autoDetect", True) is not False
     remember_selection = nested(app, "languages.routing.rememberSelection", True) is not False
     website_url = str(app.get("websiteUrl") or "").strip()
+    video_url = str(app.get("videoUrl") or "").strip()
+    if video_url:
+        youtube_embed_url(video_url)
+    search_console_tag, search_console_file = search_console_settings(app)
     base_url = website_url.rstrip("/") + "/" if website_url else ""
     package_name = str(app.get("packageName") or "")
     app_name = str(app.get("name") or "")
@@ -1823,7 +2105,9 @@ def render_site(
             else ""
         )
         primary_action = (
-            f'<a class="primary-action" href="{esc(app["googlePlayUrl"])}">{esc(nested(content, "common.googlePlayCta"))}</a>'
+            f'<a class="primary-action google-play-action" href="{esc(app["googlePlayUrl"])}">'
+            f'<img class="google-play-badge" src="{esc(base_path + str(assets["googlePlayBadge"]))}" '
+            f'alt="{esc(nested(content, "common.googlePlayCta"))}" width="160" height="62"></a>'
             if app.get("googlePlayUrl")
             else f'<span class="availability-state">{esc(nested(content, "common.availability"))}</span>'
         )
@@ -1831,10 +2115,21 @@ def render_site(
         hero_caption = (
             screenshot.get("caption") if locale == source else ""
         ) or nested(content, "home.heroScreenshotCaption")
-        hero_media = (
-            f'<figure class="hero-media"><img src="{esc(base_path + str(hero_relative))}" '
-            f'alt="{esc(nested(content, "home.heroScreenshotAlt"))}"><figcaption>{esc(hero_caption)}</figcaption></figure>'
-        )
+        if video_url:
+            video_labels = VIDEO_LABELS.get(locale.split("-")[0].lower(), VIDEO_LABELS["en"])
+            video_labels = {key: value.format(app=app_name) for key, value in video_labels.items()}
+            hero_media = (
+                '<figure class="hero-media hero-video">'
+                f'{render_video_poster(video_url, locale, base_path, str(hero_relative), app_name)}'
+                f'<figcaption>{esc(video_labels["intro"])}<br>'
+                f'<a href="{esc(video_url)}" target="_blank" rel="noopener noreferrer">'
+                f'{esc(video_labels["link"])}</a></figcaption></figure>'
+            )
+        else:
+            hero_media = (
+                f'<figure class="hero-media"><img src="{esc(base_path + str(hero_relative))}" '
+                f'alt="{esc(nested(content, "home.heroScreenshotAlt"))}"><figcaption>{esc(hero_caption)}</figcaption></figure>'
+            )
         workflow_steps = [item for item in (nested(content, "home.workflowSteps", []) or []) if isinstance(item, str) and item.strip()]
         workflow_html = ""
         if workflow_steps:
@@ -1905,7 +2200,14 @@ def render_site(
             "applicationCategory": str(app.get("category") or "Application"),
             "operatingSystem": "Android",
             "description": str(nested(content, "home.metaDescription")),
+            "featureList": [
+                str(item.get("name") or "")
+                for item in (nested(content, "home.features", {}) or {}).values()
+                if isinstance(item, dict) and str(item.get("name") or "").strip()
+            ],
         }
+        if app.get("googlePlayUrl"):
+            software_data["downloadUrl"] = str(app["googlePlayUrl"])
         if base_url:
             software_data["url"] = page_url(base_url, locale, source, "index.html")
         organization_data = organization_entity(organization)
@@ -1927,6 +2229,7 @@ def render_site(
             "PAGE_TITLE": esc(nested(content, "home.pageTitle")),
             "META_DESCRIPTION": esc(nested(content, "home.metaDescription")),
             "THEME_COLOR": theme_color,
+            "SEARCH_CONSOLE_TAG": search_console_tag if locale == source else "",
             "OPEN_GRAPH_TAGS": open_graph,
             "SOFTWARE_APPLICATION_JSON_LD": json.dumps(software_data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
             "BLOG_NAV_ITEM": blog_nav_item,
@@ -1935,6 +2238,7 @@ def render_site(
             "SHORT_DESCRIPTION": esc(nested(content, "home.shortDescription")),
             "PRIMARY_ACTION": primary_action,
             "HERO_MEDIA": hero_media,
+            "OVERVIEW_SECTION": render_overview_section(content, locale, app_name),
             "FEATURES_HEADING": esc(nested(content, "home.featuresHeading")),
             "FEATURES_INTRO": esc(nested(content, "home.featuresIntro")),
             "FEATURE_ITEMS": render_feature_items(content, features, locale, source),
@@ -2136,6 +2440,7 @@ def render_site(
         stage,
         base_url,
     )
+    write_launch_manifest(app, stage)
 
     source_content_data = contents[source]
     not_found_values = {
@@ -2152,8 +2457,36 @@ def render_site(
         render_template("404.html", not_found_values), encoding="utf-8"
     )
     shutil.copy2(TEMPLATE_ROOT / "_headers", stage / "_headers")
+    if search_console_file:
+        file_name, file_content = search_console_file
+        (stage / file_name).write_text(file_content, encoding="utf-8")
+        # Cloudflare Pages Clean URLs redirects .html paths before _redirects runs.
+        worker = (
+            "const verificationPath = "
+            + json.dumps("/" + file_name)
+            + ";\n"
+            "const verificationContent = "
+            + json.dumps(file_content)
+            + ";\n\n"
+            "export default {\n"
+            "  async fetch(request, env) {\n"
+            "    const url = new URL(request.url);\n"
+            "    if (url.pathname === verificationPath) {\n"
+            "      return new Response(verificationContent, {\n"
+            "        status: 200,\n"
+            "        headers: {\n"
+            "          \"content-type\": \"text/html; charset=UTF-8\",\n"
+            "          \"cache-control\": \"no-store\"\n"
+            "        }\n"
+            "      });\n"
+            "    }\n"
+            "    return env.ASSETS.fetch(request);\n"
+            "  }\n"
+            "};\n"
+        )
+        (stage / "_worker.js").write_text(worker, encoding="utf-8")
     excluded_roots = {"content", "aso", "seo-geo"}
-    excluded_files = {"launch-readiness.yaml"}
+    excluded_files = {"launch-readiness.yaml", "launch-manifest.yaml"}
     public_files = sorted(
         path.relative_to(stage).as_posix()
         for path in stage.rglob("*")
@@ -2178,6 +2511,8 @@ def validate_stage(stage: Path) -> None:
     errors: list[str] = []
     for path in stage.rglob("*"):
         if not path.is_file():
+            continue
+        if SEARCH_CONSOLE_FILE.fullmatch(path.name):
             continue
         if path.suffix.lower() in {".html", ".json", ".xml", ".yaml", ".txt", ".js", ".css", ".webmanifest"}:
             text = path.read_text(encoding="utf-8")

@@ -1,0 +1,73 @@
+locale: "es-ES"
+languageName: "Español"
+direction: "ltr"
+reviewStatus: "machine-draft"
+inheritFrom: "en-US"
+
+navigation:
+  primaryLabel: "Navegación principal"
+  footerLabel: "Navegación del pie"
+  home: "Inicio"
+  features: "Funciones"
+  screenshots: "Capturas"
+  support: "Soporte"
+  privacy: "Privacidad"
+  about: "Empresa"
+  blog: "Blog"
+  language: "Idioma"
+  backToApp: "Volver a Batch Photo"
+
+common:
+  skipToContent: "Ir al contenido"
+  googlePlayCta: "Disponible en Google Play"
+  availability: "Enlace de Google Play próximamente"
+  rights: "Todos los derechos reservados."
+  notFoundTitle: "Página no encontrada"
+  notFoundCopy: "La página solicitada no existe."
+  returnHome: "Volver al inicio"
+
+home:
+  pageTitle: "Batch Photo - flujos de trabajo fotográficos para Android"
+  metaDescription: "Comprime, cambia el tamaño, convierte y limpia metadatos de fotos en Android, además de usar herramientas de retrato, documentos y QR."
+  category: "Herramientas fotográficas para Android"
+  tagline: "Procesa los flujos de trabajo fotográficos por lotes en tu dispositivo."
+  shortDescription: "Selecciona fotos, configura una tarea, revisa los resultados y expórtalos desde el dispositivo."
+  heroScreenshotAlt: "Interfaz de Batch Photo en Android"
+  heroScreenshotCaption: "Espacio de trabajo de Batch Photo"
+  featuresHeading: "Un espacio para tus tareas fotográficas repetitivas"
+  featuresIntro: "Funciones verificadas en el proyecto Android actual."
+  screenshotsHeading: "Mira la aplicación"
+  screenshotsIntro: "Capturas reales seleccionadas de la interfaz actual."
+  closingHeading: "Haz más sencilla tu próxima tanda de fotos"
+  closingCopy: "Batch Photo reúne las operaciones habituales de imagen en un flujo de Android."
+  seoPrimaryQuery: "procesamiento por lotes de fotos en Android"
+  features:
+    batch-workflows: {name: "Flujos por lotes", description: "Organiza operaciones para varias fotos y consulta el progreso de cada tarea."}
+    compress-resize-convert: {name: "Comprimir, cambiar tamaño y convertir", description: "Configura tamaño de archivo, dimensiones, proporciones y salida JPG, PNG o WebP."}
+    watermark: {name: "Marcas de agua", description: "Añade marcas de texto o logotipo, ajusta su posición y revisa el resultado."}
+    privacy-cleanup: {name: "Limpieza de privacidad", description: "Revisa y elimina ubicación, dispositivo, fecha, autor y metadatos EXIF antes de exportar."}
+    privacy-redaction: {name: "Ocultar información sensible", description: "Detecta y cubre caras, texto, códigos QR y códigos de barras en las imágenes."}
+    id-photo: {name: "Herramientas para fotos de documento", description: "Prepara retratos con fondos, dimensiones y diseños de impresión configurables."}
+    portrait-background: {name: "Cambiar fondos de retrato", description: "Detecta a la persona en el dispositivo y reemplaza el fondo que la rodea."}
+    qr-tools: {name: "Herramientas QR", description: "Crea, escanea, personaliza y exporta códigos QR y diseños de póster."}
+    file-utilities: {name: "Renombrar, ZIP y PDF por lotes", description: "Renombra archivos, crea archivos ZIP o combina imágenes en un PDF."}
+    qr-transfer: {name: "Transferencia de archivos por QR cercano", description: "Conecta dos teléfonos Android cercanos mediante un código QR temporal y transfiere archivos."}
+
+privacy:
+  pageTitle: "Privacidad - Batch Photo"
+  metaDescription: "Cómo Batch Photo gestiona imágenes, metadatos, permisos y transferencias cercanas."
+  heading: "Política de privacidad"
+  lastUpdatedLabel: "Última actualización"
+  content:
+    - heading: "Tratamiento de datos"
+      paragraphs:
+        - "El procesamiento normal de imágenes se realiza en el dispositivo. Los archivos solo salen del dispositivo cuando eliges compartirlos o transferirlos."
+
+support:
+  pageTitle: "Soporte - Batch Photo"
+  metaDescription: "Ayuda sobre procesamiento, exportación y permisos de Batch Photo."
+  heading: "Soporte de Batch Photo"
+  intro: "Consulta información sobre procesamiento, exportaciones y permisos."
+  contactHeading: "Contactar con soporte"
+  contactCopy: "Incluye la versión de la aplicación y una descripción breve del problema."
+  contactCta: "Enviar correo al soporte"

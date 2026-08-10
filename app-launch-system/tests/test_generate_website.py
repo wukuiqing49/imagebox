@@ -109,6 +109,7 @@ class GenerateWebsiteTests(unittest.TestCase):
             ],
             "googlePlayUrl": "",
             "websiteUrl": "",
+            "searchConsole": {},
             "support": {"email": "support@example.test", "url": ""},
             "privacy": {"policyUrl": "", "dataPractices": []},
             "evidence": [{"path": "res/layout/main.xml", "supports": ["visual-notes"]}],
@@ -215,12 +216,14 @@ class GenerateWebsiteTests(unittest.TestCase):
         self.assertIn("blog/index.html", public_manifest["files"])
         self.assertIn("features/visual-notes/index.html", public_manifest["files"])
         self.assertNotIn("app-info.yaml", public_manifest["files"])
+        self.assertNotIn("launch-manifest.yaml", public_manifest["files"])
         self.assertFalse(any(path.startswith("content/") for path in public_manifest["files"]))
         self.assertFalse(any(path.startswith("aso/") for path in public_manifest["files"]))
         self.assertFalse(any(path.startswith("seo-geo/") for path in public_manifest["files"]))
         self.assertNotIn("launch-readiness.yaml", public_manifest["files"])
         self.assertFalse(any(path.startswith("app-launch-system/") for path in public_manifest["files"]))
         self.assertTrue((self.output / "assets" / "screenshots" / "01-home.png").is_file())
+        self.assertFalse((self.output / "assets" / "google-play-badge.png").exists())
         self.assertTrue((self.output / "blog" / "index.html").is_file())
         self.assertTrue((self.output / "features" / "visual-notes" / "index.html").is_file())
         self.assertTrue((self.output / "aso" / "en-US" / "listing.yaml").is_file())
@@ -228,11 +231,93 @@ class GenerateWebsiteTests(unittest.TestCase):
         readiness = yaml.safe_load((self.output / "launch-readiness.yaml").read_text(encoding="utf-8"))
         self.assertEqual("blocked", readiness["seoGeo"]["status"])
         self.assertEqual("blocked", readiness["aso"]["status"])
+        launch_manifest = yaml.safe_load((self.output / "launch-manifest.yaml").read_text(encoding="utf-8"))
+        self.assertEqual("completed", launch_manifest["stages"]["website"]["status"])
+        self.assertEqual("blocked", launch_manifest["stages"]["seoGeo"]["status"])
+        self.assertEqual("blocked", launch_manifest["stages"]["aso"]["status"])
+        self.assertTrue(launch_manifest["review"]["requiredItems"])
         self.assertTrue((self.output / "content" / "blog" / "en-US" / "visual-notes.md").is_file())
         index = (self.output / "index.html").read_text(encoding="utf-8")
         self.assertNotIn("rel=\"canonical\"", index)
         self.assertIn("availability-state", index)
+        self.assertNotIn("video-frame", index)
+        self.assertIn("Organize visual notes on Android.", index)
+        self.assertNotIn("Pixel Notes organizes visual notes on Android.", index)
+        keyword_map = (self.output / "seo-geo" / "keyword-map.csv").read_text(encoding="utf-8")
+        self.assertIn("visual notes Android", keyword_map)
+        self.assertNotIn("field inspection app", keyword_map)
         self.assertFalse(any("{{" in path.read_text(encoding="utf-8") for path in files if path.suffix == ".html"))
+
+    def test_google_play_and_youtube_links_render(self) -> None:
+        data = self.app_data()
+        data["googlePlayUrl"] = "https://play.google.com/store/apps/details?id=dev.example.pixelnotes"
+        data["videoUrl"] = "https://www.youtube.com/watch?v=w5BVcThNpvQ"
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        generate(app_info, self.output, self.locales)
+        index = (self.output / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="https://play.google.com/store/apps/details?id=dev.example.pixelnotes"', index)
+        self.assertIn('class="google-play-badge"', index)
+        self.assertIn('src="assets/google-play-badge.png"', index)
+        self.assertTrue((self.output / "assets" / "google-play-badge.png").is_file())
+        self.assertIn('class="hero-video-poster"', index)
+        self.assertIn('src="assets/screenshots/01-home.png"', index)
+        self.assertIn('hero-video', index)
+        self.assertNotIn("SiteReport", index)
+        self.assertNotIn('video-band', index)
+        self.assertNotIn('<iframe', index)
+        self.assertIn('href="https://www.youtube.com/watch?v=w5BVcThNpvQ"', index)
+
+    def test_search_console_html_tag_token_renders(self) -> None:
+        data = self.app_data()
+        data["searchConsole"] = {
+            "verificationToken": "google-site-verification=n5QG4SZ3UK5U8ajW3Q4eE7b4rxrFej-lzdzrz_E7b0A"
+        }
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        generate(app_info, self.output, self.locales)
+        index = (self.output / "index.html").read_text(encoding="utf-8")
+        self.assertIn(
+            '<meta name="google-site-verification" content="n5QG4SZ3UK5U8ajW3Q4eE7b4rxrFej-lzdzrz_E7b0A">',
+            index,
+        )
+
+    def test_search_console_html_file_is_generated_and_manifested(self) -> None:
+        data = self.app_data()
+        data["searchConsole"] = {
+            "verificationFileName": "google1234567890abcdef.html",
+            "verificationContent": "google-site-verification: google1234567890abcdef.html",
+        }
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        generate(app_info, self.output, self.locales)
+        verification = self.output / "google1234567890abcdef.html"
+        self.assertEqual("google-site-verification: google1234567890abcdef.html\n", verification.read_text(encoding="utf-8"))
+        worker = (self.output / "_worker.js").read_text(encoding="utf-8")
+        self.assertIn('const verificationPath = "/google1234567890abcdef.html";', worker)
+        self.assertIn('const verificationContent = "google-site-verification: google1234567890abcdef.html\\n";', worker)
+        manifest = json.loads((self.output / "static-site-manifest.json").read_text(encoding="utf-8"))
+        self.assertIn("google1234567890abcdef.html", manifest["files"])
+        self.assertIn("_worker.js", manifest["files"])
+        self.assertNotIn("_redirects", manifest["files"])
+
+    def test_invalid_search_console_html_file_configuration_stops_generation(self) -> None:
+        data = self.app_data()
+        data["searchConsole"] = {"verificationFileName": "google123.html"}
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        with self.assertRaisesRegex(GenerationError, "provided together"):
+            generate(app_info, self.output, self.locales)
+        self.assertFalse(self.output.exists())
+
+    def test_invalid_video_url_stops_generation(self) -> None:
+        data = self.app_data()
+        data["videoUrl"] = "https://example.com/video"
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        with self.assertRaisesRegex(GenerationError, "valid YouTube"):
+            generate(app_info, self.output, self.locales)
+        self.assertFalse(self.output.exists())
 
     def test_multilingual_generation_creates_locale_directory_and_routes(self) -> None:
         app_info = self.write_app_info(["ja-JP"])
@@ -248,6 +333,33 @@ class GenerateWebsiteTests(unittest.TestCase):
         self.assertIn('"autoRedirect":false', localized)
         self.assertTrue((self.output / "blog" / "ja-JP" / "index.html").is_file())
         self.assertTrue((self.output / "ja-JP" / "features" / "ビジュアルノート" / "index.html").is_file())
+
+    def test_website_targets_can_extend_app_locales_with_explicit_inheritance(self) -> None:
+        data = self.app_data()
+        data["languages"]["targets"] = []
+        data["languages"]["availableInApp"] = ["en-US"]
+        data["languages"]["websiteTargets"] = ["ja-JP"]
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        (self.locales / "ja-JP.yaml").write_text(
+            yaml.safe_dump(
+                {
+                    "locale": "ja-JP",
+                    "languageName": "日本語",
+                    "direction": "ltr",
+                    "reviewStatus": "machine-draft",
+                    "inheritFrom": "en-US",
+                },
+                sort_keys=False,
+                allow_unicode=True,
+            ),
+            encoding="utf-8",
+        )
+        locales, _ = generate(app_info, self.output, self.locales)
+        self.assertEqual(["en-US", "ja-JP"], locales)
+        self.assertTrue((self.output / "ja-JP" / "index.html").is_file())
+        readiness = yaml.safe_load((self.output / "launch-readiness.yaml").read_text(encoding="utf-8"))
+        self.assertTrue(any("ja-JP inherits feature details" in item for item in readiness["warnings"]))
 
     def test_blog_uses_feature_facts_and_omits_unconfirmed_publish_date(self) -> None:
         app_info = self.write_app_info()

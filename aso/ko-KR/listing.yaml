@@ -1,0 +1,80 @@
+schemaVersion: '1.0'
+locale: ko-KR
+status: draft
+appName: Batch Photo
+shortDescription: Android에서 사진 일괄 압축, 크기 조정, 변환, 메타데이터 정리, 증명사진, 배경 교체, QR 도구를 사용하세요.
+fullDescription: '사진을 선택하고 작업을 설정한 뒤 결과를 확인하고 내보낼 수 있습니다.
+
+
+  일괄 처리 작업 흐름: 여러 사진을 함께 처리하고 작업 진행 상황을 확인합니다. Select multiple images for one processing
+  task. Combine compression, resizing, watermarking, color enhancement, and format
+  conversion steps. Review successful and failed results before saving. Reuse processing
+  templates and inspect recent task history.
+
+
+  압축·크기 조정·변환: 파일 크기, 치수, 비율과 JPG·PNG·WebP 출력을 설정합니다. Compress multiple images with
+  use-case presets or a target file size. Resize by percentage, exact width and height,
+  or long edge. Convert selected images to JPG, PNG, or WebP. Choose whether compatible
+  conversions retain EXIF data or remove location information.
+
+
+  사진 워터마크: 텍스트나 로고 워터마크를 추가하고 위치와 모양을 확인합니다. Apply text or image-logo watermarks.
+  Use a single watermark or a tiled pattern. Preview the watermark against the selected
+  image before processing. Include watermarking as a batch processing step.
+
+
+  사진 개인정보 정리: 내보내기 전에 위치, 기기, 시간, 작성자와 EXIF 정보를 확인하고 제거합니다. Inspect selected photos
+  for metadata privacy risks. Remove GPS coordinates, city, street, and geofence tags.
+  Remove camera model, aperture, shutter, focal length, and detailed EXIF parameters.
+  Remove capture time, modified time, author, photographer, copyright, and IPTC copyright
+  data.
+
+
+  민감 정보 가리기: 사진의 얼굴, 문자, QR 코드와 바코드 영역을 가립니다. Detect supported sensitive regions including
+  faces, text, QR codes, and barcodes. Add or adjust redaction regions manually. Render
+  blur, pixelation, or solid-color covers. Strip metadata from the redacted JPEG output.
+
+
+  증명사진 도구: 인물 사진의 배경, 크기와 인쇄 레이아웃을 설정합니다. Capture a guided portrait or choose an existing
+  photo. Select country and document presets or enter custom pixel dimensions. Check
+  face height, top margin, eye line, centering, shoulders, background, dimensions,
+  format, and file size. Generate a single image or a 4 × 6 inch, 300 DPI print sheet
+  when the selected specification permits it.
+
+
+  인물 배경 교체: 기기에서 인물을 감지하고 주변 배경을 교체합니다. Run on-device portrait subject detection.
+  Refine the detected portrait mask. Replace the surrounding area with a selected
+  background color. Preview the composition before saving.
+
+
+  QR 도구: QR 코드와 포스터를 만들고 스캔하고 편집하고 내보냅니다. Create QR codes and customize their visual
+  style. Build QR poster layouts and export them. Recognize QR, Code 128, EAN-13,
+  and UPC-A from a camera capture or gallery image. Copy, open, or share recognized
+  content.
+
+
+  일괄 이름 변경·ZIP·PDF: 여러 파일의 이름을 바꾸고 ZIP으로 묶거나 이미지에서 PDF를 만듭니다. Rename files with sequence,
+  capture date, original name, or custom text tokens. Preview replacement and case-conversion
+  rules before batch rename. Create ZIP archives with selectable compression and optional
+  password protection. Combine selected images into one PDF in selection order.
+
+
+  근거리 QR 파일 전송: 짧은 시간 동안 유효한 QR 코드로 가까운 Android 기기 사이에서 파일을 전송합니다. Create a short-lived
+  QR pairing code on the receiving phone. Select images or files to send from the
+  other phone. Connect nearby devices through Bluetooth and Wi-Fi. Verify the one-time
+  session and file integrity before saving.
+
+
+  Batch Photo는 자주 쓰는 이미지 작업을 하나의 Android 흐름으로 모읍니다.'
+characterCounts:
+  appName: 11
+  shortDescription: 67
+  fullDescription: 3050
+limits:
+  appName: 30
+  shortDescription: 80
+  fullDescription: 4000
+googlePlayUrl: ''
+validation:
+  valid: true
+  violations: []

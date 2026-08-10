@@ -1,0 +1,39 @@
+schemaVersion: '1.0'
+locale: ko-KR
+status: draft
+items:
+- position: 1
+  asset: assets/screenshots/01-home.png
+  screen: home
+  caption: Batch Photo workspace
+  reviewRequired: true
+- position: 2
+  asset: assets/screenshots/02-batch.png
+  screen: batch
+  caption: Batch workflow tools
+  reviewRequired: true
+- position: 3
+  asset: assets/screenshots/03-privacy-cleanup.png
+  screen: privacy-cleanup
+  caption: Metadata privacy cleanup
+  reviewRequired: true
+- position: 4
+  asset: assets/screenshots/04-format-convert.png
+  screen: format-convert
+  caption: Image format conversion
+  reviewRequired: true
+- position: 5
+  asset: assets/screenshots/05-id-photo.png
+  screen: id-photo
+  caption: ID photo preparation
+  reviewRequired: true
+- position: 6
+  asset: assets/screenshots/06-portrait-background.png
+  screen: portrait-background
+  caption: Portrait background replacement
+  reviewRequired: true
+- position: 7
+  asset: assets/screenshots/07-qr-tools.png
+  screen: qr-tools
+  caption: QR poster editor
+  reviewRequired: true

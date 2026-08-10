@@ -356,7 +356,7 @@ languages:
       zh-HK: "zh-TW"
 ```
 
-`targets` 必须明确配置或来自已验证的 App 语言资源，生成器不会自行虚构目标语言。
+`targets` 必须明确配置或来自已验证的 App 语言资源。官网需要覆盖更多市场时，使用 `websiteTargets` 明确列出目标语言；生成器不会自行虚构目标语言。
 
 ## 共享公司信息
 
@@ -387,7 +387,7 @@ python app-launch-system/scripts/launch.py generate-website
 python app-launch-system/scripts/launch.py validate-output .
 ```
 
-官网生成器默认读取项目根目录的 `app-info.yaml` 和 `app-launch-system/config/organization.yaml`，并直接把 `index.html`、`about.html`、语言目录、`blog/` 和 `assets/` 写到同一个项目根目录。不会创建 `launch-output/` 或 `website/`。每个 `languages.targets` 目标语言都必须先准备 `content/locales/<locale>.yaml`，结构参考 `app-launch-system/templates/website-template/locale-content.yaml`；缺少翻译时命令会停止，不会用源语言冒充翻译。
+官网生成器默认读取项目根目录的 `app-info.yaml` 和 `app-launch-system/config/organization.yaml`，并直接把 `index.html`、`about.html`、语言目录、`blog/` 和 `assets/` 写到同一个项目根目录。不会创建 `launch-output/` 或 `website/`。官网优先读取 `languages.websiteTargets`，没有配置时才使用 `languages.targets`；每个目标语言都必须先准备 `content/locales/<locale>.yaml`，结构参考 `app-launch-system/templates/website-template/locale-content.yaml`。使用 `inheritFrom` 的语言会保留完整页面结构，但必须在发布前完成真实翻译审核。
 
 首次生成直接运行上面的命令。刷新已经生成的网站时需要明确使用：
 
@@ -402,6 +402,50 @@ python -m pip install -r app-launch-system/requirements.txt
 ```
 
 校验器会检查必填信息、功能 evidence、证据文件、URL、locale、未替换 token 和占位文本。
+
+## 官网国际化语言
+
+`languages.targets` 表示已验证的 App 内语言；`languages.websiteTargets` 表示官网要生成的语言，可以比 App 内语言更广。官网扩展语言必须提供对应的 `content/locales/<locale>.yaml`，未人工审核的语言会标记为 `machine-draft`。
+
+推荐的常见官网语言集合：
+
+```yaml
+languages:
+  source: "en-US"
+  targets:
+    - "zh-CN"
+  websiteTargets:
+    - "zh-CN"
+    - "ja-JP"
+    - "ko-KR"
+    - "es-ES"
+    - "fr-FR"
+    - "de-DE"
+    - "pt-BR"
+```
+
+`inheritFrom: "en-US"` 只允许作为机器草稿的启动方式。它可以保证所有页面和结构化功能详情完整生成，但继承内容不是最终翻译，发布前必须逐语言人工审核。
+
+## Google Search Console 验证
+
+Cloudflare Pages 的 `pages.dev` 地址应在 Search Console 中添加为“网址前缀”资源，例如 `https://sitereport-app.pages.dev/`；“域名”资源只能用 DNS TXT 验证。
+
+如果选择 HTML 标签验证，把 Google 提供的 token 写入 `app-info.yaml`：
+
+```yaml
+searchConsole:
+  verificationToken: "google-site-verification=你的token"
+```
+
+官网生成器会把它写入根首页的 `<head>`。如果选择 HTML 文件验证，必须填写 Google 下载文件中的真实文件名和完整内容：
+
+```yaml
+searchConsole:
+  verificationFileName: "google1234567890abcdef.html"
+  verificationContent: "google-site-verification: google1234567890abcdef.html"
+```
+
+验证文件会写入站点根目录并加入 `static-site-manifest.json`。由于 Cloudflare Pages 默认会清理 `.html` 后缀，生成器会同时生成 `_worker.js`，让 Google 官方文件名直接返回 `200`；不完整或伪造的配置会直接阻止生成。
 
 ## 需要人工确认的信息
 

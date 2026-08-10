@@ -1,0 +1,73 @@
+locale: "ja-JP"
+languageName: "日本語"
+direction: "ltr"
+reviewStatus: "machine-draft"
+inheritFrom: "en-US"
+
+navigation:
+  primaryLabel: "メインナビゲーション"
+  footerLabel: "フッターナビゲーション"
+  home: "ホーム"
+  features: "機能"
+  screenshots: "スクリーンショット"
+  support: "サポート"
+  privacy: "プライバシー"
+  about: "会社情報"
+  blog: "ブログ"
+  language: "言語"
+  backToApp: "Batch Photo に戻る"
+
+common:
+  skipToContent: "本文へ移動"
+  googlePlayCta: "Google Play で入手"
+  availability: "Google Play リンクは近日公開"
+  rights: "All rights reserved."
+  notFoundTitle: "ページが見つかりません"
+  notFoundCopy: "指定されたページは存在しません。"
+  returnHome: "ホームに戻る"
+
+home:
+  pageTitle: "Batch Photo - Android 写真ワークフロー"
+  metaDescription: "Android で写真の一括圧縮、サイズ変更、変換、メタデータ整理、証明写真、背景変更、QR ツールを利用できます。"
+  category: "Android 写真ツール"
+  tagline: "写真の繰り返し作業を端末上のワークフローに。"
+  shortDescription: "写真を選び、処理を設定し、結果を確認して書き出せます。"
+  heroScreenshotAlt: "Batch Photo の Android アプリ画面"
+  heroScreenshotCaption: "Batch Photo のワークスペース"
+  featuresHeading: "繰り返しの写真作業を一つに"
+  featuresIntro: "現在の Android プロジェクトで確認できる機能です。"
+  screenshotsHeading: "アプリ画面を見る"
+  screenshotsIntro: "現在のアプリ画面から選んだスクリーンショットです。"
+  closingHeading: "次の写真バッチを簡単に処理"
+  closingCopy: "Batch Photo は日常の画像操作を一つの Android ワークフローにまとめます。"
+  seoPrimaryQuery: "Android 写真一括処理"
+  features:
+    batch-workflows: {name: "一括処理ワークフロー", description: "複数の写真をまとめて処理し、タスクの進行状況を確認します。"}
+    compress-resize-convert: {name: "圧縮・サイズ変更・変換", description: "ファイルサイズ、寸法、比率、JPG・PNG・WebP 出力を設定します。"}
+    watermark: {name: "写真の透かし", description: "文字やロゴの透かしを追加し、位置と見た目を確認します。"}
+    privacy-cleanup: {name: "写真のプライバシー整理", description: "書き出し前に位置情報、端末情報、時刻、作者、EXIF を確認して削除します。"}
+    privacy-redaction: {name: "機密情報の隠し処理", description: "写真の顔、文字、QR コード、バーコードなどの領域を隠します。"}
+    id-photo: {name: "証明写真ツール", description: "背景、サイズ、印刷レイアウトを選んで人物写真を整えます。"}
+    portrait-background: {name: "人物写真の背景変更", description: "端末上で人物を検出し、周囲の背景を置き換えます。"}
+    qr-tools: {name: "QR ツール", description: "QR コードとポスターを作成、読み取り、編集、書き出しします。"}
+    file-utilities: {name: "一括名前変更・ZIP・PDF", description: "複数ファイルの名前変更、ZIP 化、画像から PDF への結合を行います。"}
+    qr-transfer: {name: "近距離 QR ファイル転送", description: "短時間有効な QR コードで近くの Android 端末間にファイルを転送します。"}
+
+privacy:
+  pageTitle: "プライバシー - Batch Photo"
+  metaDescription: "Batch Photo が画像、メタデータ、権限、近距離転送を扱う方法。"
+  heading: "プライバシーポリシー"
+  lastUpdatedLabel: "最終更新"
+  content:
+    - heading: "データ処理"
+      paragraphs:
+        - "通常の画像処理は端末上で行われます。ファイルはユーザーが共有または転送を選んだ場合にのみ端末外へ送られます。"
+
+support:
+  pageTitle: "サポート - Batch Photo"
+  metaDescription: "Batch Photo の使い方、権限、書き出しに関するサポート。"
+  heading: "Batch Photo サポート"
+  intro: "処理、書き出し、権限について確認できます。"
+  contactHeading: "サポートに連絡"
+  contactCopy: "アプリのバージョンと問題の概要を添えて連絡してください。"
+  contactCta: "サポートへメール"

@@ -22,6 +22,30 @@ localization:
   status: machine-draft
   listingValid: true
   screenshotReviewRequired: true
+- locale: ja-JP
+  status: machine-draft
+  listingValid: true
+  screenshotReviewRequired: true
+- locale: ko-KR
+  status: machine-draft
+  listingValid: true
+  screenshotReviewRequired: true
+- locale: es-ES
+  status: machine-draft
+  listingValid: true
+  screenshotReviewRequired: true
+- locale: fr-FR
+  status: machine-draft
+  listingValid: true
+  screenshotReviewRequired: true
+- locale: de-DE
+  status: machine-draft
+  listingValid: true
+  screenshotReviewRequired: true
+- locale: pt-BR
+  status: machine-draft
+  listingValid: true
+  screenshotReviewRequired: true
 publishReady: false
 warnings:
 - websiteUrl is missing; canonical URLs, hreflang URLs, Open Graph URLs, and sitemap
@@ -30,3 +54,15 @@ warnings:
 - editorial.publishedAt is missing; blog pages remain drafts and omit Article/HowTo
   date markup
 - zh-CN content status is machine-draft
+- ja-JP content status is machine-draft
+- ko-KR content status is machine-draft
+- es-ES content status is machine-draft
+- fr-FR content status is machine-draft
+- de-DE content status is machine-draft
+- pt-BR content status is machine-draft
+- ja-JP inherits feature details from en-US; human translation review is required
+- ko-KR inherits feature details from en-US; human translation review is required
+- es-ES inherits feature details from en-US; human translation review is required
+- fr-FR inherits feature details from en-US; human translation review is required
+- de-DE inherits feature details from en-US; human translation review is required
+- pt-BR inherits feature details from en-US; human translation review is required

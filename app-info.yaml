@@ -1,12 +1,12 @@
 schemaVersion: "1.0"
 sourceProject: "C:/work/AI/PhotoKit"
-analyzedAt: "2026-08-08"
+analyzedAt: "2026-08-10"
 analysis:
   status: "verified"
   analyzerVersion: "1.0"
   selectedModule: "app"
   selectedVariant: "release"
-  validatedAt: "2026-08-08"
+  validatedAt: "2026-08-10"
   errors: []
   warnings:
     - "Website screenshots are selected Figma captures aligned with current layouts, not device screenshots from a release build."
@@ -473,6 +473,14 @@ languages:
   source: "en-US"
   targets:
     - "zh-CN"
+  websiteTargets:
+    - "zh-CN"
+    - "ja-JP"
+    - "ko-KR"
+    - "es-ES"
+    - "fr-FR"
+    - "de-DE"
+    - "pt-BR"
   availableInApp:
     - "en-US"
     - "zh-CN"
@@ -515,6 +523,9 @@ screenshots:
 
 googlePlayUrl: ""
 websiteUrl: ""
+searchConsole:
+  verificationFileName: "google939576fea7c9232c.html"
+  verificationContent: "google-site-verification: google939576fea7c9232c.html"
 editorial:
   publishedAt: ""
   updatedAt: ""
