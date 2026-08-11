@@ -1,34 +1,34 @@
 schemaVersion: '1.0'
 projectPath: C:/work/AI/PhotoKit
 outputRoot: .
-createdAt: '2026-08-11T06:54:08.658922+00:00'
-updatedAt: '2026-08-11T06:54:08.658922+00:00'
+createdAt: '2026-08-11T07:00:40.857337+00:00'
+updatedAt: '2026-08-11T07:00:40.857337+00:00'
 status: draft
 stages:
   analyzer:
     status: completed
     output: app-info.yaml
-    validatedAt: '2026-08-11T06:54:08.658922+00:00'
+    validatedAt: '2026-08-11T07:00:40.857337+00:00'
     error: ''
   website:
     status: completed
     output: index.html
-    validatedAt: '2026-08-11T06:54:08.658922+00:00'
+    validatedAt: '2026-08-11T07:00:40.857337+00:00'
     error: ''
   seoGeo:
     status: completed
     output: seo-geo/
-    validatedAt: '2026-08-11T06:54:08.658922+00:00'
+    validatedAt: '2026-08-11T07:00:40.857337+00:00'
     error: ''
   aso:
     status: blocked
     output: aso/
-    validatedAt: '2026-08-11T06:54:08.658922+00:00'
+    validatedAt: '2026-08-11T07:00:40.857337+00:00'
     error: googlePlayUrl is missing
   blog:
     status: completed
     output: blog/
-    validatedAt: '2026-08-11T06:54:08.658922+00:00'
+    validatedAt: '2026-08-11T07:00:40.857337+00:00'
     error: ''
 review:
   status: draft
