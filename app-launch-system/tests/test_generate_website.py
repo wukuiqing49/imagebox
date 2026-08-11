@@ -295,12 +295,63 @@ class GenerateWebsiteTests(unittest.TestCase):
         verification = self.output / "google1234567890abcdef.html"
         self.assertEqual("google-site-verification: google1234567890abcdef.html\n", verification.read_text(encoding="utf-8"))
         worker = (self.output / "_worker.js").read_text(encoding="utf-8")
-        self.assertIn('const verificationPath = "/google1234567890abcdef.html";', worker)
-        self.assertIn('const verificationContent = "google-site-verification: google1234567890abcdef.html\\n";', worker)
+        self.assertIn('"/google1234567890abcdef.html"', worker)
+        self.assertIn('"content": "google-site-verification: google1234567890abcdef.html\\n"', worker)
         manifest = json.loads((self.output / "static-site-manifest.json").read_text(encoding="utf-8"))
         self.assertIn("google1234567890abcdef.html", manifest["files"])
         self.assertIn("_worker.js", manifest["files"])
         self.assertNotIn("_redirects", manifest["files"])
+
+    def test_bing_verification_file_is_generated_and_manifested(self) -> None:
+        data = self.app_data()
+        data["bingWebmaster"] = {
+            "verificationFileName": "BingSiteAuth.xml",
+            "verificationContent": (
+                '<?xml version="1.0"?>\n'
+                "<users>\n"
+                "  <user>DC4AB582C527A7A168FC391B84B8995E</user>\n"
+                "</users>"
+            ),
+        }
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        generate(app_info, self.output, self.locales)
+        verification = self.output / "BingSiteAuth.xml"
+        self.assertIn("DC4AB582C527A7A168FC391B84B8995E", verification.read_text(encoding="utf-8"))
+        worker = (self.output / "_worker.js").read_text(encoding="utf-8")
+        self.assertIn('"/BingSiteAuth.xml"', worker)
+        self.assertIn("application/xml; charset=UTF-8", worker)
+        manifest = json.loads((self.output / "static-site-manifest.json").read_text(encoding="utf-8"))
+        self.assertIn("BingSiteAuth.xml", manifest["files"])
+        readiness = yaml.safe_load((self.output / "launch-readiness.yaml").read_text(encoding="utf-8"))
+        self.assertEqual("configured", readiness["bingWebmaster"]["status"])
+        self.assertEqual("not-configured", readiness["indexNow"]["status"])
+
+    def test_bing_meta_tag_and_indexnow_key_are_generated(self) -> None:
+        data = self.app_data()
+        data["bingWebmaster"] = {"verificationToken": "msvalidate.01=bing-token_123"}
+        data["indexNow"] = {"key": "1234567890abcdef1234567890abcdef"}
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        generate(app_info, self.output, self.locales)
+        index = (self.output / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<meta name="msvalidate.01" content="bing-token_123">', index)
+        key_file = self.output / "1234567890abcdef1234567890abcdef.txt"
+        self.assertEqual("1234567890abcdef1234567890abcdef\n", key_file.read_text(encoding="utf-8"))
+        manifest = json.loads((self.output / "static-site-manifest.json").read_text(encoding="utf-8"))
+        self.assertIn(key_file.name, manifest["files"])
+
+    def test_invalid_bing_verification_xml_stops_generation(self) -> None:
+        data = self.app_data()
+        data["bingWebmaster"] = {
+            "verificationFileName": "BingSiteAuth.xml",
+            "verificationContent": "<invalid />",
+        }
+        app_info = self.root / "app-info.yaml"
+        app_info.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+        with self.assertRaisesRegex(GenerationError, "root element must be users"):
+            generate(app_info, self.output, self.locales)
+        self.assertFalse(self.output.exists())
 
     def test_invalid_search_console_html_file_configuration_stops_generation(self) -> None:
         data = self.app_data()

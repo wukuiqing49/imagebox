@@ -6,8 +6,8 @@ pages:
     description: Compressez, redimensionnez, convertissez et nettoyez les métadonnées
       des photos sur Android, avec des outils de portrait, d'identité et de QR.
     primaryQuery: traitement photo par lots Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/
+    robots: index,follow
     social:
       title: Batch Photo - flux photo pour Android
       description: Compressez, redimensionnez, convertissez et nettoyez les métadonnées
@@ -17,8 +17,8 @@ pages:
     description: Organisez les opérations sur plusieurs photos et suivez la progression
       des tâches.
     primaryQuery: Flux par lots
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/flux-par-lots/
+    robots: index,follow
     social:
       title: Flux par lots - Batch Photo
       description: Organisez les opérations sur plusieurs photos et suivez la progression
@@ -28,8 +28,8 @@ pages:
     description: Configurez la taille, les dimensions, les proportions et les sorties
       JPG, PNG ou WebP.
     primaryQuery: Compresser, redimensionner et convertir
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/compresser-redimensionner-et-convertir/
+    robots: index,follow
     social:
       title: Compresser, redimensionner et convertir - Batch Photo
       description: Configurez la taille, les dimensions, les proportions et les sorties
@@ -39,8 +39,8 @@ pages:
     description: Ajoutez un filigrane texte ou logo, réglez sa position et vérifiez
       le résultat.
     primaryQuery: Filigranes photo
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/filigranes-photo/
+    robots: index,follow
     social:
       title: Filigranes photo - Batch Photo
       description: Ajoutez un filigrane texte ou logo, réglez sa position et vérifiez
@@ -50,8 +50,8 @@ pages:
     description: Vérifiez et supprimez la localisation, l'appareil, la date, l'auteur
       et les métadonnées EXIF.
     primaryQuery: Nettoyage de la confidentialité
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/nettoyage-de-la-confidentialité/
+    robots: index,follow
     social:
       title: Nettoyage de la confidentialité - Batch Photo
       description: Vérifiez et supprimez la localisation, l'appareil, la date, l'auteur
@@ -61,8 +61,8 @@ pages:
     description: Détectez et masquez les visages, textes, QR codes et codes-barres
       dans les images.
     primaryQuery: Masquer les informations sensibles
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/masquer-les-informations-sensibles/
+    robots: index,follow
     social:
       title: Masquer les informations sensibles - Batch Photo
       description: Détectez et masquez les visages, textes, QR codes et codes-barres
@@ -72,8 +72,8 @@ pages:
     description: Préparez des portraits avec des arrière-plans, dimensions et mises
       en page imprimées configurables.
     primaryQuery: Outils photo d'identité
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/outils-photo-d-identité/
+    robots: index,follow
     social:
       title: Outils photo d'identité - Batch Photo
       description: Préparez des portraits avec des arrière-plans, dimensions et mises
@@ -83,8 +83,8 @@ pages:
     description: Détectez la personne sur l'appareil et remplacez l'arrière-plan qui
       l'entoure.
     primaryQuery: Arrière-plan de portrait
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/arrière-plan-de-portrait/
+    robots: index,follow
     social:
       title: Arrière-plan de portrait - Batch Photo
       description: Détectez la personne sur l'appareil et remplacez l'arrière-plan
@@ -93,8 +93,8 @@ pages:
     title: Outils QR - Batch Photo
     description: Créez, scannez, personnalisez et exportez des QR codes et des affiches.
     primaryQuery: Outils QR
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/outils-qr/
+    robots: index,follow
     social:
       title: Outils QR - Batch Photo
       description: Créez, scannez, personnalisez et exportez des QR codes et des affiches.
@@ -103,8 +103,8 @@ pages:
     description: Renommez des fichiers, créez des archives ZIP ou combinez des images
       en PDF.
     primaryQuery: Renommage, ZIP et PDF par lots
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/renommage-zip-et-pdf-par-lots/
+    robots: index,follow
     social:
       title: Renommage, ZIP et PDF par lots - Batch Photo
       description: Renommez des fichiers, créez des archives ZIP ou combinez des images
@@ -114,8 +114,8 @@ pages:
     description: Associez deux téléphones Android proches avec un QR code temporaire
       et transférez des fichiers.
     primaryQuery: Transfert de fichiers QR à proximité
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/fr-FR/features/transfert-de-fichiers-qr-à-proximité/
+    robots: index,follow
     social:
       title: Transfert de fichiers QR à proximité - Batch Photo
       description: Associez deux téléphones Android proches avec un QR code temporaire

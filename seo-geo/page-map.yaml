@@ -3,12 +3,12 @@ pages:
 - locale: en-US
   path: /
   type: home
-  status: blocked
+  status: ready
 - locale: en-US
   path: /features/batch-workflows/
   type: feature
   contentId: batch-workflows
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/batch-workflows/
   type: guide
@@ -18,7 +18,7 @@ pages:
   path: /features/compress-resize-convert/
   type: feature
   contentId: compress-resize-convert
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/compress-resize-convert/
   type: guide
@@ -28,7 +28,7 @@ pages:
   path: /features/watermark/
   type: feature
   contentId: watermark
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/watermark/
   type: guide
@@ -38,7 +38,7 @@ pages:
   path: /features/privacy-cleanup/
   type: feature
   contentId: privacy-cleanup
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/privacy-cleanup/
   type: guide
@@ -48,7 +48,7 @@ pages:
   path: /features/privacy-redaction/
   type: feature
   contentId: privacy-redaction
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/privacy-redaction/
   type: guide
@@ -58,7 +58,7 @@ pages:
   path: /features/id-photo/
   type: feature
   contentId: id-photo
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/id-photo/
   type: guide
@@ -68,7 +68,7 @@ pages:
   path: /features/portrait-background/
   type: feature
   contentId: portrait-background
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/portrait-background/
   type: guide
@@ -78,7 +78,7 @@ pages:
   path: /features/qr-tools/
   type: feature
   contentId: qr-tools
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/qr-tools/
   type: guide
@@ -88,7 +88,7 @@ pages:
   path: /features/file-utilities/
   type: feature
   contentId: file-utilities
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/file-utilities/
   type: guide
@@ -98,7 +98,7 @@ pages:
   path: /features/qr-transfer/
   type: feature
   contentId: qr-transfer
-  status: blocked
+  status: ready
 - locale: en-US
   path: /blog/qr-transfer/
   type: guide
@@ -107,12 +107,12 @@ pages:
 - locale: zh-CN
   path: /zh-CN/
   type: home
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /zh-CN/features/批处理工作流/
   type: feature
   contentId: batch-workflows
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/批处理工作流/
   type: guide
@@ -122,7 +122,7 @@ pages:
   path: /zh-CN/features/压缩-尺寸与格式转换/
   type: feature
   contentId: compress-resize-convert
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/压缩-尺寸与格式转换/
   type: guide
@@ -132,7 +132,7 @@ pages:
   path: /zh-CN/features/图片水印/
   type: feature
   contentId: watermark
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/图片水印/
   type: guide
@@ -142,7 +142,7 @@ pages:
   path: /zh-CN/features/图片隐私清理/
   type: feature
   contentId: privacy-cleanup
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/图片隐私清理/
   type: guide
@@ -152,7 +152,7 @@ pages:
   path: /zh-CN/features/敏感信息遮盖/
   type: feature
   contentId: privacy-redaction
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/敏感信息遮盖/
   type: guide
@@ -162,7 +162,7 @@ pages:
   path: /zh-CN/features/证件照工具/
   type: feature
   contentId: id-photo
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/证件照工具/
   type: guide
@@ -172,7 +172,7 @@ pages:
   path: /zh-CN/features/人像换背景/
   type: feature
   contentId: portrait-background
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/人像换背景/
   type: guide
@@ -182,7 +182,7 @@ pages:
   path: /zh-CN/features/二维码工具/
   type: feature
   contentId: qr-tools
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/二维码工具/
   type: guide
@@ -192,7 +192,7 @@ pages:
   path: /zh-CN/features/批量重命名-zip-与-pdf/
   type: feature
   contentId: file-utilities
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/批量重命名-zip-与-pdf/
   type: guide
@@ -202,7 +202,7 @@ pages:
   path: /zh-CN/features/附近二维码文件传输/
   type: feature
   contentId: qr-transfer
-  status: blocked
+  status: ready
 - locale: zh-CN
   path: /blog/zh-CN/附近二维码文件传输/
   type: guide
@@ -211,12 +211,12 @@ pages:
 - locale: ja-JP
   path: /ja-JP/
   type: home
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /ja-JP/features/一括処理ワークフロー/
   type: feature
   contentId: batch-workflows
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/一括処理ワークフロー/
   type: guide
@@ -226,7 +226,7 @@ pages:
   path: /ja-JP/features/圧縮-サイズ変更-変換/
   type: feature
   contentId: compress-resize-convert
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/圧縮-サイズ変更-変換/
   type: guide
@@ -236,7 +236,7 @@ pages:
   path: /ja-JP/features/写真の透かし/
   type: feature
   contentId: watermark
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/写真の透かし/
   type: guide
@@ -246,7 +246,7 @@ pages:
   path: /ja-JP/features/写真のプライバシー整理/
   type: feature
   contentId: privacy-cleanup
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/写真のプライバシー整理/
   type: guide
@@ -256,7 +256,7 @@ pages:
   path: /ja-JP/features/機密情報の隠し処理/
   type: feature
   contentId: privacy-redaction
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/機密情報の隠し処理/
   type: guide
@@ -266,7 +266,7 @@ pages:
   path: /ja-JP/features/証明写真ツール/
   type: feature
   contentId: id-photo
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/証明写真ツール/
   type: guide
@@ -276,7 +276,7 @@ pages:
   path: /ja-JP/features/人物写真の背景変更/
   type: feature
   contentId: portrait-background
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/人物写真の背景変更/
   type: guide
@@ -286,7 +286,7 @@ pages:
   path: /ja-JP/features/qr-ツール/
   type: feature
   contentId: qr-tools
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/qr-ツール/
   type: guide
@@ -296,7 +296,7 @@ pages:
   path: /ja-JP/features/一括名前変更-zip-pdf/
   type: feature
   contentId: file-utilities
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/一括名前変更-zip-pdf/
   type: guide
@@ -306,7 +306,7 @@ pages:
   path: /ja-JP/features/近距離-qr-ファイル転送/
   type: feature
   contentId: qr-transfer
-  status: blocked
+  status: ready
 - locale: ja-JP
   path: /blog/ja-JP/近距離-qr-ファイル転送/
   type: guide
@@ -315,12 +315,12 @@ pages:
 - locale: ko-KR
   path: /ko-KR/
   type: home
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /ko-KR/features/일괄-처리-작업-흐름/
   type: feature
   contentId: batch-workflows
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/일괄-처리-작업-흐름/
   type: guide
@@ -330,7 +330,7 @@ pages:
   path: /ko-KR/features/압축-크기-조정-변환/
   type: feature
   contentId: compress-resize-convert
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/압축-크기-조정-변환/
   type: guide
@@ -340,7 +340,7 @@ pages:
   path: /ko-KR/features/사진-워터마크/
   type: feature
   contentId: watermark
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/사진-워터마크/
   type: guide
@@ -350,7 +350,7 @@ pages:
   path: /ko-KR/features/사진-개인정보-정리/
   type: feature
   contentId: privacy-cleanup
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/사진-개인정보-정리/
   type: guide
@@ -360,7 +360,7 @@ pages:
   path: /ko-KR/features/민감-정보-가리기/
   type: feature
   contentId: privacy-redaction
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/민감-정보-가리기/
   type: guide
@@ -370,7 +370,7 @@ pages:
   path: /ko-KR/features/증명사진-도구/
   type: feature
   contentId: id-photo
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/증명사진-도구/
   type: guide
@@ -380,7 +380,7 @@ pages:
   path: /ko-KR/features/인물-배경-교체/
   type: feature
   contentId: portrait-background
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/인물-배경-교체/
   type: guide
@@ -390,7 +390,7 @@ pages:
   path: /ko-KR/features/qr-도구/
   type: feature
   contentId: qr-tools
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/qr-도구/
   type: guide
@@ -400,7 +400,7 @@ pages:
   path: /ko-KR/features/일괄-이름-변경-zip-pdf/
   type: feature
   contentId: file-utilities
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/일괄-이름-변경-zip-pdf/
   type: guide
@@ -410,7 +410,7 @@ pages:
   path: /ko-KR/features/근거리-qr-파일-전송/
   type: feature
   contentId: qr-transfer
-  status: blocked
+  status: ready
 - locale: ko-KR
   path: /blog/ko-KR/근거리-qr-파일-전송/
   type: guide
@@ -419,12 +419,12 @@ pages:
 - locale: es-ES
   path: /es-ES/
   type: home
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /es-ES/features/flujos-por-lotes/
   type: feature
   contentId: batch-workflows
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/flujos-por-lotes/
   type: guide
@@ -434,7 +434,7 @@ pages:
   path: /es-ES/features/comprimir-cambiar-tamaño-y-convertir/
   type: feature
   contentId: compress-resize-convert
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/comprimir-cambiar-tamaño-y-convertir/
   type: guide
@@ -444,7 +444,7 @@ pages:
   path: /es-ES/features/marcas-de-agua/
   type: feature
   contentId: watermark
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/marcas-de-agua/
   type: guide
@@ -454,7 +454,7 @@ pages:
   path: /es-ES/features/limpieza-de-privacidad/
   type: feature
   contentId: privacy-cleanup
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/limpieza-de-privacidad/
   type: guide
@@ -464,7 +464,7 @@ pages:
   path: /es-ES/features/ocultar-información-sensible/
   type: feature
   contentId: privacy-redaction
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/ocultar-información-sensible/
   type: guide
@@ -474,7 +474,7 @@ pages:
   path: /es-ES/features/herramientas-para-fotos-de-documento/
   type: feature
   contentId: id-photo
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/herramientas-para-fotos-de-documento/
   type: guide
@@ -484,7 +484,7 @@ pages:
   path: /es-ES/features/cambiar-fondos-de-retrato/
   type: feature
   contentId: portrait-background
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/cambiar-fondos-de-retrato/
   type: guide
@@ -494,7 +494,7 @@ pages:
   path: /es-ES/features/herramientas-qr/
   type: feature
   contentId: qr-tools
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/herramientas-qr/
   type: guide
@@ -504,7 +504,7 @@ pages:
   path: /es-ES/features/renombrar-zip-y-pdf-por-lotes/
   type: feature
   contentId: file-utilities
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/renombrar-zip-y-pdf-por-lotes/
   type: guide
@@ -514,7 +514,7 @@ pages:
   path: /es-ES/features/transferencia-de-archivos-por-qr-cercano/
   type: feature
   contentId: qr-transfer
-  status: blocked
+  status: ready
 - locale: es-ES
   path: /blog/es-ES/transferencia-de-archivos-por-qr-cercano/
   type: guide
@@ -523,12 +523,12 @@ pages:
 - locale: fr-FR
   path: /fr-FR/
   type: home
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /fr-FR/features/flux-par-lots/
   type: feature
   contentId: batch-workflows
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/flux-par-lots/
   type: guide
@@ -538,7 +538,7 @@ pages:
   path: /fr-FR/features/compresser-redimensionner-et-convertir/
   type: feature
   contentId: compress-resize-convert
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/compresser-redimensionner-et-convertir/
   type: guide
@@ -548,7 +548,7 @@ pages:
   path: /fr-FR/features/filigranes-photo/
   type: feature
   contentId: watermark
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/filigranes-photo/
   type: guide
@@ -558,7 +558,7 @@ pages:
   path: /fr-FR/features/nettoyage-de-la-confidentialité/
   type: feature
   contentId: privacy-cleanup
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/nettoyage-de-la-confidentialité/
   type: guide
@@ -568,7 +568,7 @@ pages:
   path: /fr-FR/features/masquer-les-informations-sensibles/
   type: feature
   contentId: privacy-redaction
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/masquer-les-informations-sensibles/
   type: guide
@@ -578,7 +578,7 @@ pages:
   path: /fr-FR/features/outils-photo-d-identité/
   type: feature
   contentId: id-photo
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/outils-photo-d-identité/
   type: guide
@@ -588,7 +588,7 @@ pages:
   path: /fr-FR/features/arrière-plan-de-portrait/
   type: feature
   contentId: portrait-background
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/arrière-plan-de-portrait/
   type: guide
@@ -598,7 +598,7 @@ pages:
   path: /fr-FR/features/outils-qr/
   type: feature
   contentId: qr-tools
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/outils-qr/
   type: guide
@@ -608,7 +608,7 @@ pages:
   path: /fr-FR/features/renommage-zip-et-pdf-par-lots/
   type: feature
   contentId: file-utilities
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/renommage-zip-et-pdf-par-lots/
   type: guide
@@ -618,7 +618,7 @@ pages:
   path: /fr-FR/features/transfert-de-fichiers-qr-à-proximité/
   type: feature
   contentId: qr-transfer
-  status: blocked
+  status: ready
 - locale: fr-FR
   path: /blog/fr-FR/transfert-de-fichiers-qr-à-proximité/
   type: guide
@@ -627,12 +627,12 @@ pages:
 - locale: de-DE
   path: /de-DE/
   type: home
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /de-DE/features/stapelverarbeitungs-workflows/
   type: feature
   contentId: batch-workflows
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/stapelverarbeitungs-workflows/
   type: guide
@@ -642,7 +642,7 @@ pages:
   path: /de-DE/features/komprimieren-skalieren-und-konvertieren/
   type: feature
   contentId: compress-resize-convert
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/komprimieren-skalieren-und-konvertieren/
   type: guide
@@ -652,7 +652,7 @@ pages:
   path: /de-DE/features/foto-wasserzeichen/
   type: feature
   contentId: watermark
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/foto-wasserzeichen/
   type: guide
@@ -662,7 +662,7 @@ pages:
   path: /de-DE/features/datenschutzbereinigung-für-fotos/
   type: feature
   contentId: privacy-cleanup
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/datenschutzbereinigung-für-fotos/
   type: guide
@@ -672,7 +672,7 @@ pages:
   path: /de-DE/features/sensible-informationen-abdecken/
   type: feature
   contentId: privacy-redaction
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/sensible-informationen-abdecken/
   type: guide
@@ -682,7 +682,7 @@ pages:
   path: /de-DE/features/passfoto-werkzeuge/
   type: feature
   contentId: id-photo
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/passfoto-werkzeuge/
   type: guide
@@ -692,7 +692,7 @@ pages:
   path: /de-DE/features/porträthintergrund-ändern/
   type: feature
   contentId: portrait-background
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/porträthintergrund-ändern/
   type: guide
@@ -702,7 +702,7 @@ pages:
   path: /de-DE/features/qr-werkzeuge/
   type: feature
   contentId: qr-tools
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/qr-werkzeuge/
   type: guide
@@ -712,7 +712,7 @@ pages:
   path: /de-DE/features/stapel-umbenennung-zip-und-pdf/
   type: feature
   contentId: file-utilities
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/stapel-umbenennung-zip-und-pdf/
   type: guide
@@ -722,7 +722,7 @@ pages:
   path: /de-DE/features/qr-dateiübertragung-in-der-nähe/
   type: feature
   contentId: qr-transfer
-  status: blocked
+  status: ready
 - locale: de-DE
   path: /blog/de-DE/qr-dateiübertragung-in-der-nähe/
   type: guide
@@ -731,12 +731,12 @@ pages:
 - locale: pt-BR
   path: /pt-BR/
   type: home
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /pt-BR/features/fluxos-em-lote/
   type: feature
   contentId: batch-workflows
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/fluxos-em-lote/
   type: guide
@@ -746,7 +746,7 @@ pages:
   path: /pt-BR/features/comprimir-redimensionar-e-converter/
   type: feature
   contentId: compress-resize-convert
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/comprimir-redimensionar-e-converter/
   type: guide
@@ -756,7 +756,7 @@ pages:
   path: /pt-BR/features/marca-d-água-em-fotos/
   type: feature
   contentId: watermark
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/marca-d-água-em-fotos/
   type: guide
@@ -766,7 +766,7 @@ pages:
   path: /pt-BR/features/limpeza-de-privacidade/
   type: feature
   contentId: privacy-cleanup
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/limpeza-de-privacidade/
   type: guide
@@ -776,7 +776,7 @@ pages:
   path: /pt-BR/features/ocultar-informações-sensíveis/
   type: feature
   contentId: privacy-redaction
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/ocultar-informações-sensíveis/
   type: guide
@@ -786,7 +786,7 @@ pages:
   path: /pt-BR/features/ferramentas-de-foto-para-documentos/
   type: feature
   contentId: id-photo
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/ferramentas-de-foto-para-documentos/
   type: guide
@@ -796,7 +796,7 @@ pages:
   path: /pt-BR/features/troca-de-fundo-de-retrato/
   type: feature
   contentId: portrait-background
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/troca-de-fundo-de-retrato/
   type: guide
@@ -806,7 +806,7 @@ pages:
   path: /pt-BR/features/ferramentas-qr/
   type: feature
   contentId: qr-tools
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/ferramentas-qr/
   type: guide
@@ -816,7 +816,7 @@ pages:
   path: /pt-BR/features/renomear-zip-e-pdf-em-lote/
   type: feature
   contentId: file-utilities
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/renomear-zip-e-pdf-em-lote/
   type: guide
@@ -826,7 +826,7 @@ pages:
   path: /pt-BR/features/transferência-de-arquivos-por-qr-próximo/
   type: feature
   contentId: qr-transfer
-  status: blocked
+  status: ready
 - locale: pt-BR
   path: /blog/pt-BR/transferência-de-arquivos-por-qr-próximo/
   type: guide

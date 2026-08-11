@@ -14,6 +14,7 @@ import re
 import shutil
 import sys
 import tempfile
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urljoin, urlparse
@@ -37,6 +38,9 @@ TOKEN_PATTERN = re.compile(r"\{\{[^{}]+\}\}")
 LOCAL_REFERENCE = re.compile(r"(?:href|src)=[\"']([^\"']+)[\"']", re.IGNORECASE)
 SEARCH_CONSOLE_TOKEN = re.compile(r"^[A-Za-z0-9_-]+$")
 SEARCH_CONSOLE_FILE = re.compile(r"^google[A-Za-z0-9_-]+\.html$")
+BING_WEBMASTER_TOKEN = re.compile(r"^[A-Za-z0-9_-]+$")
+BING_WEBMASTER_FILE = "BingSiteAuth.xml"
+INDEXNOW_KEY = re.compile(r"^[A-Za-z0-9_-]{8,128}$")
 
 
 ENGLISH_UI = {
@@ -220,6 +224,74 @@ def search_console_settings(app: dict) -> tuple[str, tuple[str, str] | None]:
             )
         verification_file = (file_name, file_content + "\n")
     return tag, verification_file
+
+
+def bing_webmaster_settings(app: dict) -> tuple[str, tuple[str, str] | None]:
+    """Resolve optional Bing Webmaster meta-tag and BingSiteAuth.xml data."""
+    config = app.get("bingWebmaster") or {}
+    if not isinstance(config, dict):
+        raise GenerationError("bingWebmaster must be a mapping")
+
+    raw_token = str(config.get("verificationToken") or "").strip()
+    token = raw_token
+    if token.lower().startswith("msvalidate.01="):
+        token = token.split("=", 1)[1].strip()
+    meta_match = re.fullmatch(r"<meta[^>]+content=[\"']([^\"']+)[\"'][^>]*>", token, re.IGNORECASE)
+    if meta_match:
+        token = meta_match.group(1).strip()
+    if token and not BING_WEBMASTER_TOKEN.fullmatch(token):
+        raise GenerationError(
+            "bingWebmaster.verificationToken must contain only the Bing token, "
+            "or an msvalidate.01=... value"
+        )
+    tag = f'<meta name="msvalidate.01" content="{esc(token)}">' if token else ""
+
+    file_name = str(config.get("verificationFileName") or "").strip()
+    file_content = str(config.get("verificationContent") or "").strip()
+    if bool(file_name) != bool(file_content):
+        raise GenerationError(
+            "bingWebmaster.verificationFileName and verificationContent must be provided together"
+        )
+    verification_file = None
+    if file_name:
+        if file_name != BING_WEBMASTER_FILE:
+            raise GenerationError(
+                f"bingWebmaster.verificationFileName must be exactly {BING_WEBMASTER_FILE}"
+            )
+        try:
+            root = ET.fromstring(file_content)
+        except ET.ParseError as error:
+            raise GenerationError("bingWebmaster.verificationContent must be valid XML") from error
+        if root.tag.rsplit("}", 1)[-1] != "users":
+            raise GenerationError("bingWebmaster.verificationContent root element must be users")
+        users = [str(item.text or "").strip() for item in root if item.tag.rsplit("}", 1)[-1] == "user"]
+        if not users or any(not BING_WEBMASTER_TOKEN.fullmatch(user) for user in users):
+            raise GenerationError("bingWebmaster.verificationContent must contain non-empty user tokens")
+        verification_file = (file_name, file_content + "\n")
+    return tag, verification_file
+
+
+def indexnow_settings(app: dict) -> tuple[str, str] | None:
+    """Resolve an optional public IndexNow key file."""
+    config = app.get("indexNow") or {}
+    if not isinstance(config, dict):
+        raise GenerationError("indexNow must be a mapping")
+    key = str(config.get("key") or "").strip()
+    file_name = str(config.get("keyFileName") or "").strip()
+    if not key and file_name:
+        raise GenerationError("indexNow.key is required when indexNow.keyFileName is set")
+    if not key:
+        return None
+    if not INDEXNOW_KEY.fullmatch(key):
+        raise GenerationError("indexNow.key must be 8-128 letters, numbers, hyphens, or underscores")
+    expected_name = f"{key}.txt"
+    if file_name and file_name != expected_name:
+        raise GenerationError(f"indexNow.keyFileName must be {expected_name}")
+    return expected_name, key + "\n"
+
+
+def verification_content_type(file_name: str) -> str:
+    return "application/xml; charset=UTF-8" if file_name.lower().endswith(".xml") else "text/html; charset=UTF-8"
 
 
 def load_organization(path: Path | None) -> dict:
@@ -2042,6 +2114,21 @@ def write_launch_artifacts(
         if locale != source and str(contents[locale].get("inheritFrom") or "").strip()
     )
     skipped = [str(feature.get("id") or "") for feature in features if str(feature.get("id") or "") not in ready_ids]
+    bing_config = app.get("bingWebmaster") or {}
+    bing_configured = bool(
+        isinstance(bing_config, dict)
+        and (
+            str(bing_config.get("verificationToken") or "").strip()
+            or (
+                str(bing_config.get("verificationFileName") or "").strip()
+                and str(bing_config.get("verificationContent") or "").strip()
+            )
+        )
+    )
+    indexnow_config = app.get("indexNow") or {}
+    indexnow_configured = bool(
+        isinstance(indexnow_config, dict) and str(indexnow_config.get("key") or "").strip()
+    )
     warnings = []
     if not base_url:
         warnings.append("websiteUrl is missing; canonical URLs, hreflang URLs, Open Graph URLs, and sitemap locations are blocked")
@@ -2056,6 +2143,11 @@ def write_launch_artifacts(
         "content": {"verifiedFeatures": len(features), "readyFeatures": len(ready), "skippedFeatures": skipped},
         "seoGeo": {"status": seo_status, "websiteUrl": base_url},
         "aso": {"status": aso_status, "googlePlayUrl": google_play_url},
+        "bingWebmaster": {
+            "status": "configured" if bing_configured else "not-configured",
+            "verificationFile": str(bing_config.get("verificationFileName") or "") if isinstance(bing_config, dict) else "",
+        },
+        "indexNow": {"status": "configured" if indexnow_configured else "not-configured"},
         "localization": localization_rows,
         "publishReady": bool(base_url and google_play_url and not locale_warnings),
         "warnings": warnings,
@@ -2168,6 +2260,9 @@ def render_site(
     if video_url:
         youtube_embed_url(video_url)
     search_console_tag, search_console_file = search_console_settings(app)
+    bing_webmaster_tag, bing_webmaster_file = bing_webmaster_settings(app)
+    indexnow_file = indexnow_settings(app)
+    verification_files = [item for item in (search_console_file, bing_webmaster_file) if item]
     base_url = website_url.rstrip("/") + "/" if website_url else ""
     package_name = str(app.get("packageName") or "")
     app_name = str(app.get("name") or "")
@@ -2276,6 +2371,7 @@ def render_site(
                 "LANGUAGE_SWITCHER": switcher,
                 "LOCALE_ROUTES_JSON": routes_json,
                 "CANONICAL_TAGS": canonical_tags(base_url, locale, source, locales, page),
+                "BING_WEBMASTER_TAG": bing_webmaster_tag if locale == source else "",
                 "SKIP_TO_CONTENT": esc(nested(content, "common.skipToContent")),
                 "PRIMARY_NAV_LABEL": esc(nested(content, "navigation.primaryLabel")),
                 "FOOTER_NAV_LABEL": esc(nested(content, "navigation.footerLabel")),
@@ -2331,6 +2427,7 @@ def render_site(
             "META_DESCRIPTION": esc(nested(content, "home.metaDescription")),
             "THEME_COLOR": theme_color,
             "SEARCH_CONSOLE_TAG": search_console_tag if locale == source else "",
+            "BING_WEBMASTER_TAG": bing_webmaster_tag if locale == source else "",
             "OPEN_GRAPH_TAGS": open_graph,
             "SOFTWARE_APPLICATION_JSON_LD": json.dumps(software_data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
             "BLOG_NAV_ITEM": blog_nav_item,
@@ -2561,25 +2658,33 @@ def render_site(
         render_template("404.html", not_found_values), encoding="utf-8"
     )
     shutil.copy2(TEMPLATE_ROOT / "_headers", stage / "_headers")
-    if search_console_file:
-        file_name, file_content = search_console_file
+    for file_name, file_content in verification_files:
         (stage / file_name).write_text(file_content, encoding="utf-8")
+    if indexnow_file:
+        indexnow_name, indexnow_content = indexnow_file
+        (stage / indexnow_name).write_text(indexnow_content, encoding="utf-8")
+    if verification_files:
         # Cloudflare Pages Clean URLs redirects .html paths before _redirects runs.
+        verification_routes = {
+            "/" + file_name: {
+                "content": file_content,
+                "contentType": verification_content_type(file_name),
+            }
+            for file_name, file_content in verification_files
+        }
         worker = (
-            "const verificationPath = "
-            + json.dumps("/" + file_name)
-            + ";\n"
-            "const verificationContent = "
-            + json.dumps(file_content)
+            "const verificationRoutes = "
+            + json.dumps(verification_routes, ensure_ascii=False)
             + ";\n\n"
             "export default {\n"
             "  async fetch(request, env) {\n"
             "    const url = new URL(request.url);\n"
-            "    if (url.pathname === verificationPath) {\n"
-            "      return new Response(verificationContent, {\n"
+            "    const verification = verificationRoutes[url.pathname];\n"
+            "    if (verification) {\n"
+            "      return new Response(verification.content, {\n"
             "        status: 200,\n"
             "        headers: {\n"
-            "          \"content-type\": \"text/html; charset=UTF-8\",\n"
+            "          \"content-type\": verification.contentType,\n"
             "          \"cache-control\": \"no-store\"\n"
             "        }\n"
             "      });\n"

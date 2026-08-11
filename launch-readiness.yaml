@@ -8,11 +8,16 @@ content:
   readyFeatures: 10
   skippedFeatures: []
 seoGeo:
-  status: blocked
-  websiteUrl: ''
+  status: draft
+  websiteUrl: https://imagebox.pages.dev/
 aso:
   status: blocked
   googlePlayUrl: ''
+bingWebmaster:
+  status: configured
+  verificationFile: BingSiteAuth.xml
+indexNow:
+  status: not-configured
 localization:
 - locale: en-US
   status: source
@@ -48,8 +53,6 @@ localization:
   screenshotReviewRequired: true
 publishReady: false
 warnings:
-- websiteUrl is missing; canonical URLs, hreflang URLs, Open Graph URLs, and sitemap
-  locations are blocked
 - googlePlayUrl is missing; store CTA and live ASO validation are blocked
 - editorial.publishedAt is missing; blog pages remain drafts and omit Article/HowTo
   date markup

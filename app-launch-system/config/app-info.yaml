@@ -89,6 +89,17 @@ screenshots:
 
 googlePlayUrl: ""
 websiteUrl: ""
+searchConsole:
+  verificationToken: ""
+  verificationFileName: ""
+  verificationContent: ""
+bingWebmaster:
+  verificationToken: ""
+  verificationFileName: ""
+  verificationContent: ""
+indexNow:
+  key: ""
+  keyFileName: ""
 editorial:
   publishedAt: ""
   updatedAt: ""

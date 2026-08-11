@@ -44,6 +44,7 @@ Write under `<output>/seo-geo/`:
 - Make titles and descriptions unique, accurate, and naturally localized.
 - Do not create doorway pages, hidden text, fabricated locations, or thin locale variants.
 - Mark estimated or tool-derived data with its source and collection date.
+- Use Bing Webmaster keyword or SEO data when supplied, label the provider and collection date, and never invent Bing search volume or ranking metrics.
 
 ## GEO Rules
 

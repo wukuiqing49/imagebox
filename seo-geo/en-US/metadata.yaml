@@ -6,8 +6,8 @@ pages:
     description: Process groups of photos with compression, resizing, conversion,
       privacy cleanup, portrait, ID photo, and QR tools on Android.
     primaryQuery: batch photo processing
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/
+    robots: index,follow
     social:
       title: Batch Photo - Android batch photo workflows
       description: Process groups of photos with compression, resizing, conversion,
@@ -16,8 +16,8 @@ pages:
     title: Batch workflows - Batch Photo
     description: Organize operations for multiple photos and keep task progress visible.
     primaryQuery: batch photo processing Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/batch-workflows/
+    robots: index,follow
     social:
       title: Batch workflows - Batch Photo
       description: Organize operations for multiple photos and keep task progress
@@ -27,8 +27,8 @@ pages:
     description: Configure file size, dimensions, aspect ratios, and JPG, PNG, or
       WebP output.
     primaryQuery: compress photos on Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/compress-resize-convert/
+    robots: index,follow
     social:
       title: Compress, resize, and convert - Batch Photo
       description: Configure file size, dimensions, aspect ratios, and JPG, PNG, or
@@ -38,8 +38,8 @@ pages:
     description: Add text or logo watermarks, control placement and appearance, and
       preview the result before export.
     primaryQuery: add watermark to photos Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/watermark/
+    robots: index,follow
     social:
       title: Photo watermarking - Batch Photo
       description: Add text or logo watermarks, control placement and appearance,
@@ -49,8 +49,8 @@ pages:
     description: Inspect and remove location, device, time, author, and EXIF metadata
       before export.
     primaryQuery: remove EXIF metadata Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/privacy-cleanup/
+    robots: index,follow
     social:
       title: Photo privacy cleanup - Batch Photo
       description: Inspect and remove location, device, time, author, and EXIF metadata
@@ -60,8 +60,8 @@ pages:
     description: Detect or manually mark sensitive regions and hide them with blur,
       pixelation, or a solid cover.
     primaryQuery: blur private information in photo
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/privacy-redaction/
+    robots: index,follow
     social:
       title: Sensitive content redaction - Batch Photo
       description: Detect or manually mark sensitive regions and hide them with blur,
@@ -71,8 +71,8 @@ pages:
     description: Prepare portraits with selectable backgrounds, custom dimensions,
       and print layouts.
     primaryQuery: ID photo maker Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/id-photo/
+    robots: index,follow
     social:
       title: ID photo tools - Batch Photo
       description: Prepare portraits with selectable backgrounds, custom dimensions,
@@ -82,8 +82,8 @@ pages:
     description: Detect a portrait subject on the device and replace the surrounding
       background.
     primaryQuery: change portrait background Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/portrait-background/
+    robots: index,follow
     social:
       title: Portrait backgrounds - Batch Photo
       description: Detect a portrait subject on the device and replace the surrounding
@@ -92,8 +92,8 @@ pages:
     title: QR tools - Batch Photo
     description: Create, scan, customize, and export QR codes and poster layouts.
     primaryQuery: QR code maker Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/qr-tools/
+    robots: index,follow
     social:
       title: QR tools - Batch Photo
       description: Create, scan, customize, and export QR codes and poster layouts.
@@ -102,8 +102,8 @@ pages:
     description: Rename groups of files, package selected photos into ZIP archives,
       or combine images into a PDF.
     primaryQuery: batch rename photos Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/file-utilities/
+    robots: index,follow
     social:
       title: Batch rename, ZIP, and PDF tools - Batch Photo
       description: Rename groups of files, package selected photos into ZIP archives,
@@ -113,8 +113,8 @@ pages:
     description: Pair two nearby Android phones with a short-lived QR code and transfer
       selected files directly without a developer cloud upload.
     primaryQuery: transfer photos between Android phones QR
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/features/qr-transfer/
+    robots: index,follow
     social:
       title: Nearby QR file transfer - Batch Photo
       description: Pair two nearby Android phones with a short-lived QR code and transfer

@@ -6,8 +6,8 @@ pages:
     description: Comprima, redimensione, converta e limpe metadados de fotos no Android,
       com ferramentas de retrato, documento e QR.
     primaryQuery: processamento de fotos em lote Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/
+    robots: index,follow
     social:
       title: Batch Photo - fluxos de fotos para Android
       description: Comprima, redimensione, converta e limpe metadados de fotos no
@@ -17,8 +17,8 @@ pages:
     description: Organize operações para várias fotos e acompanhe o progresso das
       tarefas.
     primaryQuery: Fluxos em lote
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/fluxos-em-lote/
+    robots: index,follow
     social:
       title: Fluxos em lote - Batch Photo
       description: Organize operações para várias fotos e acompanhe o progresso das
@@ -27,8 +27,8 @@ pages:
     title: Comprimir, redimensionar e converter - Batch Photo
     description: Configure tamanho, dimensões, proporções e saída JPG, PNG ou WebP.
     primaryQuery: Comprimir, redimensionar e converter
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/comprimir-redimensionar-e-converter/
+    robots: index,follow
     social:
       title: Comprimir, redimensionar e converter - Batch Photo
       description: Configure tamanho, dimensões, proporções e saída JPG, PNG ou WebP.
@@ -37,8 +37,8 @@ pages:
     description: Adicione marcas de texto ou logotipo, ajuste a posição e confira
       o resultado.
     primaryQuery: Marca-d'água em fotos
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/marca-d-água-em-fotos/
+    robots: index,follow
     social:
       title: Marca-d'água em fotos - Batch Photo
       description: Adicione marcas de texto ou logotipo, ajuste a posição e confira
@@ -48,8 +48,8 @@ pages:
     description: Confira e remova localização, dispositivo, horário, autor e metadados
       EXIF antes de exportar.
     primaryQuery: Limpeza de privacidade
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/limpeza-de-privacidade/
+    robots: index,follow
     social:
       title: Limpeza de privacidade - Batch Photo
       description: Confira e remova localização, dispositivo, horário, autor e metadados
@@ -59,8 +59,8 @@ pages:
     description: Detecte e cubra rostos, textos, códigos QR e códigos de barras nas
       imagens.
     primaryQuery: Ocultar informações sensíveis
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/ocultar-informações-sensíveis/
+    robots: index,follow
     social:
       title: Ocultar informações sensíveis - Batch Photo
       description: Detecte e cubra rostos, textos, códigos QR e códigos de barras
@@ -69,8 +69,8 @@ pages:
     title: Ferramentas de foto para documentos - Batch Photo
     description: Prepare retratos com fundos, dimensões e layouts de impressão configuráveis.
     primaryQuery: Ferramentas de foto para documentos
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/ferramentas-de-foto-para-documentos/
+    robots: index,follow
     social:
       title: Ferramentas de foto para documentos - Batch Photo
       description: Prepare retratos com fundos, dimensões e layouts de impressão configuráveis.
@@ -78,8 +78,8 @@ pages:
     title: Troca de fundo de retrato - Batch Photo
     description: Detecte a pessoa no dispositivo e substitua o fundo ao redor dela.
     primaryQuery: Troca de fundo de retrato
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/troca-de-fundo-de-retrato/
+    robots: index,follow
     social:
       title: Troca de fundo de retrato - Batch Photo
       description: Detecte a pessoa no dispositivo e substitua o fundo ao redor dela.
@@ -87,8 +87,8 @@ pages:
     title: Ferramentas QR - Batch Photo
     description: Crie, escaneie, personalize e exporte códigos QR e layouts de pôster.
     primaryQuery: Ferramentas QR
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/ferramentas-qr/
+    robots: index,follow
     social:
       title: Ferramentas QR - Batch Photo
       description: Crie, escaneie, personalize e exporte códigos QR e layouts de pôster.
@@ -96,8 +96,8 @@ pages:
     title: Renomear, ZIP e PDF em lote - Batch Photo
     description: Renomeie arquivos, crie ZIPs ou combine imagens em um PDF.
     primaryQuery: Renomear, ZIP e PDF em lote
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/renomear-zip-e-pdf-em-lote/
+    robots: index,follow
     social:
       title: Renomear, ZIP e PDF em lote - Batch Photo
       description: Renomeie arquivos, crie ZIPs ou combine imagens em um PDF.
@@ -106,8 +106,8 @@ pages:
     description: Conecte dois telefones Android próximos com um QR temporário e transfira
       arquivos.
     primaryQuery: Transferência de arquivos por QR próximo
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/pt-BR/features/transferência-de-arquivos-por-qr-próximo/
+    robots: index,follow
     social:
       title: Transferência de arquivos por QR próximo - Batch Photo
       description: Conecte dois telefones Android próximos com um QR temporário e

@@ -6,8 +6,8 @@ pages:
     description: Fotos auf Android stapelweise komprimieren, skalieren, konvertieren
       und Metadaten bereinigen, mit Porträt-, Passfoto- und QR-Werkzeugen.
     primaryQuery: Fotos stapelweise bearbeiten Android
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/
+    robots: index,follow
     social:
       title: Batch Photo - Fotoworkflows für Android
       description: Fotos auf Android stapelweise komprimieren, skalieren, konvertieren
@@ -17,8 +17,8 @@ pages:
     description: Mehrere Fotos gemeinsam bearbeiten und den Fortschritt der Aufgaben
       verfolgen.
     primaryQuery: Stapelverarbeitungs-Workflows
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/stapelverarbeitungs-workflows/
+    robots: index,follow
     social:
       title: Stapelverarbeitungs-Workflows - Batch Photo
       description: Mehrere Fotos gemeinsam bearbeiten und den Fortschritt der Aufgaben
@@ -28,8 +28,8 @@ pages:
     description: Dateigröße, Maße, Seitenverhältnis und JPG-, PNG- oder WebP-Ausgabe
       konfigurieren.
     primaryQuery: Komprimieren, skalieren und konvertieren
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/komprimieren-skalieren-und-konvertieren/
+    robots: index,follow
     social:
       title: Komprimieren, skalieren und konvertieren - Batch Photo
       description: Dateigröße, Maße, Seitenverhältnis und JPG-, PNG- oder WebP-Ausgabe
@@ -39,8 +39,8 @@ pages:
     description: Text- oder Logo-Wasserzeichen hinzufügen, positionieren und vor dem
       Export prüfen.
     primaryQuery: Foto-Wasserzeichen
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/foto-wasserzeichen/
+    robots: index,follow
     social:
       title: Foto-Wasserzeichen - Batch Photo
       description: Text- oder Logo-Wasserzeichen hinzufügen, positionieren und vor
@@ -50,8 +50,8 @@ pages:
     description: Standort, Gerät, Zeit, Autor und EXIF-Metadaten vor dem Export prüfen
       und entfernen.
     primaryQuery: Datenschutzbereinigung für Fotos
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/datenschutzbereinigung-für-fotos/
+    robots: index,follow
     social:
       title: Datenschutzbereinigung für Fotos - Batch Photo
       description: Standort, Gerät, Zeit, Autor und EXIF-Metadaten vor dem Export
@@ -60,8 +60,8 @@ pages:
     title: Sensible Informationen abdecken - Batch Photo
     description: Gesichter, Text, QR-Codes und Barcodes in Bildern erkennen und abdecken.
     primaryQuery: Sensible Informationen abdecken
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/sensible-informationen-abdecken/
+    robots: index,follow
     social:
       title: Sensible Informationen abdecken - Batch Photo
       description: Gesichter, Text, QR-Codes und Barcodes in Bildern erkennen und
@@ -70,8 +70,8 @@ pages:
     title: Passfoto-Werkzeuge - Batch Photo
     description: Porträts mit wählbarem Hintergrund, Maßen und Drucklayouts vorbereiten.
     primaryQuery: Passfoto-Werkzeuge
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/passfoto-werkzeuge/
+    robots: index,follow
     social:
       title: Passfoto-Werkzeuge - Batch Photo
       description: Porträts mit wählbarem Hintergrund, Maßen und Drucklayouts vorbereiten.
@@ -79,8 +79,8 @@ pages:
     title: Porträthintergrund ändern - Batch Photo
     description: Personen auf dem Gerät erkennen und den umgebenden Hintergrund ersetzen.
     primaryQuery: Porträthintergrund ändern
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/porträthintergrund-ändern/
+    robots: index,follow
     social:
       title: Porträthintergrund ändern - Batch Photo
       description: Personen auf dem Gerät erkennen und den umgebenden Hintergrund
@@ -89,8 +89,8 @@ pages:
     title: QR-Werkzeuge - Batch Photo
     description: QR-Codes und Poster erstellen, scannen, anpassen und exportieren.
     primaryQuery: QR-Werkzeuge
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/qr-werkzeuge/
+    robots: index,follow
     social:
       title: QR-Werkzeuge - Batch Photo
       description: QR-Codes und Poster erstellen, scannen, anpassen und exportieren.
@@ -99,8 +99,8 @@ pages:
     description: Dateien umbenennen, ZIP-Archive erstellen oder Bilder zu einer PDF
       zusammenführen.
     primaryQuery: Stapel-Umbenennung, ZIP und PDF
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/stapel-umbenennung-zip-und-pdf/
+    robots: index,follow
     social:
       title: Stapel-Umbenennung, ZIP und PDF - Batch Photo
       description: Dateien umbenennen, ZIP-Archive erstellen oder Bilder zu einer
@@ -110,8 +110,8 @@ pages:
     description: Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden
       und Dateien übertragen.
     primaryQuery: QR-Dateiübertragung in der Nähe
-    canonical: ''
-    robots: noindex,follow
+    canonical: https://imagebox.pages.dev/de-DE/features/qr-dateiübertragung-in-der-nähe/
+    robots: index,follow
     social:
       title: QR-Dateiübertragung in der Nähe - Batch Photo
       description: Zwei nahe Android-Telefone mit einem kurz gültigen QR-Code verbinden

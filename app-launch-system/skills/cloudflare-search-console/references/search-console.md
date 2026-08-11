@@ -1,4 +1,4 @@
-# Google Search Console Setup
+# Search Engine Verification and Indexing
 
 ## URL-prefix property
 
@@ -49,3 +49,21 @@ This is a DNS record value, not HTML file content. It applies to Domain property
 4. Check canonical, robots access, mobile usability, and sitemap status.
 5. Explain that performance and coverage data may take hours or days to appear.
 
+## Bing Webmaster Tools
+
+For Bing Webmaster Tools, add the exact public site URL and choose one of these configured methods:
+
+- `msvalidate.01` meta tag on the source-locale homepage.
+- `BingSiteAuth.xml` at the site root with Bing's exact XML body.
+
+Verify the exact deployed URL before completing the Bing workflow:
+
+```text
+https://site.pages.dev/BingSiteAuth.xml
+```
+
+Submit the deployed `sitemap.xml`, inspect the homepage and key pages, and check crawl errors. Do not treat successful verification as proof that pages are indexed.
+
+## IndexNow
+
+When `indexNow.key` is configured, the generator creates `/<key>.txt` containing the exact key. After deployment, submit the homepage and changed public URLs to an IndexNow endpoint. Keep the key file in the public manifest; do not put private source files in the deployment.

@@ -1,8 +1,8 @@
 # SEO and GEO audit
 
-Status: blocked
+Status: draft
 
-- Canonical website URL: missing
+- Canonical website URL: https://imagebox.pages.dev/
 - Planned pages: 168
 - Content-ready features: 10
 - Canonical, hreflang, Open Graph URLs, robots sitemap reference, and populated sitemap require websiteUrl.
