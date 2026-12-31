@@ -46,3 +46,5 @@
 - https://imagebox.pages.dev/
 - https://imagebox.pages.dev/privacy.html
 - https://imagebox.pages.dev/support.html
+
+- FAQ: https://imagebox.pages.dev/faq.html
