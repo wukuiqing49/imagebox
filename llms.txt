@@ -1,0 +1,48 @@
+# Batch Photo
+> Batch Photo is an Android batch photo workflow app: select photos, configure a task, review results, and export on-device. Batch resize and compress photos, convert JPG/PNG/WebP, clean EXIF metadata, watermark, and make PDFs/ZIPs.
+
+## Product
+- Name: Batch Photo
+- Google Play name: Batch Photo: Resize & Compress
+- Developer: AndroidManTou
+- Platform: Android
+- Official website: https://imagebox.pages.dev/
+- Google Play: https://play.google.com/store/apps/details?id=com.wkq.photo
+
+## Verified capabilities (from this website)
+- Batch workflows for multiple photos with visible task progress.
+- Compress, resize, and convert: file size, dimensions, aspect ratios, JPG/PNG/WebP output.
+- Photo watermarking: text or logo watermarks with placement preview.
+- Photo privacy cleanup: inspect and remove location, device, time, author, and EXIF metadata before export.
+- Sensitive content redaction: blur, pixelation, or solid cover.
+- ID photo tools and portrait backgrounds processed on device.
+- QR tools: create, scan, customize, and export QR codes.
+- Batch rename, ZIP packaging, and images-to-PDF.
+- Nearby QR file transfer between Android phones without developer cloud upload.
+
+## Public pages
+- https://imagebox.pages.dev/about.html
+- https://imagebox.pages.dev/blog/batch-workflows/
+- https://imagebox.pages.dev/blog/compress-resize-convert/
+- https://imagebox.pages.dev/blog/file-utilities/
+- https://imagebox.pages.dev/blog/id-photo/
+- https://imagebox.pages.dev/blog/
+- https://imagebox.pages.dev/blog/portrait-background/
+- https://imagebox.pages.dev/blog/privacy-cleanup/
+- https://imagebox.pages.dev/blog/privacy-redaction/
+- https://imagebox.pages.dev/blog/qr-tools/
+- https://imagebox.pages.dev/blog/qr-transfer/
+- https://imagebox.pages.dev/blog/watermark/
+- https://imagebox.pages.dev/features/batch-workflows/
+- https://imagebox.pages.dev/features/compress-resize-convert/
+- https://imagebox.pages.dev/features/file-utilities/
+- https://imagebox.pages.dev/features/id-photo/
+- https://imagebox.pages.dev/features/portrait-background/
+- https://imagebox.pages.dev/features/privacy-cleanup/
+- https://imagebox.pages.dev/features/privacy-redaction/
+- https://imagebox.pages.dev/features/qr-tools/
+- https://imagebox.pages.dev/features/qr-transfer/
+- https://imagebox.pages.dev/features/watermark/
+- https://imagebox.pages.dev/
+- https://imagebox.pages.dev/privacy.html
+- https://imagebox.pages.dev/support.html
