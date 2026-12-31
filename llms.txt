@@ -48,3 +48,5 @@
 - https://imagebox.pages.dev/support.html
 
 - FAQ: https://imagebox.pages.dev/faq.html
+
+Pricing: Features are currently free to use, with no batch-size paywall.
